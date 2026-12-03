@@ -1,0 +1,71 @@
+:root {
+  --motion-ease: cubic-bezier(.16, 1, .3, 1);
+  --motion-fast: 180ms;
+  --motion-medium: 360ms;
+}
+
+/* Project snapshots are visual only; another selection must remain immediately clickable. */
+::view-transition { pointer-events: none; }
+
+/* The link keeps its original hit area; only its visual content follows the pointer. */
+.hero-link .hero-link-inner {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  color: inherit;
+}
+.preview-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  border-radius: inherit;
+  opacity: 0;
+  background: radial-gradient(ellipse 55% 85% at var(--light-x, 50%) var(--light-y, 50%), rgb(var(--accent-rgb) / .17), transparent 72%);
+  box-shadow: inset 0 0 0 1px rgb(var(--accent-rgb) / .15);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :root:not([data-motion="reduced"]) {
+    & .hero-label { animation: motion-label-in 520ms 60ms var(--motion-ease) backwards; }
+    & .hero-foot { animation: motion-label-in 600ms 420ms var(--motion-ease) backwards; }
+    & .hero-link .hero-link-inner {
+      transform: translate(var(--magnet-x, 0px), var(--magnet-y, 0px));
+      transition: transform 360ms var(--motion-ease);
+    }
+    & .hero-link:hover .hero-link-inner { transform: translate(var(--magnet-x, 0px), var(--magnet-y, 0px)); }
+    & .hero-link { transition: background var(--motion-fast), box-shadow var(--motion-medium); }
+    & .hero-link:is(:hover, :focus-visible) { box-shadow: 0 5px 28px rgb(var(--accent-rgb) / .16); }
+    & .preview-visual .preview-shot {
+      transform: perspective(1100px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+      transition: transform 480ms var(--motion-ease);
+    }
+    & .preview-visual::after { transition: opacity 280ms var(--motion-ease); }
+    & .preview-visual[data-pointer-active="true"]::after { opacity: 1; }
+    & .project-row-copy { transition: transform 280ms var(--motion-ease); }
+    & .project-button:is(:hover, :focus-visible) .project-row-copy { transform: translateX(4px); }
+    & .project-button:active .project-row-copy { transform: translateX(2px); }
+    & :is(.compact-button, .icon-button, .filter-list button, .accent-list button, .music-group-card) {
+      transition: color var(--motion-fast), background var(--motion-fast), border-color var(--motion-fast), box-shadow var(--motion-fast), scale var(--motion-fast) var(--motion-ease);
+    }
+    & :is(.compact-button, .icon-button, .filter-list button, .accent-list button, .music-group-card):not(:disabled):active { scale: .97; }
+    & dialog[open] { animation: motion-dialog-in 320ms var(--motion-ease); }
+    & dialog[open]::backdrop { animation: motion-backdrop-in 240ms ease-out; }
+    & .navigation nav a::after { transition: transform 360ms var(--motion-ease); }
+    & .navigation nav a:is(:hover, :focus-visible)::after { transform: scaleX(1); }
+    & .contact-links .text-link { transition: color var(--motion-fast); }
+  }
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .hero-link .hero-link-inner, .preview-visual .preview-shot { transform: none !important; }
+  .preview-visual::after { opacity: 0 !important; }
+}
+:root[data-motion="reduced"] .hero-link .hero-link-inner,
+:root[data-motion="reduced"] .preview-visual .preview-shot { transform: none !important; }
+:root[data-motion="reduced"] .preview-visual::after { opacity: 0 !important; }
+
+@keyframes motion-label-in { from { opacity: 0; transform: translateY(10px); } }
+@keyframes motion-dialog-in { from { opacity: 0; transform: translateY(14px) scale(.98); } }
+@keyframes motion-backdrop-in { from { opacity: 0; } }

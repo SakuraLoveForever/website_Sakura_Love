@@ -1,874 +1,256 @@
 <!doctype html>
-<html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sakura_Love | 个人主页</title>
-    <meta
-      name="description"
-      content="一个简洁、响应式的个人网页模板，展示个人介绍、项目与联系方式。"
-    />
-    <script>
-      (function () {
-        var styleMap = {
-          apple: "design-apple",
-          fuwari: "design-fuwari",
-          astropaper: "design-astropaper"
-        };
-        var bgMap = {
-          apple: "#1d1d1f",
-          fuwari: "#141821",
-          astropaper: "#212737"
-        };
-        var saved = localStorage.getItem("stylePreset") || "apple";
-        var safe = styleMap[saved] ? saved : "apple";
-        var root = document.documentElement;
-        root.dataset.initialStyle = safe;
-        root.classList.add("style-boot-pending");
-        root.style.setProperty("--canvas", bgMap[safe] || bgMap.apple);
-        root.style.setProperty("--text", safe === "fuwari" ? "#e5e9f0" : safe === "astropaper" ? "#eaedf3" : "#f5f5f7");
-        root.style.backgroundColor = bgMap[safe] || bgMap.apple;
-        root.style.colorScheme = "dark";
-      })();
-    </script>
-    <style>
-      html.style-boot-pending body {
-        visibility: hidden;
-      }
-    </style>
-    <link rel="stylesheet" href="styles.css?v=20261027-live2d-panel-fast" />
-    <link rel="stylesheet" href="themes.css?v=20261020-12" />
-  </head>
-  <body>
-    <div id="particle-canvas"></div>
-    <script>
-      (function () {
-        var styleMap = {
-          apple: "design-apple",
-          fuwari: "design-fuwari",
-          astropaper: "design-astropaper"
-        };
-        var safe = document.documentElement.dataset.initialStyle || "apple";
-        var nextClass = styleMap[safe] || styleMap.apple;
-        document.documentElement.style.backgroundColor = getComputedStyle(document.documentElement).getPropertyValue("--canvas").trim() || document.documentElement.style.backgroundColor;
-        document.body.classList.add(nextClass);
-        document.body.classList.add("theme-dark");
-        document.documentElement.classList.remove("style-boot-pending");
-      })();
-    </script>
-    <div id="page-top"></div>
-
-    <header class="site-header">
-      <nav class="nav container">
-        <a class="logo" href="#hero">Sakura_Love</a>
-        <div class="nav-right">
-          <div class="social-links social-links-top">
-            <a class="social-xhs" href="https://www.xiaohongshu.com/user/profile/5e72db210000000001000d66" target="_blank" rel="noreferrer" aria-label="小红书" title="小红书">
-              <span class="social-icon" aria-hidden="true"></span>
-            </a>
-            <a class="social-github" href="https://github.com/SakuraLoveForever" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub">
-              <span class="social-icon" aria-hidden="true"></span>
-            </a>
-            <a class="social-bilibili" href="https://space.bilibili.com/481036572" target="_blank" rel="noreferrer" aria-label="Bilibili" title="Bilibili">
-              <span class="social-icon" aria-hidden="true"></span>
-            </a>
-          </div>
-        </div>
+<html lang="zh-CN" data-accent="violet" data-motion="system">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Sakura Love · 个人作品集</title>
+  <meta name="description" content="Sakura_Love 的个人主页，展示项目、学习与荣誉、音乐及联系方式。">
+  <link rel="stylesheet" href="assets/editorial/ui.css">
+  <link rel="stylesheet" href="assets/editorial/music.css">
+  <link rel="stylesheet" href="assets/editorial/profile.css">
+  <link rel="stylesheet" href="assets/editorial/socials.css">
+  <link rel="stylesheet" href="assets/editorial/quotes.css">
+  <link rel="stylesheet" href="assets/editorial/lyrics.css">
+  <link rel="stylesheet" href="assets/editorial/editorial.css">
+  <link rel="stylesheet" href="assets/editorial/theme-compat.css">
+  <link rel="stylesheet" href="assets/editorial/motion.css">
+  <script>
+    try {
+      const preference = JSON.parse(localStorage.getItem("sakura-editorial-preferences") || "{}");
+      if (["violet", "cyan", "silver"].includes(preference.accent)) document.documentElement.dataset.accent = preference.accent;
+      if (preference.motion === "reduced") document.documentElement.dataset.motion = "reduced";
+    } catch {}
+  </script>
+  <script defer src="assets/vendor/lrc-file-parser-2.4.0.min.js"></script>
+  <script defer src="assets/editorial/theme-compat.js"></script>
+  <script defer src="assets/editorial/site-data.js"></script>
+  <script defer src="assets/editorial/lyrics.js"></script>
+  <script defer src="assets/vendor/audiomotion-analyzer-4.5.4/audioMotion-analyzer.js"></script>
+  <script defer src="assets/editorial/app.js"></script>
+  <script defer src="assets/editorial/stage.js"></script>
+  <script defer src="assets/editorial/tutu.js"></script>
+  <script defer src="assets/editorial/quotes.js"></script>
+  <script defer src="assets/editorial/motion.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到内容</a>
+  <header class="site-header">
+    <div class="container navigation">
+      <a href="#top" class="logo" aria-label="Sakura Love，返回首屏"><span class="logo-sign" aria-hidden="true"></span>SAKURA LOVE</a>
+      <nav aria-label="页面导航">
+        <a href="#work" data-nav>作品</a>
+        <a href="#profile" data-nav>经历</a>
+        <a href="#music" data-nav>音乐</a>
+        <a href="#contact" data-nav>联系</a>
       </nav>
-    </header>
-
-        <aside class="side-nav" aria-label="页面导航">
-          <div class="sidebar-brand">
-            <div class="sidebar-logo-link">
-              <button id="sidebar-avatar-button" class="sidebar-avatar-button" type="button" aria-label="上传自定义头像" title="上传自定义头像">
-                <span class="sidebar-logo-mark">S</span>
-              </button>
-              <input id="sidebar-avatar-input" class="sidebar-avatar-input" type="file" accept="image/*" hidden />
-              <a class="sidebar-logo-text" href="#hero" aria-label="Sakura_Love 首页">Sakura_Love</a>
-            </div>
-            <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-label="收缩侧边栏" aria-pressed="false">
-              <span aria-hidden="true"></span>
-            </button>
-          </div>
-
-          <nav class="sidebar-menu" aria-label="主要功能">
-            <a class="sidebar-link active" href="#hero" data-nav-key="home">
-              <svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10.5V20h13v-9.5"/><path d="M9.5 20v-5h5v5"/></svg>
-              <span class="sidebar-label">首页</span>
-            </a>
-            <a class="sidebar-link" href="#about" data-nav-key="about">
-              <svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v4"/><path d="M17 3v4"/><path d="M4.5 8h15"/><path d="M6.5 5h11A2.5 2.5 0 0 1 20 7.5v10A2.5 2.5 0 0 1 17.5 20h-11A2.5 2.5 0 0 1 4 17.5v-10A2.5 2.5 0 0 1 6.5 5Z"/></svg>
-              <span class="sidebar-label">关于我</span>
-            </a>
-            <a class="sidebar-link" href="#projects" data-nav-key="projects">
-              <svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5h16"/><path d="M7 4h10a2 2 0 0 1 2 2v14H5V6a2 2 0 0 1 2-2Z"/><path d="M8 12h8"/><path d="M8 16h5"/></svg>
-              <span class="sidebar-label">项目</span>
-            </a>
-            <a class="sidebar-link" href="#music-library" data-nav-key="music">
-              <svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>
-              <span class="sidebar-label">音乐</span>
-            </a>
-            <a class="sidebar-link" href="#contact" data-nav-key="contact">
-              <svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16v10H8l-4 3v-13Z"/><path d="M8 10h8"/><path d="M8 13h5"/></svg>
-              <span class="sidebar-label">联系</span>
-            </a>
-            <a class="sidebar-link" href="#page-bottom" data-nav-key="settings">
-              <svg class="sidebar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19V5"/><path d="M5 19h15"/><path d="M8.5 16v-5"/><path d="M13 16V8"/><path d="M17.5 16v-3"/></svg>
-              <span class="sidebar-label">页面设置</span>
-            </a>
+      <div class="nav-actions">
+        <button type="button" id="tutu-launch" class="compact-button" aria-pressed="false">草莓兔兔</button>
+        <button id="command-open" class="icon-button command-trigger" aria-label="打开页面快捷搜索"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 4 4"/></svg><kbd>Ctrl K</kbd></button>
+        <button id="preferences-open" class="icon-button" aria-label="打开显示设置"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16M9 4v4m6 2v4m-5 2v4"/></svg></button>
+      </div>
+    </div>
+    <div id="scroll-progress" aria-hidden="true"></div>
+  </header>
+  <main id="main">
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <div class="hero-masthead">
+        <div class="micro hero-label"><span class="status-dot" aria-hidden="true"></span>个人作品集</div>
+        <div class="micro hero-edition" aria-hidden="true">PORTFOLIO <span>／</span> 2026</div>
+        <h1 id="hero-title">Sakura Love<span>.</span></h1>
+      </div>
+      <div class="hero-copy">
+        <p>写工具，也做一些有趣的实验。<br>这里收藏我的作品、学习经历和音乐。</p>
+        <div class="hero-actions"><a class="text-link hero-link" href="#work"><span class="hero-link-inner">浏览作品 <span aria-hidden="true">↘</span></span></a></div>
+        <nav class="round-socials" aria-label="社交主页">
+          <a class="social-round social-round--github" href="https://github.com/SakuraLoveForever" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+          <a class="social-round social-round--bilibili" href="https://space.bilibili.com/481036572" target="_blank" rel="noopener noreferrer" aria-label="B 站" title="B 站"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.813 4.653h.854c1.51.054 2.769.578 3.773 1.574 1.004.995 1.524 2.249 1.56 3.76v7.36c-.036 1.51-.556 2.769-1.56 3.773s-2.262 1.524-3.773 1.56H5.333c-1.51-.036-2.769-.556-3.773-1.56S.036 18.858 0 17.347v-7.36c.036-1.511.556-2.765 1.56-3.76 1.004-.996 2.262-1.52 3.773-1.574h.774l-1.174-1.12a1.234 1.234 0 0 1-.373-.906c0-.356.124-.658.373-.907l.027-.027c.267-.249.573-.373.92-.373.347 0 .653.124.92.373L9.653 4.44c.071.071.134.142.187.213h4.267a.836.836 0 0 1 .16-.213l2.853-2.747c.267-.249.573-.373.92-.373.347 0 .662.151.929.4.267.249.391.551.391.907 0 .355-.124.657-.373.906zM5.333 7.24c-.746.018-1.373.276-1.88.773-.506.498-.769 1.13-.786 1.894v7.52c.017.764.28 1.395.786 1.893.507.498 1.134.756 1.88.773h13.334c.746-.017 1.373-.275 1.88-.773.506-.498.769-1.129.786-1.893v-7.52c-.017-.765-.28-1.396-.786-1.894-.507-.497-1.134-.755-1.88-.773zM8 11.107c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c0-.373.129-.689.386-.947.258-.257.574-.386.947-.386zm8 0c.373 0 .684.124.933.373.25.249.383.569.4.96v1.173c-.017.391-.15.711-.4.96-.249.25-.56.374-.933.374s-.684-.125-.933-.374c-.25-.249-.383-.569-.4-.96V12.44c.017-.391.15-.711.4-.96.249-.249.56-.373.933-.373Z"/></svg></a>
+          <a class="social-round social-round--xhs" href="https://www.xiaohongshu.com/user/profile/5e72db210000000001000d66" target="_blank" rel="noopener noreferrer" aria-label="小红书" title="小红书"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22.405 9.879c.002.016.01.02.07.019h.725a.797.797 0 0 0 .78-.972.794.794 0 0 0-.884-.618.795.795 0 0 0-.692.794c0 .101-.002.666.001.777zm-11.509 4.808c-.203.001-1.353.004-1.685.003a2.528 2.528 0 0 1-.766-.126.025.025 0 0 0-.03.014L7.7 16.127a.025.025 0 0 0 .01.032c.111.06.336.124.495.124.66.01 1.32.002 1.981 0 .01 0 .02-.006.023-.015l.712-1.545a.025.025 0 0 0-.024-.036zM.477 9.91c-.071 0-.076.002-.076.01a.834.834 0 0 0-.01.08c-.027.397-.038.495-.234 3.06-.012.24-.034.389-.135.607-.026.057-.033.042.003.112.046.092.681 1.523.787 1.74.008.015.011.02.017.02.008 0 .033-.026.047-.044.147-.187.268-.391.371-.606.306-.635.44-1.325.486-1.706.014-.11.021-.22.03-.33l.204-2.616.022-.293c.003-.029 0-.033-.03-.034zm7.203 3.757a1.427 1.427 0 0 1-.135-.607c-.004-.084-.031-.39-.235-3.06a.443.443 0 0 0-.01-.082c-.004-.011-.052-.008-.076-.008h-1.48c-.03.001-.034.005-.03.034l.021.293c.076.982.153 1.964.233 2.946.05.4.186 1.085.487 1.706.103.215.223.419.37.606.015.018.037.051.048.049.02-.003.742-1.642.804-1.765.036-.07.03-.055.003-.112zm3.861-.913h-.872a.126.126 0 0 1-.116-.178l1.178-2.625a.025.025 0 0 0-.023-.035l-1.318-.003a.148.148 0 0 1-.135-.21l.876-1.954a.025.025 0 0 0-.023-.035h-1.56c-.01 0-.02.006-.024.015l-.926 2.068c-.085.169-.314.634-.399.938a.534.534 0 0 0-.02.191.46.46 0 0 0 .23.378.981.981 0 0 0 .46.119h.59c.041 0-.688 1.482-.834 1.972a.53.53 0 0 0-.023.172.465.465 0 0 0 .23.398c.15.092.342.12.475.12l1.66-.001c.01 0 .02-.006.023-.015l.575-1.28a.025.025 0 0 0-.024-.035zm-6.93-4.937H3.1a.032.032 0 0 0-.034.033c0 1.048-.01 2.795-.01 6.829 0 .288-.269.262-.28.262h-.74c-.04.001-.044.004-.04.047.001.037.465 1.064.555 1.263.01.02.03.033.051.033.157.003.767.009.938-.014.153-.02.3-.06.438-.132.3-.156.49-.419.595-.765.052-.172.075-.353.075-.533.002-2.33 0-4.66-.007-6.991a.032.032 0 0 0-.032-.032zm11.784 6.896c0-.014-.01-.021-.024-.022h-1.465c-.048-.001-.049-.002-.05-.049v-4.66c0-.072-.005-.07.07-.07h.863c.08 0 .075.004.075-.074V8.393c0-.082.006-.076-.08-.076h-3.5c-.064 0-.075-.006-.075.073v1.445c0 .083-.006.077.08.077h.854c.075 0 .07-.004.07.07v4.624c0 .095.008.084-.085.084-.37 0-1.11-.002-1.304 0-.048.001-.06.03-.06.03l-.697 1.519s-.014.025-.008.036c.006.01.013.008.058.008 1.748.003 3.495.002 5.243.002.03-.001.034-.006.035-.033v-1.539zm4.177-3.43c0 .013-.007.023-.02.024-.346.006-.692.004-1.037.004-.014-.002-.022-.01-.022-.024-.005-.434-.007-.869-.01-1.303 0-.072-.006-.071.07-.07l.733-.003c.041 0 .081.002.12.015.093.025.16.107.165.204.006.431.002 1.153.001 1.153zm2.67.244a1.953 1.953 0 0 0-.883-.222h-.18c-.04-.001-.04-.003-.042-.04V10.21c0-.132-.007-.263-.025-.394a1.823 1.823 0 0 0-.153-.53 1.533 1.533 0 0 0-.677-.71 2.167 2.167 0 0 0-1-.258c-.153-.003-.567 0-.72 0-.07 0-.068.004-.068-.065V7.76c0-.031-.01-.041-.046-.039H17.93s-.016 0-.023.007c-.006.006-.008.012-.008.023v.546c-.008.036-.057.015-.082.022h-.95c-.022.002-.028.008-.03.032v1.481c0 .09-.004.082.082.082h.913c.082 0 .072.128.072.128V11.19s.003.117-.06.117h-1.482c-.068 0-.06.082-.06.082v1.445s-.01.068.064.068h1.457c.082 0 .076-.006.076.079v3.225c0 .088-.007.081.082.081h1.43c.09 0 .082.007.082-.08v-3.27c0-.029.006-.035.033-.035l2.323-.003c.098 0 .191.02.28.061a.46.46 0 0 1 .274.407c.008.395.003.79.003 1.185 0 .259-.107.367-.33.367h-1.218c-.023.002-.029.008-.028.033.184.437.374.871.57 1.303a.045.045 0 0 0 .04.026c.17.005.34.002.51.003.15-.002.517.004.666-.01a2.03 2.03 0 0 0 .408-.075c.59-.18.975-.698.976-1.313v-1.981c0-.128-.01-.254-.034-.38 0 .078-.029-.641-.724-.998z"/></svg></a>
+        </nav>
+      </div>
+      <figure class="hero-art hero-visual">
+        <div class="stage-meta">
+          <span class="micro stage-label">导览装置</span>
+          <span class="micro stage-reading">FIG. 01 &nbsp;·&nbsp; LIVE 3D</span>
+        </div>
+        <div id="object-stage" tabindex="0" aria-label="实时光学雕塑，拖动雕塑或按方向键改变视角">
+          <canvas id="sakura-object" aria-hidden="true"></canvas>
+          <nav class="object-navigation" aria-label="从装置进入章节">
+            <a data-stage-target="work" href="#work"><span class="micro">01</span>作品<span class="node-arrow" aria-hidden="true">↗</span></a>
+            <a data-stage-target="profile" href="#profile"><span class="micro">02</span>经历<span class="node-arrow" aria-hidden="true">↗</span></a>
+            <a data-stage-target="music" href="#music"><span class="micro">03</span>音乐<span class="node-arrow" aria-hidden="true">↗</span></a>
           </nav>
-
-        </aside>
-
-    <main>
-      <section id="hero" class="hero">
-        <div class="hero-inner container">
-          <div class="hero-copy">
-            <p class="eyebrow">Personal Gallery</p>
-            <h1 data-char-slide>Sakura_Love</h1>
-            <p class="intro" data-char-slide>把竞赛、工程、阅读与一点点二次元热爱，收束成一个安静的个人主页。</p>
-            <div class="hero-actions">
-              <a class="btn primary" href="#projects">查看项目</a>
-              <a class="btn secondary" href="#contact">联系我</a>
-            </div>
-          </div>
-
         </div>
+        <figcaption class="object-controls">
+          <div id="object-modes" class="stage-modes" role="group" aria-label="雕塑显示模式">
+            <button type="button" class="compact-button" data-stage-mode="surface" aria-pressed="true">实体</button>
+            <button type="button" class="compact-button" data-stage-mode="structure" aria-pressed="false">线框</button>
+            <button type="button" class="compact-button" data-stage-mode="section" aria-pressed="false">剖面</button>
+          </div>
+          <div class="stage-tools">
+            <button id="object-reset" type="button" class="compact-button">复位</button>
+            <button id="object-motion" type="button" class="compact-button" aria-pressed="false">暂停</button>
+          </div>
+          <span id="object-status" class="stage-status">拖动或按方向键旋转</span>
+        </figcaption>
+      </figure>
+      <div class="hero-foot">
+        <span class="micro"><span class="hero-foot-mark" aria-hidden="true"></span>作品 · 经历 · 音乐</span>
+        <a class="micro" href="#work">向下浏览 <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="section container" id="work" aria-labelledby="work-title">
+      <header class="section-heading">
+        <div><span class="micro section-index">01 / WORK</span><h2 id="work-title">作品索引</h2></div>
+        <p>自动化工具、Web 作品和个人实验。</p>
+      </header>
+      <div class="work-toolbar"><div id="work-filters" class="filter-list" aria-label="项目分类"></div><span id="work-count" class="micro" aria-live="polite"></span></div>
+      <div class="work-layout">
+        <div id="work-list" class="project-index" aria-label="作品列表"></div>
+        <article id="work-preview" class="work-preview" aria-label="所选项目预览">
+          <div id="preview-visual" class="preview-visual">
+            <div id="preview-shot" class="preview-shot" hidden><img id="preview-image" alt=""></div>
+          </div>
+          <div id="preview-gallery" class="preview-gallery" role="group" aria-label="作品图片切换" hidden>
+            <button id="preview-prev" class="compact-button" type="button" aria-label="上一张图片">←</button>
+            <span id="preview-count" class="micro" aria-live="polite"></span>
+            <button id="preview-next" class="compact-button" type="button" aria-label="下一张图片">→</button>
+          </div>
+          <div class="preview-meta">
+            <div><p class="micro" id="preview-tag">正在读取作品</p><h3 id="preview-name">Sakura_Love</h3><p id="preview-description"></p></div>
+            <a id="preview-detail" class="text-link" target="_blank" rel="noopener noreferrer" hidden>打开项目 <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+<section class="section container" id="profile" aria-labelledby="profile-title">
+  <header class="section-heading">
+    <div><span class="micro section-index">02 / PROFILE</span><h2 id="profile-title">学习经历与荣誉</h2></div>
+    <p>从学习经历到竞赛荣誉，按阶段浏览。</p>
+  </header>
+  <div class="profile-dossier">
+    <div class="dossier-chapters">
+      <section class="dossier-chapter" id="dossier-education" aria-labelledby="dossier-education-title">
+        <div class="dossier-chapter-heading">
+          <div><span class="micro dossier-kicker">01 / EDUCATION</span><h3 id="dossier-education-title">学习经历</h3></div>
+          <span class="micro dossier-count">05 个阶段</span>
+        </div>
+        <table class="dossier-table dossier-timeline" aria-label="学习经历">
+          <thead><tr><th scope="col">阶段</th><th scope="col">院校与专业</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">小学</th><td class="dossier-institution">泉州市安溪县实验小学</td></tr>
+            <tr><th scope="row">初中</th><td class="dossier-institution">福州市金山中学</td></tr>
+            <tr><th scope="row">高中</th><td class="dossier-institution">福建省福州第一中学</td></tr>
+            <tr><th scope="row">本科</th><td class="dossier-institution">福州大学<span>（机械工程及自动化）</span></td></tr>
+            <tr><th scope="row">硕士</th><td class="dossier-institution">厦门大学<span>（计算机科学与技术）</span></td></tr>
+          </tbody>
+        </table>
       </section>
-
-      <div class="page-shell">
-
-
-        <div class="content-flow">
-          <section id="about" class="section">
-            <h2>关于我</h2>
-            <details class="about-panel">
-              <summary><span class="summary-icon"></span>学习经历</summary>
-              <div class="panel-inner">
-                <ul class="about-list">
-                  <li><span class="about-key">小学</span><span class="about-value">泉州市安溪县实验小学</span></li>
-                  <li><span class="about-key">初中</span><span class="about-value">福州市金山中学</span></li>
-                  <li><span class="about-key">高中</span><span class="about-value">福建省福州第一中学</span></li>
-                  <li><span class="about-key">本科</span><span class="about-value">福州大学（机械工程及自动化）</span></li>
-                  <li><span class="about-key">硕士</span><span class="about-value">厦门大学（计算机科学与技术）</span></li>
-                </ul>
-                <span class="scan-line"></span>
-              </div>
-            </details>
-            <details class="about-panel awards-panel">
-              <summary><span class="summary-icon"></span>获奖经历</summary>
-              <div class="panel-inner">
-              <details class="about-sub-panel" open>
-                <summary><span class="summary-icon"></span>机械类</summary>
-                <div class="panel-inner">
-                <ul class="about-list">
-                  <li><span class="about-key">奖项</span><span class="about-value">第一届普通高等学校本科生机械设计基础类课程实践作品竞赛（整机机构类-设计验证类）全国二等奖。</span></li>
-                </ul>
-                <span class="scan-line"></span>
-                </div>
-              </details>
-              <details class="about-sub-panel" open>
-                <summary><span class="summary-icon"></span>数学类</summary>
-                <div class="panel-inner">
-                <ul class="about-list">
-                  <li><span class="about-key">奖项</span><span class="about-value">2024年全国大学生数学竞赛非数学A类福建省省一等奖。</span></li>
-                </ul>
-                <span class="scan-line"></span>
-                </div>
-              </details>
-              <details class="about-sub-panel" open>
-                <summary><span class="summary-icon"></span>计算机程序设计类</summary>
-                <div class="panel-inner">
-                <ul class="about-list">
-                  <li><span class="about-key">2024</span><span class="about-value">第49届ICPC国际大学生程序设计竞赛区域赛上海站铜牌。</span></li>
-                  <li><span class="about-key">2025</span><span class="about-value">2025年中国大学生程序设计竞赛CCPC福建省邀请赛银奖。</span></li>
-                  <li><span class="about-key">2024/2025</span><span class="about-value">2024、2025年团体程序设计天梯赛GPLT全国个人三等奖。</span></li>
-                  <li><span class="about-key">2025</span><span class="about-value">2025年百度之星程序设计大赛省赛银奖。</span></li>
-                  <li><span class="about-key">2025</span><span class="about-value">2025年蓝桥杯C++A组福建省省一等奖，全国个人三等奖。</span></li>
-                </ul>
-                <span class="scan-line"></span>
-                </div>
-              </details>
-              <span class="scan-line"></span>
-              </div>
-            </details>
-          </section>
-
-          <section id="projects" class="section">
-            <div class="projects-eyebrow">精选作品 / <span>11</span></div>
-            <h2>项目</h2>
-            <p class="projects-intro">把想法做成工具，也把热爱写进作品。</p>
-            <div class="projects-toolbar">
-              <div class="project-filters" role="group" aria-label="筛选项目">
-                <button type="button" data-project-filter="all" aria-pressed="true">全部作品</button>
-                <button type="button" data-project-filter="tools" aria-pressed="false">效率工具</button>
-                <button type="button" data-project-filter="web" aria-pressed="false">Web 作品</button>
-                <button type="button" data-project-filter="browser" aria-pressed="false">浏览器工具</button>
-                <button type="button" data-project-filter="anime" aria-pressed="false">动漫与 AI</button>
-              </div>
-              <span id="project-result-count" role="status" aria-live="polite">11 个作品</span>
-            </div>
-            <div class="project-grid">
-              <article class="card" data-project-category="web">
-                <a class="card-cover" href="https://sakuraloveforever.github.io/Life-Insights/" target="_blank" rel="noreferrer" aria-label="Life Insights">
-                  <img src="assets/projects/life.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">Web 站点</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://sakuraloveforever.github.io/Life-Insights/" target="_blank" rel="noreferrer" aria-label="查看卷里山河，心头月色">卷里山河，心头月色</a>
-                  </h3>
-                  <p>记录阅读与长夜随记，支持目录导航和夜间模式。</p>
-                  <a class="btn secondary" href="https://sakuraloveforever.github.io/Life-Insights/" target="_blank" rel="noopener noreferrer" aria-label="在线访问 Life Insights（新窗口打开）">在线访问 ↗</a>
-                </div>
-              </article>
-              <article class="card" data-project-category="web">
-                <a class="card-cover" href="https://sakuraloveforever.github.io/soul_quotes_archive/" target="_blank" rel="noreferrer" aria-label="Soul Quotes Archive">
-                  <img src="assets/projects/quotes.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">Web 站点</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://sakuraloveforever.github.io/soul_quotes_archive/" target="_blank" rel="noreferrer" aria-label="查看心灵鸡汤 - 互动语录">心灵鸡汤 - 互动语录</a>
-                  </h3>
-                  <p>收藏语录与灵感，按分类浏览和快速跳转。</p>
-                  <a class="btn secondary" href="https://sakuraloveforever.github.io/soul_quotes_archive/" target="_blank" rel="noopener noreferrer" aria-label="在线访问 Soul Quotes Archive（新窗口打开）">在线访问 ↗</a>
-                </div>
-              </article>
-              <article class="card" data-project-category="web">
-                <a class="card-cover" href="https://github.com/SakuraLoveForever/kindle_notes_exporter" target="_blank" rel="noreferrer" aria-label="Kindle Notes Exporter">
-                  <img src="assets/projects/kindle-preview.png" alt="Kindle笔记导出工具界面截图" loading="lazy" decoding="async" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">在线工具</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://github.com/SakuraLoveForever/kindle_notes_exporter" target="_blank" rel="noreferrer" aria-label="查看Kindle笔记导出工具">Kindle笔记导出工具</a>
-                  </h3>
-                  <p>本地解析 Kindle 阅读笔记，便捷导出并保护隐私。</p>
-                  <a class="btn secondary" href="https://sakuraloveforever.github.io/kindle_notes_exporter/" target="_blank" rel="noopener noreferrer" aria-label="在线访问 Kindle笔记导出工具（新窗口打开）">在线访问 ↗</a>
-                </div>
-              </article>
-              <article class="card" data-project-category="tools">
-                <a class="card-cover" href="https://github.com/SakuraLoveForever/PC_System_Auto_Scripts" target="_blank" rel="noreferrer" aria-label="PC Guardian">
-                  <img src="assets/projects/pc-guardian-preview.png" alt="电脑守护精灵界面截图" loading="lazy" decoding="async" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">Windows 工具</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://github.com/SakuraLoveForever/PC_System_Auto_Scripts" target="_blank" rel="noreferrer" aria-label="查看电脑守护精灵">电脑守护精灵</a>
-                  </h3>
-                  <p>管理 Windows 启动项与定时电源计划。</p>
-                </div>
-              </article>
-              <article class="card" data-project-category="tools">
-                <a class="card-cover" href="https://github.com/SakuraLoveForever/FileGo" target="_blank" rel="noreferrer" aria-label="FileGo">
-                  <img src="assets/projects/filego.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">Windows 工具</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://github.com/SakuraLoveForever/FileGo" target="_blank" rel="noreferrer" aria-label="查看FileGo">FileGo</a>
-                  </h3>
-                  <p>文件传输与定时任务，让重复操作自动完成。</p>
-                </div>
-              </article>
-              <article class="card" data-project-category="browser">
-                <a class="card-cover card-cover--symbol" href="https://github.com/SakuraLoveForever/tab-sync" target="_blank" rel="noreferrer" aria-label="tab-sync">
-                  <span class="card-cover-mark" aria-hidden="true">TS</span><span class="card-cover-kind" aria-hidden="true">BROWSER UTILITY</span>
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">浏览器工具</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://github.com/SakuraLoveForever/tab-sync" target="_blank" rel="noreferrer" aria-label="查看tab-sync">tab-sync</a>
-                  </h3>
-                  <p>在 Chrome、Edge 和 Firefox 之间迁移标签页。</p>
-                </div>
-              </article>
-              <article class="card" data-project-category="tools">
-                <a class="card-cover" href="https://github.com/SakuraLoveForever/AppCounter" target="_blank" rel="noreferrer" aria-label="AppCounter">
-                  <img src="assets/projects/appcounter.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">Windows 工具</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://github.com/SakuraLoveForever/AppCounter" target="_blank" rel="noreferrer" aria-label="查看AppCounter">AppCounter</a>
-                  </h3>
-                  <p>统计 Windows 应用使用时间，了解自己的数字习惯。</p>
-                </div>
-              </article>
-              <article class="card" data-project-category="browser">
-                <a class="card-cover" href="https://greasyfork.org/zh-CN/scripts/574715-youtube-%E6%89%B9%E9%87%8F%E5%8F%96%E6%B6%88%E7%82%B9%E8%B5%9E%E5%8A%A9%E6%89%8B-%E7%B2%BE%E5%87%86%E7%89%88" target="_blank" rel="noreferrer" aria-label="YouTube Unlike Helper">
-                  <img src="assets/projects/youtube-unlike-preview.png" alt="YouTube取消点赞脚本界面截图" loading="lazy" decoding="async" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">浏览器脚本</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://greasyfork.org/zh-CN/scripts/574715-youtube-%E6%89%B9%E9%87%8F%E5%8F%96%E6%B6%88%E7%82%B9%E8%B5%9E%E5%8A%A9%E6%89%8B-%E7%B2%BE%E5%87%86%E7%89%88" target="_blank" rel="noreferrer" aria-label="查看YouTube取消点赞脚本">YouTube取消点赞脚本</a>
-                  </h3>
-                  <p>批量取消 YouTube 点赞，简化重复点击。</p>
-                  <a class="btn secondary" href="https://update.greasyfork.org/scripts/574715/YouTube%20%E6%89%B9%E9%87%8F%E5%8F%96%E6%B6%88%E7%82%B9%E8%B5%9E%E5%8A%A9%E6%89%8B%20%28%E7%B2%BE%E5%87%86%E7%89%88%29.user.js" target="_blank" rel="noopener noreferrer" aria-label="安装 YouTube取消点赞脚本（新窗口打开）">安装脚本 ↗</a>
-                </div>
-              </article>
-              <article class="card" data-project-category="tools">
-                <a class="card-cover" href="https://github.com/SakuraLoveForever/auto_clean" target="_blank" rel="noreferrer" aria-label="auto_clean">
-                  <img src="assets/projects/autoclean-preview.png" alt="AutoClean 定时清理工具界面截图" loading="lazy" decoding="async" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">Windows 工具</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://github.com/SakuraLoveForever/auto_clean" target="_blank" rel="noreferrer" aria-label="查看auto_clean">auto_clean</a>
-                  </h3>
-                  <p>自动清理文件，减少手动整理的时间。</p>
-                </div>
-              </article>
-              <article class="card" data-project-category="anime">
-                <a class="card-cover" href="https://github.com/SakuraLoveForever/Anime" target="_blank" rel="noreferrer" aria-label="AI Anime Tracker">
-                  <img src="assets/projects/anime.jpg" width="1280" height="800" loading="lazy" decoding="async" alt="" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">AI 应用</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://github.com/SakuraLoveForever/Anime" target="_blank" rel="noreferrer" aria-label="查看AI追番助手">AI 追番助手</a>
-                  </h3>
-                  <p>多源番剧搜索与追剧管理，支持 DeepSeek 智能填充。</p>
-                  <a class="btn secondary" href="https://anime-tracker-0ptb.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="在线访问 AI 追番助手（新窗口打开）">在线访问 ↗</a>
-                </div>
-              </article>
-              <article class="card" data-project-category="web">
-                <a class="card-cover" href="https://github.com/SakuraLoveForever/SakuraLoveForever" target="_blank" rel="noreferrer" aria-label="GitHub Profile">
-                  <img src="assets/projects/github-profile-preview.png" alt="GitHub个人首页界面截图" loading="lazy" decoding="async" />
-                </a>
-                <div class="card-body">
-                  <span class="card-tag">个人主页</span>
-                  <h3>
-                    <a class="project-title-btn" href="https://github.com/SakuraLoveForever/SakuraLoveForever" target="_blank" rel="noreferrer" aria-label="查看GitHub个人首页">GitHub个人首页</a>
-                  </h3>
-                  <p>技术栈、开发成果与个人介绍的 GitHub 入口。</p>
-                </div>
-              </article>
-            </div>
-          </section>
-
-          <section id="music-library" class="section music-library">
-            <details class="music-library-details">
-              <summary class="music-library-head">
-                <h2>音乐收藏</h2>
-                <svg class="music-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              </summary>
-              <div class="panel-inner">
-              <div class="music-library-shell">
-
-                <div class="music-library-body">
-                  <div class="music-library-left">
-                    <div id="music-local-list" class="music-library-list"></div>
-                  </div>
-                  <div class="music-library-right">
-                    <div class="music-library-stage">
-                      <img id="bg-layer-a" class="bg-layer" alt="" />
-                      <img id="bg-layer-b" class="bg-layer" alt="" />
-                      <span class="holo-grid" aria-hidden="true"></span>
-                      <span class="holo-scan" aria-hidden="true"></span>
-                      <canvas id="music-spectrum" class="holo-spectrum" aria-hidden="true"></canvas>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="music-player-bar">
-                  <div class="player-bar-left">
-                    <span id="music-library-artist" class="player-bar-artist"></span>
-                  </div>
-                  <div class="player-bar-center">
-                    <select id="music-library-mode" class="music-playback-mode" aria-label="音乐收藏播放模式" title="歌曲结束后按此模式自动续播">
-                      <option value="sequential">顺序播放</option>
-                      <option value="random">随机播放</option>
-                    </select>
-                    <div class="player-bar-group">
-                      <button id="header-music-prev" class="player-bar-btn" type="button" aria-label="上一首" title="上一首">
-                        <svg viewBox="0 0 24 24"><path d="M15 18V5L3 7v13"/><circle cx="18" cy="18" r="3"/><circle cx="5" cy="16" r="3"/></svg>
-                      </button>
-                      <button id="music-library-play" class="player-bar-play" type="button" aria-label="播放" aria-pressed="false">
-                        <svg class="music-play-icon" viewBox="0 0 24 24"><path d="M8 5v14l11-7-11-7Z"/></svg>
-                        <svg class="music-pause-icon" viewBox="0 0 24 24"><path d="M7 5h4v14H7z"/><path d="M13 5h4v14h-4z"/></svg>
-                      </button>
-                      <button id="header-music-next" class="player-bar-btn" type="button" aria-label="下一首" title="下一首">
-                        <svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="19" cy="16" r="3"/></svg>
-                      </button>
-                    </div>
-                    <span class="player-bar-sep"></span>
-                    <div class="player-bar-group">
-                      <button id="header-image-prev" class="player-bar-btn" type="button" aria-label="上一张" title="上一张图片">
-                        <svg viewBox="0 0 24 24"><rect fill="none" stroke="currentColor" stroke-width="2" x="3" y="3" width="18" height="18" rx="3"/><circle fill="currentColor" cx="15.5" cy="8.5" r="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M21 17l-5-5-3 3-4-4-6 6"/></svg>
-                      </button>
-                      <button id="header-image-next" class="player-bar-btn" type="button" aria-label="下一张" title="下一张图片">
-                        <svg viewBox="0 0 24 24"><rect fill="none" stroke="currentColor" stroke-width="2" x="3" y="3" width="18" height="18" rx="3"/><circle fill="currentColor" cx="8.5" cy="8.5" r="2"/><path fill="none" stroke="currentColor" stroke-width="2" d="M3 17l5-5 3 3 4-4 6 6"/></svg>
-                      </button>
-                      <span class="player-bar-sep"></span>
-                      <button id="music-save-thumb-pos" class="player-bar-btn" type="button" aria-label="保存缩略图位置" title="保存缩略图位置">
-                        <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/></svg>
-                      </button>
-                    </div>
-                  </div>
-                  <div class="player-bar-right">
-                    <span id="music-library-time" class="music-library-time">00:00 / 00:00</span>
-                    <input id="music-library-progress" class="music-library-progress" type="range" min="0" max="100" step="0.1" value="0" aria-label="音乐播放进度" />
-                    <button id="music-library-mute" class="player-bar-btn" type="button" aria-label="禁音" title="禁音">
-                      <svg class="mute-on-icon" viewBox="0 0 24 24"><path d="M12 3v10.55c-.34-.06-.66-.1-1-.1-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5V7h4V3h-8Z"/></svg>
-                      <svg class="mute-off-icon" viewBox="0 0 24 24"><path d="M12 3v10.55c-.34-.06-.66-.1-1-.1-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5V7h4V3h-8Z"/><line x1="3" y1="3" x2="21" y2="21" stroke="currentColor" stroke-width="2"/></svg>
-                    </button>
-                    <input id="music-library-volume" class="music-library-vol" type="range" min="0" max="100" step="1" value="30" aria-label="音量" title="音量" />
-                  </div>
-                </div>
-
-                <p id="music-library-source" class="music-track-source"></p>
-                <audio id="music-library-audio" preload="metadata"></audio>
-              </div>
-              </div>
-            </details>
-          </section>
-
-          <section id="contact" class="section">
-            <h2>联系我</h2>
-            <p>
-              邮箱：<a href="mailto:jackjack1272@163.com">jackjack1272@163.com</a> |
-              GitHub：<a href="https://github.com/SakuraLoveForever" target="_blank" rel="noreferrer">SakuraLoveForever</a>
-            </p>
-          </section>
+      <section class="dossier-chapter" id="dossier-awards" aria-labelledby="dossier-awards-title">
+        <div class="dossier-chapter-heading">
+          <div><span class="micro dossier-kicker">02 / HONORS</span><h3 id="dossier-awards-title">获奖经历</h3></div>
+          <span class="micro dossier-count">07 条记录</span>
         </div>
-      </div>
-    </main>
-
-    <div id="live2d-widget" class="live2d-widget">
-      <canvas id="live2d-canvas"></canvas>
-      <div id="live2d-dialog" class="live2d-dialog" aria-hidden="true"></div>
-      <button id="live2d-resize-handle" class="live2d-resize-handle" type="button" aria-label="拖动调整看板娘大小" title="拖动调整大小">
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 21H3v-6M15 3h6v6M3 21l7.5-7.5M21 3l-7.5 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </button>
-      <button id="live2d-settings-toggle" class="live2d-settings-toggle" type="button" aria-label="展开看板娘设置" aria-expanded="false" aria-controls="live2d-settings-panel" title="看板娘设置">
-        <span aria-hidden="true"></span>
-      </button>
-      <div id="live2d-settings-panel" class="live2d-settings-panel" aria-label="看板娘设置" inert>
-        <header class="live2d-panel-head"><strong id="live2d-panel-title">看板娘设置</strong><button id="live2d-settings-close" type="button" aria-label="关闭看板娘设置">×</button></header>
-        <div class="control-group">
-          <div class="control-title">看板娘角色</div>
-          <select id="live2d-model" aria-label="选择看板娘角色">
-            <option value="tutu">草莓兔兔</option>
-            <option value="designGenius">设计天才·白</option>
-            <option value="mao">Mao</option>
-            <option value="hiyori">Hiyori</option>
-            <option value="rem">雷姆</option>
-            <option value="ram">拉姆</option>
-            <option value="emilia">艾米利亚</option>
-          </select>
-          <button id="live2d-next-model" type="button">切换看板娘 →</button>
-        </div>
-
-        <div class="control-group">
-          <div class="control-title">看板娘大小 <span id="live2d-size-value">100%</span></div>
-          <!--
-            step 必须是 1：normalizeLive2dSizePercent 会把尺寸夹到视口允许的最大值
-            （例如 1280×720 下是 124%），不是 5 的整数倍。step=5 时浏览器会把
-            input.value 吸附到步进网格 → 滑块显示 125 而实际尺寸是 124，三者不一致。
-          -->
-          <input
-            id="live2d-size"
-            type="range"
-            min="60"
-            max="160"
-            step="1"
-            value="100"
-            aria-label="调节看板娘大小"
-          />
-          <div class="live2d-size-actions"><button type="button" data-live2d-size-step="-10" aria-label="缩小看板娘">−</button><button id="live2d-size-reset" type="button">100%</button><button type="button" data-live2d-size-step="10" aria-label="放大看板娘">＋</button></div>
-        </div>
-      </div>
+        <table class="dossier-table dossier-awards" aria-label="获奖经历">
+          <thead><tr><th scope="col">年份</th><th scope="col">类别</th><th scope="col">竞赛与奖项</th></tr></thead>
+          <tbody>
+            <tr><th scope="row" class="dossier-award-date">—</th><td class="dossier-award-category">机械类</td><td>第一届普通高等学校本科生机械设计基础类课程实践作品竞赛（整机机构类-设计验证类）全国二等奖。</td></tr>
+            <tr><th scope="row" class="dossier-award-date">—</th><td class="dossier-award-category">数学类</td><td>2024年全国大学生数学竞赛非数学A类福建省省一等奖。</td></tr>
+            <tr><th scope="row" class="dossier-award-date">2024</th><td class="dossier-award-category">计算机程序设计类</td><td>第49届ICPC国际大学生程序设计竞赛区域赛上海站铜牌。</td></tr>
+            <tr><th scope="row" class="dossier-award-date">2025</th><td class="dossier-award-category">计算机程序设计类</td><td>2025年中国大学生程序设计竞赛CCPC福建省邀请赛银奖。</td></tr>
+            <tr><th scope="row" class="dossier-award-date">2024/2025</th><td class="dossier-award-category">计算机程序设计类</td><td>2024、2025年团体程序设计天梯赛GPLT全国个人三等奖。</td></tr>
+            <tr><th scope="row" class="dossier-award-date">2025</th><td class="dossier-award-category">计算机程序设计类</td><td>2025年百度之星程序设计大赛省赛银奖。</td></tr>
+            <tr><th scope="row" class="dossier-award-date">2025</th><td class="dossier-award-category">计算机程序设计类</td><td>2025年蓝桥杯C++A组福建省省一等奖，全国个人三等奖。</td></tr>
+          </tbody>
+        </table>
+      </section>
     </div>
+  </div>
+</section>
 
-    <div class="quick-jump">
-      <a class="jump-btn" href="#page-top" aria-label="回到顶部">顶部</a>
-      <a class="jump-btn" href="#page-bottom" aria-label="跳到底部">底部</a>
-    </div>
-
-    <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="true"></div>
-
-    <footer id="page-bottom" class="site-footer">
-      <div class="container">
-        <div class="footer-settings-title" aria-hidden="true">页面设置</div>
-        <fieldset class="settings-group">
-          <legend id="appearance-settings-label">外观</legend>
-        <div class="design-style-switch" aria-label="切换网页风格">
-          <span>风格</span>
-          <div class="design-style-options" role="group" aria-label="选择 Apple、Fuwari Dark 或 AstroPaper Dark 风格">
-            <button class="design-style-btn active" type="button" data-design-style="apple" aria-pressed="true">Apple</button>
-            <button class="design-style-btn" type="button" data-design-style="fuwari" aria-pressed="false">Fuwari Dark</button>
-            <button class="design-style-btn" type="button" data-design-style="astropaper" aria-pressed="false">AstroPaper Dark</button>
+    <section class="section container" id="music" aria-labelledby="music-title">
+      <header class="section-heading">
+        <div><span class="micro section-index">03 / AUDIO</span><h2 id="music-title">音乐收藏</h2></div>
+        <p>按角色浏览收藏，跟随歌词回到想听的那一句。</p>
+      </header>
+      <div class="music-library">
+        <div class="music-group-panel">
+          <div class="music-library-kicker micro">角色目录 <span id="music-collection-count"></span></div>
+          <div id="music-groups" class="music-groups" role="group" aria-label="音乐收藏分组"></div>
+        </div>
+        <div class="music-library-main">
+          <div id="music-artwork" class="music-artwork">
+            <img id="music-artwork-image" alt="" decoding="async">
+            <div class="music-artwork-overlay">
+              <span id="music-artwork-label" class="music-artwork-label micro"></span>
+              <div class="music-artwork-nav" role="group" aria-label="浏览当前分组图片">
+                <button id="music-artwork-prev" class="compact-button" type="button" aria-label="上一张图片">←</button>
+                <output id="music-artwork-position" class="micro"></output>
+                <button id="music-artwork-next" class="compact-button" type="button" aria-label="下一张图片">→</button>
+              </div>
+            </div>
           </div>
+        <div class="player-copy">
+          <span class="micro section-index">当前曲目</span>
+          <h3 id="track-title">正在读取曲目</h3><p id="track-artist"></p>
+          <label class="visually-hidden" for="track-choice">当前角色曲目</label><select id="track-choice" disabled></select>
+          <div class="track-mode-control"><label for="track-mode" class="micro">续播</label><select id="track-mode"><option value="sequential">顺序播放</option><option value="random">随机播放</option></select></div>
         </div>
-        </fieldset>
-        <fieldset class="settings-group">
-          <legend id="animation-settings-label">语录</legend>
-        <div class="quote-category-switch" aria-label="切换语录分类">
-          <span>语录</span>
-          <select id="quote-category-select" class="quote-category-select" aria-label="选择语录分类">
-            <option value="all">全部随机</option>
-          </select>
-          <button id="quote-order-toggle" class="quote-order-btn" type="button" aria-label="切换语录顺序" title="切换正序/倒序">正序</button>
+          <section class="spectrum-display" aria-label="实时音频频谱">
+            <header><span class="micro">实时频谱</span><span class="micro">42 Hz – 16 kHz</span></header>
+            <canvas id="audio-spectrum" aria-hidden="true"></canvas>
+          </section>
         </div>
-        </fieldset>
-        <div class="social-links social-links-bottom">
-          <a class="social-xhs" href="https://www.xiaohongshu.com/user/profile/5e72db210000000001000d66" target="_blank" rel="noreferrer" aria-label="小红书主页" title="小红书">
-            <span class="social-icon" aria-hidden="true"></span>
-          </a>
-          <a class="social-github" href="https://github.com/SakuraLoveForever" target="_blank" rel="noreferrer" aria-label="GitHub主页" title="GitHub">
-            <span class="social-icon" aria-hidden="true"></span>
-          </a>
-          <a class="social-bilibili" href="https://space.bilibili.com/481036572" target="_blank" rel="noreferrer" aria-label="Bilibili主页" title="Bilibili">
-            <span class="social-icon" aria-hidden="true"></span>
-          </a>
-        </div>
-        <p>© <span id="year"></span> Sakura_Love. 保留所有权利。</p>
+      <section class="music-lyrics-panel" aria-labelledby="lyrics-title">
+        <header class="music-lyrics-header">
+          <h3 id="lyrics-title">同步歌词</h3>
+          <p id="lyrics-status" role="status" aria-live="polite"></p>
+        </header>
+        <div id="music-lyrics" class="music-lyrics-scroll" role="region" aria-label="同步歌词，点击歌词跳转" tabindex="0"></div>
+      </section>
       </div>
-    </footer>
+      <div class="player" id="preview-transport">
+        <span class="transport-track" id="transport-track" aria-hidden="true">音乐收藏</span>
+          <div class="transport">
+            <div class="transport-buttons">
+              <button id="track-prev" class="icon-button" type="button" aria-label="上一首"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 5v14m13-13L9 12l10 6z"/></svg></button>
+              <button id="track-play" class="icon-button play-button" type="button" aria-label="播放"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z"/></svg></button>
+              <button id="track-next" class="icon-button" type="button" aria-label="下一首"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 5v14M5 6l10 6-10 6z"/></svg></button>
+            </div>
+            <div class="seek-control"><output id="track-elapsed" for="track-progress">0:00</output><input id="track-progress" aria-label="播放进度" type="range" min="0" max="1000" value="0" disabled><output id="track-length" for="track-progress">0:00</output></div>
+            <div class="volume-control"><button id="track-mute" class="icon-button" type="button" aria-label="静音" aria-pressed="false" title="静音"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4zm12 0a4 4 0 0 1 0 6m2-8a7 7 0 0 1 0 10"/></svg></button><input id="track-volume" type="range" aria-label="音量" min="0" max="35" value="8"><span id="track-volume-label" class="micro" aria-hidden="true">8%</span></div>
+          </div>
+        <audio id="audio" preload="metadata"></audio>
+      </div>
+      <p id="audio-status" class="status-line" aria-live="polite"></p>
+    </section>
 
-    <script src="live2d-widget-v3-main/Core/live2dcubismcore.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/pixi.js@6.5.10/dist/browser/pixi.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/pixi-live2d-display@0.4.0/dist/cubism4.min.js"></script>
+    <section class="section contact-section container" id="contact" aria-labelledby="contact-title">
+      <div><span class="micro section-index">04 / CONTACT</span><h2 id="contact-title">保持联系</h2><p>欢迎交流开发、研究和开源项目。</p></div>
+      <div class="contact-links"><a id="contact-email" class="text-link" hidden>邮件 <span aria-hidden="true">↗</span></a><a id="contact-github" class="text-link" target="_blank" rel="noopener" hidden>GitHub <span aria-hidden="true">↗</span></a><button id="contact-copy" class="compact-button" type="button" disabled>复制邮箱</button></div>
+    </section>
+    <p id="data-error" class="container status-line" role="alert" hidden>内容载入失败。请刷新页面后再试。</p>
+  </main>
 
-    
-    <script>
-var quotesData={
-"杂":[
-"最怕你一生庸碌无为，却总是安慰自己平凡可贵",
-"很多时候，我们咀嚼自己小小的悲欢，忘了更大的世界",
-"暗夜的羽翼，带我杀出重围",
-"已知乾坤大，犹怜草木青",
-"念念不忘，必有回响",
-"人终会被年少不可得之物困其一生",
-"璞玉有缺便是王",
-"我已经没兴趣给别人留下好印象了，你所见既是我，好与坏都不反驳",
-"摆脱低俗的多巴胺 ， 追随高级的内啡肽",
-"以你之姓，冠我之名",
-"我始终认为，为了迷茫的未来，我们应该拼一把",
-"原来喜欢一个人第一感觉竟然是自卑",
-"循环的圆，不循环的缘",
-"小赵和大正的关系就像是筋疲力尽的萧炎和气定神闲的药老",
-"玫瑰捧起篝火，追忆她年少时爱的日落",
-"只有那曾一同欣赏过的月光，依旧在雨后的水洼里荡漾",
-"生活纵然时一地鸡毛，但也总有能让你嘴角上扬的时刻",
-"三里清风三里路，步步清风，再无你",
-"承诺时一个骗子给一个傻瓜的东西",
-"故事不能重写，谁也回不到过去",
-"他朝若是同淋雪，此生也算共白头，白头若是雪可替，世上何来苦心人",
-"真正的成熟时在看到过世间所有的肮脏与不堪后，内心还能向往积极与温暖",
-"一个人的单程旅途，一个人的朝朝暮暮，一个人的韶华倾负！你的名字，是我见过的最短的情诗",
-"事以密成，语以泄败，成大事者往往都是守口如瓶的人",
-"光而不耀，静水流深",
-"追风赶月莫停留，平芜尽处是春山",
-"究竟是怎样的结局才配得上这一路的颠沛流离",
-"幸福的只是童话，纠结的才是人生",
-"欲加之罪，何患无辞",
-"有些时间错过一次，好比错过一生",
-"她是踏碎星河落入我梦境的幻想",
-"伤心桥下春波绿，曾是惊鸿照影来",
-"但行好事，莫问前程",
-"屋舍简陋，抬头无愧见先贤 ; 金碧辉煌，双目不敢对英烈",
-"你拯救世界，我拯救你",
-"在你之前，我没有一件像样的心事.在你之后，我没有拿得出手的痛苦.",
-"滚筒洗衣机不能没有工业质保",
-"人或者就是为了樱岛麻衣",
-"幸福转瞬即逝，痛失挚爱无所适从. 善意滴水穿石，延续希望有始有终.",
-"大城市容不下肉体 ， 小城市容不下灵魂",
-"以战友的名义 ， 给予彼此恋人般的关心",
-"记得向前看，别烂在过去和梦里。",
-"回眸一笑百媚生 ， 六宫粉黛无颜色",
-"此时相望不相闻 ， 愿逐月华流照君",
-"这个世界从来没有真正的强者 ， 只有想要变强的人",
-"少时看重的 ， 年长后却视若鸿毛 ; 少时看轻的 ， 年长后却视若泰山",
-"红叶最多情 ， 一曲寄相思",
-"忽魂悸以魄动，恍惊起而长嗟",
-"生活纵然是一地鸡毛 ， 但也总有能让你嘴角上扬的时刻",
-"你看吧，高耸入云的天路总有人种满花的",
-"欲买桂花同载酒，终不似，少年游",
-"牧之原翔子：本不想再次干涉你的生活，但是你记得我，那么我将用最美的笑容回应你",
-"所爱隔山海，山海皆可平，难平是人心",
-"将军枯骨无人问，戏子家事天下知",
-"幸得识卿桃花面，从此阡陌多暖春",
-"勇敢的人先享受世界",
-"一朝被蛇咬，十年怕井绳",
-"以为只靠努力就能无所不能，这是一种傲慢",
-"狂妄是需要本事的，而我正好有",
-"帮我们的未必一定是朋友，朋友也未必会帮我们",
-"桃园之中唱恋歌，净土之上舞极乐",
-"昆山玉碎凤凰叫，芙蓉泣露香兰笑",
-"日拱一卒，功不唐捐",
-"与其互为人间，不如自成宇宙",
-"倾巢之下，焉有完卵",
-"不知江月待何人，但见长江送流水",
-"共情能力好像是对心软的人的惩罚，自己的生活一团乱麻，还是会为世界上无能为力的事情心痛",
-"在这个暧昧至极的时代，小说里的爱情至死不渝",
-"烟花易逝，人情长存",
-"即便未尝死亡之至，却已知晓珍惜彼时。礼弥未懂命中之意，千纮已知深爱彼此！",
-"活着为了樱岛麻衣，死了为了散华礼弥",
-"一手慈悲买人心，一手雷霆震宵小",
-"明修栈道，暗度陈仓",
-"得妻如此，夫复何求",
-"沉舟侧畔千帆过，病树前头万木春",
-"物是人非事事休，欲语泪先流",
-"烟花装饰了整个星空，你却装饰了她的梦",
-"吾心吾行澄如明镜，所作所为皆为正义",
-"世界上只有一种英雄主义，就是看清世界的真相之后仍然爱它",
-"大都好物不坚牢，彩云易散琉璃脆",
-"久旱逢甘露，他乡遇故知，洞房花烛夜，金榜题名时。",
-"贤妻扶我凌云志，我还贤妻万两金",
-"原来，所有向上生长的胜景，都离不开日复一日的向下扎根",
-"补番过程确实令人着迷，补完后就会去找各种图片，oped背景音乐来弥补这番完结所带给自己的空洞感，或许这就是动漫的迷人之处",
-"已许国，难许卿",
-"拒绝了世俗的胭脂，宴请了年少的自己",
-"尊严只在剑锋之上，真理只在大炮射程之内",
-"得道多助，失道寡助",
-"谨以此歌，献给我逝去的童年",
-"放弃不难，但坚持一定很酷",
-"立于浮华之世，奏响天籁之音",
-"今当远离，临表涕零，不知所言",
-"树欲静而风不止，子欲养而亲不待",
-"伟大的动画，就是抹去了时间的刻度，跨越了空间的距离，始终完成了陪伴这两个字。",
-"有人在殿堂放了把火，有人在那废墟中开出了花朵。",
-"悲剧是一种艺术，但是我喜欢大团圆结局",
-"我很好奇——冰菓\n\n我不高兴——境界的彼方\n\n我想知道——紫罗兰永恒花园",
-"欲戴王冠，必承其重",
-"君生于小国而并非小人",
-"君子论迹不论心 论心世上无完人",
-"想要瓦解一个民族，只要抽掉男人的脊梁和血性，拿走女人的廉耻和善良",
-"当知足凌驾于欲望之上，幸福将贯彻人生",
-"扛住了四月，忍住了花名，最后在cl哭成智障",
-"有一种谎言，以死亡为真相。《四月是你的谎言》\n有一种寻花，以永别为代价。《未闻花名》\n为了两千小时的记忆，我忍痛伴你。《可塑性记忆》\n这是岸边与潮汐的物语。《CLANNAD》",
-"意义本身，就在于发生",
-"能从命运的围追堵截中脱出而不失平和，可谓真正的栋梁和大材。",
-"世上第一快乐的人就是不需对别人负责的人，第二快乐的人就是从不回头看的人",
-"即使双眼不愿再接纳世界，可她还是用手轻抚万物的脉搏与温度",
-"恋人之间应该用名字称呼",
-"少女的脸红胜过千言万语",
-"我没有勇气成为你的过去，所以我想参与你的未来",
-"成熟的标志从来不是学会嘲笑别人的幼稚，而是懂得在复杂的世界里，依然珍视那些简单的美好。",
-"回眸一笑百媚生，六宫粉黛无颜色",
-"接收高等教育是让你对知识充满向往，不是让你有高人一等的傲慢与偏见",
-"事了拂衣去，深藏功与名",
-"不听老人言，吃亏在眼前。尽信老人言，终生未向前。",
-"一饭之德必偿 睚眦之怨必报",
-"欲买桂花同载酒，终不似，少年游",
-"重剑无法穿心甲，耳边轻语最攻心",
-"人生最好的三个词，“虚惊一场”，“失而复得”，“久别重逢”。",
-"陌上花开，可缓缓归矣",
-"朱颜辞镜花辞树，最是人间留不住",
-"后来啊，有人似你三分，我便慌了神",
-"战士军前半死生，美人帐下犹歌舞。",
-"相濡以沫，不如相忘于江湖",
-"他人所得非你之失",
-"笑贫不笑娼，救急不救穷",
-"宁惹白头翁，莫欺少年郎",
-"行不更名，坐不改姓，如假包换。",
-"真正有思考能力的人都知道，用三观来评判一部文学作品，是这个世界上最浅薄最无聊也最幼稚的做法",
-"世界不是非黑即白的，也不是扁平化的，从来都没有绝对正确的三观",
-"宁做狂风里披头散发的野木，莫为温室中姿态优雅的病梅",
-"谎言不会伤人，真相才是快刀",
-"第一次输入提示词，它返给我的不是图，是之前所有想象力的欠条。",
-"从来没有正确的答案，我们都在美化那条未曾涉足的道路，每一段人生，都是愿赌服输的等价交换",
-"目之所及，皆是回忆；心之所想，皆是过往；眼之所看，皆是遗憾",
-"故乡承载不了肉体，远方承载不了灵魂。终究是故乡的阑珊灯火，映不出远方的星辰闪烁",
-"“不是歌变好听了，而是我们都有故事了”"
-],
-"冰菓":[
-"折木弄花千蝶反田，蔷薇穹下旷世恋语",
-"令人绝望的差距会产生期待"
-],
-"龙族":[
-"\"我们都是小怪兽，有一天会被正义的奥特曼杀死。” 是啊，你是小怪兽，可小怪兽也有小怪兽的好朋友，孤独的小怪兽们害怕得靠在一起，但如果正义的奥特曼要来杀你，我就帮你把你把正义的奥特曼杀死。",
-"我们都是小怪兽，可是如果正义的奥特曼来了，我就帮你杀死他。可是我答应了，却没有做到。",
-"落尽红樱君不见，轻绘梨花泪沾衣。 炎炎夏日弥弥忘，江阔楚天子未航。",
-"你以为她是公主她拥有全世界，可她认为她只拥有你和她的玩具们",
-"同一条路，和某些人一起走，就长的离谱，和另外一些人走，就短得让人舍不得迈步子。",
-"爱意随风起，风止意难平",
-"如果世界真的不喜欢你，那世界就是我的敌人了。",
-"“04.24，和Sakura去东京天空树，世界上最暖和的地方在天空树的顶上。” \n\n“04.26，和Sakura去明治神宫，有人在那里举办婚礼。”\n\n “04.25，和Sakura去迪士尼，鬼屋很可怕，但是有Sakura在，所以不可怕。” \n\n“Sakura最好了。”",
-"总有一天，当孤独的重量超过了极限，它就会崩塌，雪崩的狂潮会把整个世界都吞噬",
-"凡王之血，必以剑终\n\n汝必以痛，偿还儹越\n\n汝必以眼，偿还狂妄\n\n汝必以血，偿还背叛\n\n吾重临世界之日，诸逆臣皆当死去",
-"路旁青衣树上斜，\n\n\n明眸杉影叹妃曦。\n\n\n落尽红樱君不见，\n\n\n轻绘梨花泪沾衣。",
-"Sakura最好了(Sakura daiyisiki)",
-"当楚子航三度暴血和凯撒一起也打不过源稚生时，他就知道他杀的到底时夏弥还是耶梦加得",
-"凯撒加图索先生，那把零钱十分烫手吧，是否把你的骄傲烫穿了呢，你那引以为傲的镰鼬让你清楚的听到那个姑娘全身的骨头被撞碎的所有声音。\n\n楚子航先生，当三度暴血的你与二度暴血的凯撒联手也无法战胜源稚生的时候。你明白你杀得究竟是夏弥还是耶梦加得了吗？当然啦，阳光下再也不会有女孩低下头来亲吻你的脸了。\n\n路明非先生，高天原的酒好喝吗，是否把你的懦弱浇灭了呢。她给你准备了张试卷，无论你写什么她都会给你满分，但你缺考了。十万零三百二十张花票都留不住你，所以你花了四分之一生命也留不住她啦。”"
-],
-"斗破苍穹":[
-"在这个暧昧至极的时代，小说里的爱情至死不渝",
-"熏儿是青梅竹马，彩麟是责任，小医仙是红颜知己，只有云韵是初恋",
-"小医仙只是萧炎一生中的一道彩虹，而萧炎却是小医仙的整片苍穹",
-"三十年河东 ， 三十年河西 ， 莫欺少年穷"
-],
-"武动乾坤":[
-"如墨玄衣，如银长发",
-"上穷碧落下黄泉，两处茫茫皆不见",
-"傻瓜……哪有什么冰主，我一直……都是应欢欢啊……",
-"我走遍轮回，只为与你相遇",
-"有玉微凉，是为璎琅",
-"手如柔荑，肤如凝脂",
-"走遍轮回，只为与你相遇。\n\n踏遍红尘，只为寻你归来！\n\n上穷碧落下黄泉，我要把你找回来！"
-],
-"大主宰":[
-"行不更名，坐不改姓，如假包换。",
-"择日不如撞日",
-"良禽择木而栖",
-"螓首蛾眉，巧笑倩兮，美目盼兮。",
-"人为刀殂，我为鱼肉",
-"天堂有路你不走，地狱无门你闯进来！",
-"螳臂当车，蚍蜉撼树",
-"年少出北灵，今朝登天门",
-"负手而立，渊渟岳峙，犹如擎天之柱，可挽狂澜，可救天倾。",
-"毕生修炼所为何，不就是为了能够守护自己所在乎的人与物，不就是为了在这种时刻，能够挺身而出，力挽狂澜，受那万人敬仰吗？"
-],
-"CLANND":[
-"雪中智代雨中杏",
-"Clannad——Call life as natality， noticing， accompaning， death. 人生即是到来、相遇、陪伴、离开",
-"有一种羁绊，叫家族，对于世界来说，你是一个人，对于我来说，你就是整个世界。\n\n——冈崎朋也 \n\n有一种希望，叫奇迹，只要有你在，哪怕前途艰险，布满荆棘，我也能鼓起勇气迎接未来。 ——古河渚 \n\n有一种责任，叫父亲，我可以放弃梦想，我可以归于平凡，唯独不能放弃你。\n\n——古河秋生\n\n有一种信念，叫做坚强，就算是哭，也是在完成自己的使命之后。 \n\n——古河早苗 \n\n有一种心愿，叫祝福，只要你能得到幸福，那么我也能幸福。\n\n——伊吹风子\n\n有一种勇气，叫孤独，纵使世界上只剩我孤身一人，也不会忘记曾经的感动。 \n\n——坂上智代 \n\n有一种牵挂，叫父母，即使天各一方，阴阳两隔，思念也能传达给远方的你。 \n\n——一之濑琴美 \n\n有一种情义，叫姐妹，就算是放弃自己的幸福，也要竭尽全力为她争取。 \n\n——藤林杏\n\n有一种友情，叫信任，即便是自己最珍爱的宝物，只要交给他就没有任何问题。\n\n——春原阳平\n\n有一种感动，叫clannad，时光流逝，岁月变迁，但这份感动，我们永远铭刻在心。\n\n——所有深爱着clannad的人",
-"雪中智代雨中杏，樱花树下古河渚。 图书馆中小琴美，资料室里有纪宁。 春原兄妹路边走，古河夫妻店里忙。 海星风子随风去，花田丛中冈崎汐。一座小镇，一个家族，一生太短，回忆太长。写作CLANNAD，译作经典，读作人生。",
-"雪中智代雨中杏，樱下小渚花田汐",
-"因为遇见你，我的世界才有了色彩",
-"无论怎样，请不要后悔遇见我",
-"前天，我看见了一只兔子；昨天，是一头鹿；而今天，则是你",
-"你的妈妈还是个什么样的人呀？\n\n嗯……\n\n非常爱哭的人\n\n但是，很努力地把汐生下来的人\n\n还有，她是爸爸非常喜欢的人",
-"曾经我迷信科学",
-"写作cl读作人生",
-"写作CLANNAD，译作经典，读作人生",
-"潮鸣起万物泣，潮鸣落万物寂",
-"与其说它在讲述青春，不如说它在描绘人生"
-],
-"辉夜大小姐想让我告白":[
-"犹豫就会败北，果断就会白给",
-"因为我一直在注视着你啊！",
-"欲问此夜君何意，漫天昭然皆吾心",
-"只要你向我告白，肯定是百分百成功的啊"
-],
-"Charlotte":[
-"【C】ollapse - 崩坏 \n\n【H】ypnotism - 催眠 \n\n【A】scertainment - 能力者探知 \n\n【R】emove memories - 消除记忆 \n\n【L】ooting - 掠夺 \n\n【O】bscure - 隐身 \n\n【T】ime leap - 时间跳跃 \n\n【T】eleport - 瞬间(高速)移动/【T】ransmission - 穿透 \n\n【E】vocation - 招魂/ 【E】mblaze - 点燃",
-"这个世界上，有很多事是可以靠时间冲淡的，虽然也有一些连时间也无可奈何。",
-"――太好了，你终于醒了\n\n――那个……你是谁啊？\n\n――你不记得我了吗？也难怪，一个人承受了那么多的能力，大脑受不了是很正常的，我叫友利奈绪，是你的恋人哦……"
-],
-"紫罗兰永恒花园":[
-"花无凋零之日，意有传递之时，爱情亘古不变，紫罗兰永世长存。",
-"窈窕淑女，君子好逑。求之不得，寤寐思服。",
-"紫罗兰的花语是爱",
-"不存在不必送达的信件",
-"烽火连三月，家书抵万金",
-"你将不再是道具，而是人如其名的人",
-"不论春夏秋冬，四季轮转，唯独有少佐的季节迟迟不来。",
-"有人在殿堂放了把火，有人在那废墟中开出了花朵。",
-"以你之姓，冠我之名",
-"只要呼唤你的名字，我们的牵绊就永远不会消逝",
-"三色堇的花语\n\n1：思念 \n\n2：纯洁、等待 \n\n3：沉默不语、无言的爱",
-"以前我想，要是还能再见面，我想向你道个歉，不过，我现在只想把你塞进麻袋里，然后丢到薇尔莉特跟前",
-"用最冰冷的手，传递最温暖的爱。"
-],
-"EVA":[
-"她真实的一面是不会让我们这些外人看到的啊，这不就说明你们是一家人嘛",
-"为什么人一多，就必须要这么热闹呢",
-"直到何谓痛苦，才能温柔待人"
-],
-"末日时在做什么有没有空可以来拯救吗":[
-"如果幸福有颜色，那一定是终末之红染尽的蓝色。",
-"比起踌躇不前，一步一步地前进就好，即便昨天的足迹消失不见，就算明天的路途晦暗不清，即便这样，我也不愿做改变过去的无用功，不愿一味地悲叹未来，我只想感受现在，因为不管如何抗争，时间总是在推着你前进",
-"忘记的名字还可以重新记住，但是失去的回忆却无法挽回",
-"抱歉，我已经无法获得幸福了，因为我注意到了，我早已经是……幸福的人了",
-"幸福只有当事人知道，别人无从得知，决定或者否定别人的幸福，只是自以为是而已。不过，能带给别人幸福的人，总是那些坚持自以为是到底的人吧",
-"在太阳西斜的这个世界，置身天上之森。等这场战争结束后，不归之人与望眼欲穿的众人，人人本着正义之名，长存不灭的过去、逐渐消逝的未来。我回来了，纵使日薄西山，即使看不见未来，此时此刻的光辉，盼君勿忘。————世界上最幸福的女孩"
-],
-"Angel Beats":[
-"音无结弦之时，天使跃动之心。立于浮华之世，奏响天籁之音。"
-],
-"缘之空":[
-"无妹恨穹不是妹，有妹恨妹不成穹",
-"春日原野悠穹下，凌云苍穹无天涯"
-],
-"DARLING in the FRANXX":[
-"鹤望兰无凋零之时，比翼鸟永世长存",
-"明天天气又如何？现在的你，我预测不来",
-"只要我们比翼而飞，便能够飞到天涯海角",
-"分别和相逢反复交替，我们就这样长大成人",
-"我们因偶然相逢，又因必然相吸引"
-],
-"可塑性记忆":[
-"愿你有朝一日，能和所爱之人再度萍水相逢",
-"命运之环轮回反复，思绪终将合而为一",
-"因为悲伤，所以一直微笑",
-"幸福并没有一定的模样。烛光前的甜言蜜语，绝对是幸福的一种表情。但寒风中的眼泪婆娑，也可能会是幸福的相貌。"
-],
-"信条":[
-"这世间暮色四合，黄昏之时无故人"
-],
-"罪恶王冠":[
-"集接受了世界的一切承担了一切的善与恶，楪祈接受了集的一切",
-"樱花满地集于我心，楪舞纷飞祈愿相随",
-"为王的诞生献上血与泪编制的荆棘王冠"
-],
-"魔女之旅":[
-"我本可以忍受黑暗 如果我从未见过光明",
-"Q：那么，请答题，漫步在清澈蓝天之下，如果有人在一旁，定会被吸引住目光，有着闲月羞花般美貌的魔女，究竟是谁呢?\n\nA：那就是身在旅途，编织着我和我们的故事 《魔女之旅》的人。没错，就是我。"
-],
-"斩赤红之瞳":[
-"我的坚强就是南瓜的强大"
-],
-"终结的炽天使":[
-"只要反派长的好，三观跟着五官跑"
-],
-"葬送的芙丽莲":[
-"您想要了解我这件事，让我喜悦得无以复加"
-],
-"活着":[
-"他说的话就像是一把钝刀子在割我的脖子，脑袋掉不下来，倒是疼得死去活来。",
-"治不了才好，哪有钱治病。",
-"少年去游荡，中年想掘藏，老年做和尚。"
-]
-};
-window.quotesData=quotesData;
-</script>
+  <footer id="site-footer" class="container site-footer"><span>SAKURA LOVE</span><a href="#top">回到首屏 ↑</a></footer>
+  <div id="feedback" class="feedback" role="status" hidden></div>
 
-    <script src="particle-network.min.js?v=20261006-6"></script>
-    <script src="assets/vendor/motion-14.0.0.js"></script>
-    <script src="assets/live2d/character-quotes.js?v=20261027-character-quotes"></script>
-    <script src="script.js?v=20261027-live2d-visible-drag-bounds"></script>
+  <dialog id="command-dialog" aria-labelledby="command-title">
+    <div class="dialog-head"><h2 id="command-title">页面快捷搜索</h2><button class="icon-button dialog-close" aria-label="关闭" data-close>×</button></div>
+    <label class="visually-hidden" for="command-input">搜索页面和作品</label><input id="command-input" class="command-input" type="search" autocomplete="off" placeholder="搜索页面或作品">
+    <div id="command-list" class="command-list"></div>
+    <div class="micro command-help">↑ ↓ 移动 <span>Enter 打开</span> Esc 关闭</div>
+  </dialog>
 
-    <script>
-(function(){
-  var cat = localStorage.getItem("quoteCategory") || "all";
-  var sel = document.getElementById("quote-category-select");
-  
-  function updateQuotes(){
-    if (cat === "all") {
-      var all = [];
-      for (var k in quotesData) { if (quotesData.hasOwnProperty(k)) all = all.concat(quotesData[k]); }
-      clickTexts = all;
-    } else if (quotesData[cat]) {
-      clickTexts = quotesData[cat];
-    }
-  }
-  
-  // Populate select
-  if (sel) {
-    var keys = Object.keys(quotesData);
-    for (var i = 0; i < keys.length; i++) {
-      var k = keys[i];
-      var opt = document.createElement("option");
-      opt.value = k;
-      opt.textContent = k;
-      sel.appendChild(opt);
-    }
-    sel.value = cat;
-    sel.addEventListener("change", function(){
-      cat = sel.value;
-      localStorage.setItem("quoteCategory", cat);
-      updateQuotes();
-    });
-  }
-  
-  updateQuotes();
-})();
-</script>
 
+  <dialog id="preferences-dialog" aria-labelledby="preferences-title">
+    <div class="dialog-head"><h2 id="preferences-title">显示设置</h2><button class="icon-button dialog-close" aria-label="关闭" data-close>×</button></div>
+    <fieldset><legend>深色强调色</legend><div class="accent-list"><button type="button" data-accent-choice="violet">光谱紫</button><button type="button" data-accent-choice="cyan">冰川蓝</button><button type="button" data-accent-choice="silver">钛银</button></div></fieldset>
+    <label class="theme-preset-control" for="site-theme"><span>页面配色主题</span><select id="site-theme" aria-label="页面配色主题"></select></label>
+    <label class="motion-control"><span>减少动效</span><input id="reduce-motion" type="checkbox"></label>
+    <label id="avatar-setting" class="motion-control" hidden><span>自定义头像</span><input id="site-avatar" type="file" accept="image/*"></label>
+  </dialog>
 </body>
 </html>

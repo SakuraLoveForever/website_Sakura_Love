@@ -1,0 +1,25 @@
+.round-socials {
+  display: flex;
+  gap: 10px;
+  margin-top: 22px;
+}
+.social-round {
+  --social-mark: #f0efea;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--social-mark);
+  transition: background .18s, border-color .18s, transform .18s;
+}
+.social-round--bilibili { --social-mark: #83d4f5; }
+.social-round--xhs { --social-mark: #ff8296; }
+.social-round svg { width: 19px; height: 19px; fill: currentColor; stroke: none; }
+.social-round:hover {
+  transform: translateY(-2px);
+  background: color-mix(in srgb, var(--social-mark) 11%, var(--surface));
+  border-color: var(--social-mark);
+}
