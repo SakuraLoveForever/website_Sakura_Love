@@ -197,23 +197,21 @@
               </div>
             </div>
             <div class="music-detail">
-              <div class="music-tabs" role="tablist" aria-label="音乐内容">
-                <button id="music-tab-songs" role="tab" type="button" aria-selected="true" aria-controls="music-songs-panel" tabindex="0">代表歌曲</button>
-                <button id="music-tab-lyrics" role="tab" type="button" aria-selected="false" aria-controls="music-lyrics-panel" tabindex="-1">同步歌词</button>
-                <button id="music-tab-spectrum" role="tab" type="button" aria-selected="false" aria-controls="music-spectrum-panel" tabindex="-1">实时频谱</button>
-              </div>
-              <section id="music-songs-panel" role="tabpanel" aria-labelledby="music-tab-songs">
+              <section id="music-songs-panel" aria-labelledby="music-songs-title">
+                <header class="music-songs-header"><h3 id="music-songs-title">本番歌单</h3><output id="music-track-count"></output></header>
                 <div id="music-playlist" class="music-playlist" role="group" aria-label="当前番剧歌单"></div>
                 <p id="music-playlist-note" class="music-playlist-note"></p>
               </section>
-              <section id="music-lyrics-panel" class="music-lyrics-panel" role="tabpanel" aria-labelledby="music-tab-lyrics" hidden>
-                <header class="music-lyrics-header"><h3 id="lyrics-title">同步歌词</h3><p id="lyrics-status" role="status" aria-live="polite"></p></header>
-                <div id="music-lyrics" class="music-lyrics-scroll" role="region" aria-label="同步歌词，点击歌词跳转" tabindex="0"></div>
-              </section>
-              <section id="music-spectrum-panel" class="spectrum-display" role="tabpanel" aria-labelledby="music-tab-spectrum" hidden>
-                <header><span class="micro">真实音频 · 实时频谱</span><span class="micro">42 Hz – 16 kHz</span></header>
-                <canvas id="audio-spectrum" aria-hidden="true"></canvas>
-              </section>
+              <div class="music-live-panels">
+                <section id="music-lyrics-panel" class="music-lyrics-panel" aria-labelledby="lyrics-title">
+                  <header class="music-lyrics-header"><h3 id="lyrics-title">同步歌词</h3><p id="lyrics-status" role="status" aria-live="polite"></p></header>
+                  <div id="music-lyrics" class="music-lyrics-scroll" role="region" aria-label="同步歌词，点击歌词跳转" tabindex="0"></div>
+                </section>
+                <section id="music-spectrum-panel" class="spectrum-display" aria-labelledby="spectrum-title">
+                  <header><h3 id="spectrum-title" class="micro">真实音频 · 实时频谱</h3><span class="micro">42 Hz – 16 kHz</span></header>
+                  <canvas id="audio-spectrum" aria-hidden="true"></canvas>
+                </section>
+              </div>
             </div>
           </div>
         </div>

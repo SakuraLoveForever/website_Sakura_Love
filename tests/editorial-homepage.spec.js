@@ -76,7 +76,7 @@ test('正式主页显示已审核的作品、经历和音乐目录', async ({ pa
   const akame = page.getByRole('group', { name: '当前番剧角色' }).getByRole('button', { name: '赤瞳', exact: true });
   await expect(akame).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#track-title')).toHaveText(/^Skyreach\b/);
-  await expect(page.locator('#music-playlist .music-track')).toHaveCount(12);
+  await expect(page.locator('#music-playlist .music-track')).toHaveCount(4);
   await expect(page.getByRole('slider', { name: '音量' })).toHaveValue('8');
   expect(await page.locator('#audio').evaluate(audio => audio.volume)).toBeCloseTo(.08);
 });

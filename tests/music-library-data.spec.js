@@ -116,3 +116,38 @@ test('all seven original Re:0 audio files remain catalogued without duplicate ph
   }
   expect(catalog.tracks.find(track => track.role === 'rezero').title).toBe('Memento');
 });
+
+
+test('赤瞳三个角色共享四首相同音源，原始重复文件仍保留', () => {
+  const data = readData();
+  for (const id of ['esdeath', 'mine']) expect(data.musicGroups.find(group => group.id === id).playlistGroup).toBe('akame');
+  expect(data.tracks.filter(track => ['akame', 'esdeath', 'mine'].includes(track.group))).toHaveLength(4);
+  for (let number = 1; number <= 4; number++) {
+    const original = sha256(fs.readFileSync(path.join(root, `assets/music/akame/${number}.mp3`)));
+    for (const id of ['esdeath', 'mine']) expect(sha256(fs.readFileSync(path.join(root, `assets/music/${id}/${number}.mp3`)))).toBe(original);
+  }
+  // The two Torikago recordings have different durations and remain distinct songs.
+  expect(data.tracks.filter(track => track.group === '02' && /トリカゴ/.test(track.title))).toHaveLength(2);
+});
+
+test('每部番剧的有效歌单不重复相同音频，保留不同录音版本', () => {
+  const data = readData();
+  for (const series of data.musicSeries) {
+    const groups = new Set(series.groups.map(id => {
+      const group = data.musicGroups.find(group => group.id === id);
+      return group.playlistGroup || group.id;
+    }));
+    const playable = data.tracks.filter(track => groups.has(track.group) && track.url);
+    const hashes = playable.map(track => sha256(fs.readFileSync(path.join(root, track.url))));
+    expect(new Set(hashes).size, `${series.id}: ${playable.map(track => track.url).join(', ')}`).toBe(playable.length);
+  }
+  expect(data.tracks).toHaveLength(31);
+  const versions = data.tracks.filter(track => track.group === 'toki' && ['Euterpe', 'エウテルペ'].includes(track.title));
+  expect(versions).toHaveLength(2);
+  expect(new Set(versions.map(track => sha256(fs.readFileSync(path.join(root, track.url))))).size).toBe(2);
+  for (const [role, shared] of [['kaguya', 'iroha'], ['yachiyo', 'iroha'], ['shinoa', 'krul']]) {
+    expect(data.musicGroups.find(group => group.id === role).playlistGroup).toBe(shared);
+    expect(sha256(fs.readFileSync(path.join(root, `assets/music/${role}/1.mp3`))))
+      .toBe(sha256(fs.readFileSync(path.join(root, `assets/music/${shared}/1.mp3`))));
+  }
+});

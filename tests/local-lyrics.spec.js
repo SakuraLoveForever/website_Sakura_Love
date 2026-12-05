@@ -29,7 +29,6 @@ test('本地歌词请求乱序完成时旧曲目不覆盖当前曲目', async ({
     'fixture-stay': { payload: { ...stay, lyric: '[00:01.00]STAY_FIXTURE' } },
   });
   await page.getByRole('button', { name: /Stay Alive/ }).click();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#music-lyrics')).toHaveText('STAY_FIXTURE');
   await page.waitForTimeout(1100);
   await expect(page.locator('#music-lyrics')).toHaveText('STAY_FIXTURE');
@@ -39,7 +38,6 @@ test('普通歌词保留所有段落，不伪造时间轴或跳转按钮', async
   await openLocal(page, [wishing], {
     'fixture-wishing': { payload: { ...wishing, synced: false, lyric: '第一段第一行\n第一段第二行\n\n第二段内容\n\n第三段内容' } },
   });
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#music-lyrics')).toBeVisible();
   await expect(page.locator('#music-lyrics')).toContainText('第一段第二行');
   await expect(page.locator('#music-lyrics')).toContainText('第二段内容');
@@ -52,7 +50,6 @@ test('纯音乐缓存恢复纯音乐状态而不渲染占位歌词', async ({ pa
   await openLocal(page, [wishing], {
     'fixture-wishing': { payload: { ...wishing, instrumental: true, lyric: '[00:00.00]纯音乐，请欣赏' } },
   });
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('纯音乐');
   await expect(page.locator('#music-lyrics')).toBeHidden();
 });
@@ -63,13 +60,10 @@ test('同名不同音频版本不共享缓存，时长错配缓存也不载入',
     'fixture-full': { payload: { ...full, lyric: '[00:01.00]WRONG_FULL_VERSION' } },
     'fixture-wishing': { payload: { ...wishing, match: { duration: 356.565624 }, lyric: '[00:01.00]WRONG_WISHING_VERSION' } },
   });
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('当前版本暂无同步歌词');
   await expect(page.locator('#music-lyrics')).toBeHidden();
   await page.locator('[data-series="darling"]').click();
-  await page.getByRole('tab', { name: '代表歌曲' }).click();
   await page.locator('#music-playlist button').nth(2).click();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('当前版本暂无同步歌词');
   await expect(page.locator('#music-lyrics')).toBeHidden();
 });
@@ -80,7 +74,6 @@ test('本地缓存载入错误与缺失状态区分', async ({ page }) => {
   });
   await page.route('**/assets/lyrics/fixture-wishing.json', route => route.fulfill({ status: 500, body: 'Broken local file' }));
   await page.reload();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('本地歌词载入失败，请刷新后重试');
   await expect(page.locator('#music-lyrics')).toBeHidden();
 });
@@ -127,25 +120,18 @@ test('真实本地缓存断开全部外网及API仍区分同步、普通、纯�
     return route.continue();
   });
   await page.goto('/');
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('当前版本暂无同步歌词');
   await expect(page.locator('#music-lyrics')).toBeHidden();
-  await page.getByRole('tab', { name: '代表歌曲' }).click();
   await page.getByRole('button', { name: /Stay Alive/ }).click();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('普通歌词 · 无时间轴');
   const plain = JSON.parse(fs.readFileSync('assets/lyrics/audio-emilia-1.json', 'utf8'));
   await expect(page.locator('#music-lyrics')).toHaveText(plain.lyric.trim());
   await expect(page.locator('#music-lyrics button')).toHaveCount(0);
-  await page.getByRole('tab', { name: '代表歌曲' }).click();
   await page.getByRole('button', { name: /STYX HELIX/ }).click();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
-  await expect(page.locator('#lyrics-status')).toHaveText('点击歌词跳转');
+  await expect(page.locator('#lyrics-status')).toHaveText(/逐(?:行|字)歌词 · 点击跳转/);
   expect(await page.locator('#music-lyrics button').count()).toBeGreaterThan(10);
   await page.locator('[data-series="yosuga"]').click();
-  await page.getByRole('tab', { name: '代表歌曲' }).click();
   await page.getByRole('button', { name: /記憶/ }).click();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('纯音乐');
   await expect(page.locator('#music-lyrics')).toBeHidden();
   expect(apiRequests).toBe(0);
@@ -217,14 +203,11 @@ test('真实同步词滚动到后段后切普通歌词，从首段显示且清�
   });
   await page.goto('/');
   await page.getByRole('button', { name: /STYX HELIX/ }).click();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
-  await expect(page.locator('#lyrics-status')).toHaveText('点击歌词跳转');
+  await expect(page.locator('#lyrics-status')).toHaveText(/逐(?:行|字)歌词 · 点击跳转/);
   await expect.poll(() => page.locator('#audio').evaluate(audio => audio.readyState)).toBeGreaterThanOrEqual(1);
   await page.locator('#audio').evaluate(audio => { audio.currentTime = 220; });
   await expect.poll(() => page.locator('#music-lyrics').evaluate(node => node.scrollTop)).toBeGreaterThan(100);
-  await page.getByRole('tab', { name: '代表歌曲' }).click();
   await page.getByRole('button', { name: /Stay Alive/ }).click();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('普通歌词 · 无时间轴');
   await expect.poll(() => page.locator('#music-lyrics').evaluate(node => node.scrollTop)).toBe(0);
   await expect(page.locator('#music-lyrics')).toHaveCSS('padding-top', '0px');
@@ -232,7 +215,5 @@ test('真实同步词滚动到后段后切普通歌词，从首段显示且清�
   expect(await page.locator('#music-lyrics').evaluate(node => Math.abs(node.firstElementChild.getBoundingClientRect().top - node.getBoundingClientRect().top))).toBeLessThan(3);
   await expect(page.locator('#music-lyrics button')).toHaveCount(0);
   await page.locator('#music-lyrics').evaluate(node => { node.scrollTop = 120; });
-  await page.getByRole('tab', { name: '代表歌曲' }).click();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect.poll(() => page.locator('#music-lyrics').evaluate(node => node.scrollTop)).toBe(120);
 });

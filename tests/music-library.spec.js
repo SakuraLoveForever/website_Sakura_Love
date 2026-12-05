@@ -73,10 +73,10 @@ test('共用歌单切换角色和画册保持真实播放进度，暂停状态�
   await expect(page.locator('#transport-image')).toHaveAttribute('src', /rezero\/rem\//);
 });
 
-test('赤瞳番剧聚合三个角色原曲，角色切换和续播不串其它番剧', async ({ page, baseURL }) => {
+test('赤瞳番剧共享四首原曲，角色切换和续播不串其它番剧', async ({ page, baseURL }) => {
   await openLibrary(page, baseURL);
   await page.locator('[data-series="akame"]').click();
-  await expect(page.locator('#music-playlist .music-track')).toHaveCount(12);
+  await expect(page.locator('#music-playlist .music-track')).toHaveCount(4);
   await expect(page.locator('#music-groups .music-group-card')).toHaveCount(3);
   await expect(page.locator('#music-artwork-prev')).toBeDisabled();
   await expect(page.locator('#music-artwork-next')).toBeDisabled();
@@ -97,7 +97,7 @@ test('赤瞳番剧聚合三个角色原曲，角色切换和续播不串其它�
   await page.locator('#track-mode').selectOption('random');
   for (let i = 0; i < 4; i++) {
     await audio.evaluate(audio => audio.dispatchEvent(new Event('ended')));
-    expect(await audio.evaluate(audio => audio.sakuraTrack.group)).toMatch(/^(akame|esdeath|mine)$/);
+    expect(await audio.evaluate(audio => audio.sakuraTrack.group)).toBe('akame');
   }
   await page.locator('[data-series="rezero"]').click();
   await expect(page.locator('#track-title')).toHaveText('Wishing');
@@ -123,17 +123,13 @@ test('搜索番剧角色歌曲，空搜索结果不切歌', async ({ page, baseU
   await expect(page.locator('#music-series [data-series]')).toHaveCount(12);
 });
 
-test('选项卡支持键盘且歌词失败可读，循环和随机限于当前歌单', async ({ page, baseURL }) => {
+test('歌词与频谱常驻可读，循环和随机限于当前歌单', async ({ page, baseURL }) => {
   await openLibrary(page, baseURL, 'rem');
-  const songs = page.getByRole('tab', { name: '代表歌曲' });
-  await songs.focus();
-  await songs.press('ArrowRight');
-  await expect(page.getByRole('tab', { name: '同步歌词' })).toBeFocused();
-  await expect(page.getByRole('tabpanel', { name: '同步歌词' })).toBeVisible();
+  await expect(page.locator('.music-tabs')).toHaveCount(0);
+  for (const id of ['music-songs-panel', 'music-lyrics-panel', 'music-spectrum-panel']) {
+    await expect(page.locator('#' + id)).toBeVisible();
+  }
   await expect(page.locator('#lyrics-status')).not.toBeEmpty();
-  await page.keyboard.press('End');
-  await expect(page.getByRole('tabpanel', { name: '实时频谱' })).toBeVisible();
-  await page.getByRole('tab', { name: '代表歌曲' }).click();
   await page.locator('#track-mode').selectOption('repeat');
   await expect(page.locator('#audio')).toHaveJSProperty('loop', true);
   await page.getByRole('button', { name: /Wishing/ }).click();
@@ -152,7 +148,7 @@ test('选项卡支持键盘且歌词失败可读，循环和随机限于当前�
   await expect(page.locator('#track-mode')).toHaveValue('repeat');
 });
 
-test('歌词标签保留真实解析、时间同步和点击跳转，失败状态可读', async ({ page, baseURL }) => {
+test('常驻歌词保留真实解析、时间同步和点击跳转，失败状态可读', async ({ page, baseURL }) => {
   await openLibrary(page, baseURL);
   await page.route('**/assets/lyrics/index.json', route => route.fulfill({ json: { entries: [] } }));
   // The API fixture represents a version aligned to this local file, not the shorter live-provider recording.
@@ -161,7 +157,6 @@ test('歌词标签保留真实解析、时间同步和点击跳转，失败状�
     body: fs.readFileSync(path.join(__dirname, '../assets/editorial/site-data.js'), 'utf8') + '\nwindow.sakuraEditorialData.tracks[0].onlineDuration = 261.215;',
   }));
   await page.reload();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#lyrics-status')).toHaveText('暂时无法获取同步歌词');
   await page.route('**/api/music/track?*', route => route.fulfill({
     json: {
@@ -170,7 +165,6 @@ test('歌词标签保留真实解析、时间同步和点击跳转，失败状�
     },
   }));
   await page.reload();
-  await page.getByRole('tab', { name: '同步歌词' }).click();
   await expect(page.locator('#music-lyrics button')).toHaveCount(6);
   const audio = page.locator('#audio');
   await expect.poll(() => audio.evaluate(audio => audio.readyState)).toBeGreaterThanOrEqual(1);

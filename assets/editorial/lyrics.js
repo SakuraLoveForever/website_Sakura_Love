@@ -10,6 +10,32 @@ let times = [];
 let active = -1;
 let localIndex;
 let scrollResetPending = false;
+let wordRows = [];
+let lyricFrame = 0;
+let lyricVisible = false;
+
+function syncWords(milliseconds) {
+  for (const row of wordRows) {
+    for (const word of row) {
+      const progress = milliseconds < word.startTime ? 0 : milliseconds >= word.endTime ? 100 :
+        (milliseconds - word.startTime) / (word.endTime - word.startTime) * 100;
+      const fill = progress.toFixed(3) + '%';
+      if (word.fill !== fill) {
+        word.node.style.setProperty('--word-fill', fill);
+        word.fill = fill;
+      }
+    }
+  }
+}
+
+function updateLyricFrame() {
+  cancelAnimationFrame(lyricFrame);
+  lyricFrame = 0;
+  syncLyrics();
+  if (wordRows.length && lyricVisible && !document.hidden && !audio.paused && !audio.ended && !audio.seeking && audio.readyState >= audio.HAVE_FUTURE_DATA) {
+    lyricFrame = requestAnimationFrame(updateLyricFrame);
+  }
+}
 
 // Lyrics shipped with the repository load first so playback never depends on a live provider.
 function loadIndex() {
@@ -25,6 +51,7 @@ function loadIndex() {
 function syncLyrics(instant = false) {
   if (!times.length) return;
   const milliseconds = audio.currentTime * 1000;
+  syncWords(milliseconds);
   let low = 0;
   let high = times.length;
   while (low < high) {
@@ -66,11 +93,12 @@ function renderLyrics(data) {
     return true;
   }
   const raw = String(data.lyric || '').trim();
-  if (!raw) {
+  const wordLines = data.wordLines || [];
+  if (!raw && !wordLines.length) {
     status.textContent = '当前版本暂无同步歌词';
     return false;
   }
-  if (data.synced === false || !/\[\d{1,3}:\d{2}/.test(raw)) {
+  if (!wordLines.length && (data.synced === false || !/\[\d{1,3}:\d{2}/.test(raw))) {
     const text = document.createElement('p');
     text.className = 'music-plain-lyrics';
     text.style.whiteSpace = 'pre-wrap';
@@ -87,21 +115,42 @@ function renderLyrics(data) {
     lyric: normalize(raw),
     extendedLyrics: data.translation ? [normalize(data.translation)] : [],
   });
-  const lines = parsed.lines.filter(line => line.text.trim());
+  const translated = data.translation ? new window.Lyric({ lyric: normalize(data.translation) }).lines : [];
+  const lines = wordLines.length ? wordLines.map(line => ({
+    time: line.startTime,
+    text: line.words.map(word => word.text).join(''),
+    extendedLyrics: translated.filter(item => Math.abs(item.time - line.startTime) <= 20).map(item => item.text),
+    words: line.words,
+  })) : parsed.lines.filter(line => line.text.trim());
   if (!lines.length) {
     status.textContent = '暂无同步歌词';
     return false;
   }
 
-  const offset = parsed.tags.offset || 0;
+  const offset = wordLines.length ? 0 : parsed.tags.offset || 0;
   times = lines.map(line => Math.max(0, line.time - offset));
   const buttons = lines.map((line, index) => {
     const button = document.createElement('button');
     button.type = 'button';
     button.className = 'music-lyric-line';
-    for (const text of [line.text, ...line.extendedLyrics.filter(text => text && text !== line.text)]) {
+    const text = document.createElement('span');
+    text.className = 'music-lyric-text';
+    if (line.words) {
+      const row = line.words.map(word => {
+        const node = document.createElement('span');
+        node.className = 'music-lyric-word';
+        node.textContent = word.text;
+        node.style.setProperty('--word-fill', '0%');
+        text.append(node);
+        return { ...word, node, fill: '0%' };
+      });
+      wordRows.push(row);
+    } else text.textContent = line.text;
+    button.append(text);
+    for (const translated of line.extendedLyrics.filter(text => text && text !== line.text)) {
       const span = document.createElement('span');
-      span.textContent = text;
+      span.className = 'music-lyric-translation';
+      span.textContent = translated;
       button.append(span);
     }
     button.addEventListener('click', () => {
@@ -113,12 +162,16 @@ function renderLyrics(data) {
   });
   lyrics.replaceChildren(...buttons);
   lyrics.hidden = false;
-  status.textContent = '点击歌词跳转';
+  status.textContent = wordLines.length ? '逐字歌词 · 点击跳转' : '逐行歌词 · 点击跳转';
   centerLyrics();
+  updateLyricFrame();
   return true;
 }
 
 function reset() {
+  cancelAnimationFrame(lyricFrame);
+  lyricFrame = 0;
+  wordRows = [];
   times = [];
   active = -1;
   lyrics.replaceChildren();
@@ -190,7 +243,13 @@ if (audio && lyrics && status) {
   reset();
   document.addEventListener('sakura:track-change', event => loadLyrics(event.detail.track));
   audio.addEventListener('timeupdate', () => syncLyrics());
-  for (const event of ['seeking', 'seeked']) audio.addEventListener(event, () => syncLyrics(true));
+  for (const event of ['seeking', 'seeked']) audio.addEventListener(event, () => { syncLyrics(true); updateLyricFrame(); });
+  for (const event of ['play', 'pause', 'ended', 'waiting', 'playing']) audio.addEventListener(event, updateLyricFrame);
+  document.addEventListener('visibilitychange', updateLyricFrame);
+  new IntersectionObserver(entries => {
+    lyricVisible = entries.at(-1).isIntersecting;
+    updateLyricFrame();
+  }).observe(lyrics);
   new ResizeObserver(centerLyrics).observe(lyrics);
   if (audio.sakuraTrack) loadLyrics(audio.sakuraTrack);
 }

@@ -557,9 +557,9 @@ function renderPlaylist() {
     control.disabled = !track.url;
     control.dataset.track = index;
     control.setAttribute("aria-pressed", String(index === trackIndex));
-    const meta = make("span", "", "music-track-meta micro");
-    meta.append(make("span", String(seriesEntries.findIndex(item => item.index === index) + 1).padStart(2, "0")), make("span", track.url ? time(track.duration) : "待入库"));
-    control.append(meta, make("strong", track.title), make("small", track.artist || ""));
+    const number = make("span", String(seriesEntries.findIndex(item => item.index === index) + 1).padStart(2, "0"), "music-track-number micro");
+    const duration = make("span", track.url ? time(track.duration) : "待入库", "music-track-duration micro");
+    control.append(number, make("strong", track.title), make("small", track.artist || ""), duration);
     control.addEventListener("click", () => {
       if (index === trackIndex) startAudio();
       else setTrack(index, true);
@@ -579,6 +579,7 @@ function renderPlaylist() {
     return card;
   });
   playlist.replaceChildren(...cards);
+  byId("music-track-count").textContent = visible.length + " 首";
   byId("music-playlist-note").textContent = !visible.length ? "当前番剧没有匹配的歌曲" : selectedSeries.groups.length > 1
     ? "番剧共用歌单 · 切换角色只浏览对应画册，不打断音乐。" : "画册浏览与播放独立 · 点击歌曲开始播放。";
 }
@@ -728,25 +729,6 @@ artworkPrevious.addEventListener("click", () => showArtwork(artworkIndex - 1));
 artworkNext.addEventListener("click", () => showArtwork(artworkIndex + 1));
 
 musicSearch.addEventListener("input", renderSeries);
-const musicTabs = [...document.querySelectorAll(".music-tabs [role=tab]")];
-function selectMusicTab(control) {
-  for (const tab of musicTabs) {
-    const selected = tab === control;
-    tab.setAttribute("aria-selected", String(selected));
-    tab.tabIndex = selected ? 0 : -1;
-    byId(tab.getAttribute("aria-controls")).hidden = !selected;
-  }
-}
-for (const control of musicTabs) {
-  control.addEventListener("click", () => selectMusicTab(control));
-  control.addEventListener("keydown", event => {
-    const next = keyboardIndex(event.key, musicTabs.indexOf(control), musicTabs.length);
-    if (next === null) return;
-    event.preventDefault();
-    selectMusicTab(musicTabs[next]);
-    musicTabs[next].focus();
-  });
-}
 function initializeTracks(groups, series) {
   if (!tracks.length) return;
   for (const group of groups) musicGroups.set(group.id, group);

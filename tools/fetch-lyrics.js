@@ -54,6 +54,35 @@ async function fromLrclib(track) {
   const item = await getJson('https://lrclib.net/api/get?' + parameters);
   return lrclibEntry(item, track);
 }
+// YRC's public format carries absolute millisecond starts and individual durations.
+// Format reference: https://github.com/amll-dev/applemusic-like-lyrics/blob/main/packages/lyric/src/formats/yrc.ts
+// This small format reader does not import the upstream player or its implementation.
+function parseYrc(raw) {
+  return String(raw || '').split(/\r?\n/).flatMap(line => {
+    const header = line.match(/^\[(\d+),(\d+)\]/);
+    if (!header) return [];
+    const startTime = Number(header[1]);
+    const endTime = startTime + Number(header[2]);
+    const words = [...line.slice(header[0].length).matchAll(/\((\d+),(\d+),\d+\)([\s\S]*?)(?=\(\d+,\d+,\d+\)|$)/g)]
+      .map(match => ({ text: match[3], startTime: Number(match[1]), endTime: Number(match[1]) + Number(match[2]) }));
+    if (!words.length || !words.some(word => word.text.trim()) || endTime <= startTime ||
+      words.some(word => word.startTime < startTime || word.endTime > endTime || word.endTime < word.startTime)) return [];
+    return [{ startTime, endTime, words }];
+  }).sort((a, b) => a.startTime - b.startTime);
+}
+function verifiedPrevious(previous, track) {
+  const expected = expectedDuration(track);
+  return previous && previous.audio === (track.url || null) &&
+    (track.url || previous.neteaseId === track.neteaseId) && Number.isFinite(expected) &&
+    Number.isFinite(previous.match?.duration) && Math.abs(previous.match.duration - expected) <= SYNC_TOLERANCE;
+}
+function retainVerifiedWords(result, previous, track) {
+  if (!result?.wordLines?.length && previous?.wordLines?.length && verifiedPrevious(previous, track)) {
+    return { ...result, wordLines: previous.wordLines, wordSource: previous.wordSource,
+      wordSourceUrl: previous.wordSourceUrl, wordMatch: previous.wordMatch, wordFetchedAt: previous.wordFetchedAt };
+  }
+  return result;
+}
 async function fromNetease(track) {
   if (!track.neteaseId) return null;
   const metadata = await getJson('https://music.163.com/api/song/detail/?ids=' + encodeURIComponent(JSON.stringify([Number(track.neteaseId)])));
@@ -63,14 +92,16 @@ async function fromNetease(track) {
   if (!Number.isFinite(duration) || !Number.isFinite(expected)) throw new Error('Track duration metadata missing');
   const delta = Math.abs(duration - expected);
   if (delta > SYNC_TOLERANCE) throw new Error('Duration mismatch: source ' + duration + 's, audio ' + expected + 's, delta ' + delta.toFixed(6) + 's');
-  const body = await getJson('https://music.163.com/api/song/lyric?id=' + encodeURIComponent(track.neteaseId) + '&lv=-1&tv=-1');
+  const body = await getJson('https://music.163.com/api/song/lyric?id=' + encodeURIComponent(track.neteaseId) + '&lv=-1&tv=-1&yv=-1');
   const lyric = body?.lrc?.lyric || '';
-  if (!lyric.trim()) return null;
+  const wordLines = parseYrc(body?.yrc?.lyric);
+  if (!lyric.trim() && !wordLines.length) return null;
   const instrumental = Boolean(body.nolyric) || instrumentalMarker(lyric);
   return {
     lyric: instrumental ? '' : lyric,
-    translation: instrumental ? '' : body?.tlyric?.lyric || '',
-    synced: !instrumental && delta <= 2 && /\[\d{1,3}:\d{2}/.test(lyric),
+    translation: instrumental ? '' : (wordLines.length ? body?.ytlrc?.lyric : '') || body?.tlyric?.lyric || '',
+    synced: !instrumental && (wordLines.length > 0 || /\[\d{1,3}:\d{2}/.test(lyric)),
+    ...(!instrumental && wordLines.length ? { wordLines, wordSource: 'netease-yrc', wordSourceUrl: 'https://music.163.com/api/song/lyric?id=' + track.neteaseId + '&lv=-1&tv=-1&yv=-1', wordMatch: { neteaseId: track.neteaseId, duration, delta }, wordFetchedAt: new Date().toISOString().slice(0, 10) } : {}),
     instrumental,
     source: 'netease',
     sourceUrl: 'https://music.163.com/song?id=' + track.neteaseId,
@@ -79,14 +110,20 @@ async function fromNetease(track) {
 }
 async function main() {
   fs.mkdirSync(OUT, { recursive: true });
-  const entries = [];
+  const previousIndex = fs.existsSync(path.join(OUT, 'index.json')) ? JSON.parse(fs.readFileSync(path.join(OUT, 'index.json'), 'utf8')) : { entries: [] };
+  const entriesById = new Map(previousIndex.entries.map(entry => [entry.id, entry]));
+  const wordsOnly = process.argv.includes('--words-only');
   const missing = [];
-  const files = new Set(['index.json']);
   for (const track of data.tracks || []) {
     const id = slug(track);
     let result = null;
     const reasons = [];
-    for (const [name, provider] of [['lrclib', fromLrclib], ['netease', fromNetease]]) {
+    const previous = track.url ? knownRecords.get(track.url) : (() => { const file = path.join(OUT, id + '.json'); return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null; })();
+    let netease;
+    try { netease = await fromNetease(track); } catch (error) { reasons.push('netease: ' + error.message); }
+    if (!netease) reasons.push('netease: no verified lyric record');
+    if (netease?.wordLines?.length) result = netease;
+    for (const [name, provider] of wordsOnly ? [] : [['lrclib', fromLrclib]]) {
       if (result) break;
       try {
         result = await provider(track);
@@ -96,21 +133,24 @@ async function main() {
       }
       await new Promise(resolve => setTimeout(resolve, 300));
     }
+    result ||= (wordsOnly && verifiedPrevious(previous, track) ? previous : null) || netease ||
+      (verifiedPrevious(previous, track) ? previous : null);
+    if (result) result = retainVerifiedWords(result, previous, track);
     if (!result) {
       missing.push({ id, group: track.group, title: track.title, artist: track.artist, audio: track.url || null, neteaseId: track.neteaseId, duration: expectedDuration(track) ?? null, reason: reasons.join('; ') });
       continue;
     }
     const payload = { id, group: track.group, title: track.title, artist: track.artist || '', audio: track.url || null, neteaseId: track.neteaseId, duration: expectedDuration(track), ...result, fetchedAt: new Date().toISOString().slice(0, 10) };
     fs.writeFileSync(path.join(OUT, id + '.json'), JSON.stringify(payload, null, 2) + '\n');
-    files.add(id + '.json');
-    entries.push({ id, group: track.group, title: track.title, artist: track.artist || '', audio: payload.audio, neteaseId: track.neteaseId, duration: payload.duration, synced: payload.synced, instrumental: payload.instrumental, source: payload.source, sourceUrl: payload.sourceUrl });
+    entriesById.set(id, { id, group: track.group, title: track.title, artist: track.artist || '', audio: payload.audio, neteaseId: track.neteaseId, duration: payload.duration, synced: payload.synced, instrumental: payload.instrumental, source: payload.source, sourceUrl: payload.sourceUrl, wordSynced: Boolean(payload.wordLines?.length) });
     await new Promise(resolve => setTimeout(resolve, 300));
   }
+  const entries = [...entriesById.values()];
   fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify({ updatedAt: new Date().toISOString().slice(0, 10), entries, missing }, null, 2) + '\n');
-  // Only obsolete JSON records in this generated directory are removed; source audio is never touched.
-  for (const file of fs.readdirSync(OUT).filter(file => file.endsWith('.json') && !files.has(file))) fs.unlinkSync(path.join(OUT, file));
+  // Preserve verified historical records and word timing when a live provider has no result.
+  // Shared playlist changes must not discard a previously cached audio version.
   console.log('written ' + entries.length + ' verified records, missing ' + missing.length);
   for (const item of missing) console.log('missing ' + item.audio + ' | ' + item.title + ' | ' + item.reason);
 }
 if (require.main === module) main().catch(error => { console.error(error); process.exitCode = 1; });
-module.exports = { fromLrclib, fromNetease, lrclibEntry, identity, slug };
+module.exports = { fromLrclib, fromNetease, lrclibEntry, identity, slug, parseYrc, retainVerifiedWords };

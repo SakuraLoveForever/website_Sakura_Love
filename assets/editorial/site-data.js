@@ -327,42 +327,6 @@ window.sakuraEditorialData = {
       "onlineDuration": 177.802
     },
     {
-      "title": "Skyreach",
-      "artist": "雨宮天",
-      "url": "assets/music/esdeath/1.mp3",
-      "group": "esdeath",
-      "neteaseId": "28936241",
-      "duration": 270.002,
-      "onlineDuration": 269.931
-    },
-    {
-      "title": "月灯り",
-      "artist": "雨宮天",
-      "url": "assets/music/esdeath/2.mp3",
-      "group": "esdeath",
-      "neteaseId": "29744626",
-      "duration": 261.329,
-      "onlineDuration": 261.27
-    },
-    {
-      "title": "こんな世界、知りたくなかった",
-      "artist": "沢井美空",
-      "url": "assets/music/esdeath/3.mp3",
-      "group": "esdeath",
-      "neteaseId": "28854949",
-      "duration": 257.985,
-      "onlineDuration": 257.927
-    },
-    {
-      "title": "ライアーマスク",
-      "artist": "真山りか",
-      "url": "assets/music/esdeath/4.mp3",
-      "group": "esdeath",
-      "neteaseId": "29758107",
-      "duration": 293.695,
-      "onlineDuration": 291.271
-    },
-    {
       "title": "星降る海",
       "artist": "Aqu3ra, 早見沙織",
       "url": "assets/music/iroha/1.mp3",
@@ -372,64 +336,10 @@ window.sakuraEditorialData = {
       "onlineDuration": 253.441
     },
     {
-      "title": "星降る海",
-      "artist": "Aqu3ra, 早見沙織",
-      "url": "assets/music/kaguya/1.mp3",
-      "group": "kaguya",
-      "neteaseId": "3340112782",
-      "duration": 253.512,
-      "onlineDuration": 253.441
-    },
-    {
       "title": "X.U.",
       "artist": "SawanoHiroyuki[nZk], R!N, Gemie",
       "url": "assets/music/krul/1.mp3",
       "group": "krul",
-      "neteaseId": "32102071",
-      "duration": 283.92,
-      "onlineDuration": 283.858
-    },
-    {
-      "title": "Skyreach",
-      "artist": "雨宮天",
-      "url": "assets/music/mine/1.mp3",
-      "group": "mine",
-      "neteaseId": "28936241",
-      "duration": 270.002,
-      "onlineDuration": 269.931
-    },
-    {
-      "title": "月灯り",
-      "artist": "雨宮天",
-      "url": "assets/music/mine/2.mp3",
-      "group": "mine",
-      "neteaseId": "29744626",
-      "duration": 261.329,
-      "onlineDuration": 261.27
-    },
-    {
-      "title": "こんな世界、知りたくなかった",
-      "artist": "沢井美空",
-      "url": "assets/music/mine/3.mp3",
-      "group": "mine",
-      "neteaseId": "28854949",
-      "duration": 257.985,
-      "onlineDuration": 257.927
-    },
-    {
-      "title": "ライアーマスク",
-      "artist": "真山りか",
-      "url": "assets/music/mine/4.mp3",
-      "group": "mine",
-      "neteaseId": "29758107",
-      "duration": 293.695,
-      "onlineDuration": 291.271
-    },
-    {
-      "title": "X.U.",
-      "artist": "SawanoHiroyuki[nZk], R!N, Gemie",
-      "url": "assets/music/shinoa/1.mp3",
-      "group": "shinoa",
       "neteaseId": "32102071",
       "duration": 283.92,
       "onlineDuration": 283.858
@@ -534,15 +444,6 @@ window.sakuraEditorialData = {
       "onlineDuration": 162.933
     },
     {
-      "title": "星降る海",
-      "artist": "Aqu3ra, 早見沙織",
-      "url": "assets/music/yachiyo/1.mp3",
-      "group": "yachiyo",
-      "neteaseId": "3340112782",
-      "duration": 253.512,
-      "onlineDuration": 253.441
-    },
-    {
       "title": "Wishing",
       "artist": "レム (CV: 水瀬いのり)",
       "url": "assets/music/rem/4.mp3",
@@ -642,6 +543,7 @@ window.sakuraEditorialData = {
     },
     {
       "id": "esdeath",
+      "playlistGroup": "akame",
       "name": "艾斯德斯",
       "thumbnail": "assets/thumbnails/esdeath.jpg",
       "images": [
@@ -662,6 +564,7 @@ window.sakuraEditorialData = {
     },
     {
       "id": "kaguya",
+      "playlistGroup": "iroha",
       "name": "辉夜姬",
       "thumbnail": "assets/thumbnails/kaguya.jpg",
       "images": [
@@ -681,6 +584,7 @@ window.sakuraEditorialData = {
     },
     {
       "id": "mine",
+      "playlistGroup": "akame",
       "name": "玛茵",
       "thumbnail": "assets/thumbnails/mine.jpg",
       "images": [
@@ -691,6 +595,7 @@ window.sakuraEditorialData = {
     },
     {
       "id": "shinoa",
+      "playlistGroup": "krul",
       "name": "柊筱娅",
       "thumbnail": "assets/thumbnails/shinoa.jpg",
       "images": [
@@ -735,6 +640,7 @@ window.sakuraEditorialData = {
     },
     {
       "id": "yachiyo",
+      "playlistGroup": "iroha",
       "name": "八千代",
       "thumbnail": "assets/thumbnails/yachiyo.jpg",
       "images": [

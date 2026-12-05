@@ -12,7 +12,7 @@
     "pretest:ui": "npm run prepare:publish",
     "test:repo": "node --test tools/repository-hygiene.test.cjs",
     "pretest:current": "npm run prepare:publish",
-    "test:current": "npm run test:repo && playwright test tests/editorial-homepage.spec.js tests/editorial-motion.spec.js tests/editorial-spectrum.spec.js tests/editorial-themes-stage.spec.js tests/contact-removal.spec.js tests/project-images.spec.js tests/tutu-alignment.spec.js tests/music-library.spec.js tests/music-library-data.spec.js tests/music-api.spec.js tests/local-lyrics.spec.js",
+    "test:current": "npm run test:repo && playwright test tests/editorial-homepage.spec.js tests/editorial-motion.spec.js tests/editorial-spectrum.spec.js tests/editorial-themes-stage.spec.js tests/contact-removal.spec.js tests/project-images.spec.js tests/tutu-alignment.spec.js tests/music-library.spec.js tests/music-library-data.spec.js tests/music-api.spec.js tests/local-lyrics.spec.js tests/compact-player.spec.js tests/word-lyrics.spec.js",
     "refresh:lyrics": "node tools/fetch-lyrics.js"
   },
   "repository": {

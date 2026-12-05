@@ -52,6 +52,17 @@
   cursor: pointer;
 }
 
+/* A record without a timeline keeps its paragraphs but never pretends to scroll in sync. */
+.music-plain-lyrics {
+  margin: 0;
+  padding: 14px 18px 22px;
+  color: var(--muted, #9ba7b8);
+  font-size: 13px;
+  line-height: 1.85;
+  letter-spacing: .01em;
+  overflow-wrap: anywhere;
+}
+
 .music-lyric-line span { display: block; }
 .music-lyric-line span + span { font-size: .85em; }
 .music-lyric-line[aria-current="true"] { color: var(--accent, #8be6f5); }
@@ -60,3 +71,15 @@
   background: rgba(var(--accent-rgb, 130, 159, 179), .10);
   color: var(--ink, #f1f5fc);
 }
+
+/* Word timing comes from the source syllable boundaries, not an interpolated line duration. */
+.music-lyric-line .music-lyric-word {
+  display: inline-block;
+  white-space: pre-wrap;
+  font-size: inherit;
+  color: transparent;
+  background: linear-gradient(to right, var(--accent, #8be6f5) 0 var(--word-fill, 0%), var(--muted, #9ba7b8) var(--word-fill, 0%) 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+.music-lyric-line .music-lyric-translation { font-size: .85em; }

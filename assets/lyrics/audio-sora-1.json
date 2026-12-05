@@ -6,17 +6,2577 @@
   "audio": "assets/music/sora/1.mp3",
   "neteaseId": "718551",
   "duration": 284.082,
-  "lyric": "[00:10.58] 遠ざかる雲の合間\n[00:16.16] 降り注ぐ輝きは誰を照らす?\n[00:23.68] 夏の日の影を連れて飛び立つ\n[00:30.04] 想いはまだここに\n[00:35.18] 残った痛みはいつか\n[00:39.52] 消えて行くから\n[00:42.95] もう何も迷わない\n[00:47.36] 青空を越えて\n[00:50.71] 昨日よりももっと近付けたら\n[00:55.45] 少しでいいの 微笑んで\n[01:00.55] 風に乗って\n[01:03.73] この心がずっと自由なまま\n[01:08.78] 同じ空の下 触れ合えるのなら\n[01:16.74] どこまでもまっすぐな気持ちで\n[01:19.79] いつまでも続いてく光で\n[01:22.82] 全てを包みたいから\n[01:39.84] 見上げてる雲の白に\n[01:44.58] 透明な輝きは何を映す?\n[01:52.65] 懐かしい夢を連れて羽ばたく\n[01:58.93] 憧れを手にして\n[02:04.23] 過ごした季節はいつも\n[02:08.88] 側にあるから\n[02:12.15] もう涙はいらない\n[02:14.95] 青空に溶けて\n[02:18.28] 優しいままその名前呼べたら\n[02:23.12] 少しでいいの 振り向いて\n[02:28.41] 風の中で\n[02:30.91] この心が望んでいる場所を\n[02:36.04] 広い空の下 見付けられたなら\n[02:44.06] 誰よりも新しい気持ちで\n[02:47.22] 何よりも柔らかい光で\n[02:50.52] 全てを届けたいから\n[03:07.33] 雫のように心を揺らす\n[03:13.31] 微かな思い出\n[03:16.77] それだけ持って\n[03:20.12] 止まらずに向かうよ\n[03:38.13] このまま青空を越えて\n[03:42.63] 昨日よりももっと近付けたら\n[03:47.48] 少しでいいの 微笑んで\n[03:52.85] 風に乗って\n[03:55.69] この心がずっと自由なまま\n[04:00.44] 同じ空の下 触れ合えるのなら\n[04:08.59] どこまでもまっすぐな気持ちで\n[04:11.97] いつまでも続いてく光で\n[04:15.08] 全てを包みたいから\n[04:32.08] ",
+  "lyric": "[00:00.00] 作词 : riya\n[00:01.00] 作曲 : 菊地創\n[00:02.00] 编曲 : 菊地創\n[00:10.46]遠ざかる雲の合間\n[00:16.06]降り注ぐ輝きは誰を照らす\n[00:23.45]夏の日の影を連れて飛び立つ\n[00:29.96]想いはまだここに\n[00:35.17]残った痛みはいつか\n[00:39.65]消えて行くから\n[00:42.64]もう何も迷わない\n[00:47.43]青空を越えて\n[00:50.41]昨日よりももっと近付けたら\n[00:55.33]少しでいいの 微笑んで\n[01:00.77]風に乗って\n[01:03.35]この心がずっと自由なまま\n[01:08.38]同じ空の下 触れ合えるのなら\n[01:16.57]どこまでもまっすぐな気持ちで\n[01:19.80]いつまでも続いてく光で\n[01:22.87]全てを包みたいから\n[01:29.94]...\n[01:39.68]見上げてる雲の白に\n[01:45.21]透明な輝きは何を映す\n[01:52.63]懐かしい夢を連れて羽ばたく\n[01:59.13]憧れを手にして\n[02:04.37]過ごした季節はいつも\n[02:08.94]側にあるから もう涙はいらない\n[02:14.90]青空に溶けて\n[02:17.97]優しいままその名前呼べたら\n[02:22.94]少しでいいの 振り向いて\n[02:28.35]風の中で この心が望んでいる場所を\n[02:35.99]広い空の下 見付けられたなら\n[02:44.11]誰よりも新しい気持ちで\n[02:47.35]何よりも柔らかい光で\n[02:50.37]全てを届けたいから\n[02:57.48]...\n[03:07.24]雫のように心を揺らす\n[03:13.72]微かな思い出\n[03:16.66]それだけ持って\n[03:20.21]止まらずに向かうよ\n[03:26.68]...\n[03:37.97]このまま青空を越えて\n[03:42.24]昨日よりももっと近付けたら\n[03:47.20]少しでいいの 微笑んで\n[03:52.66]風に乗って\n[03:55.31]この心がずっと自由なまま\n[04:00.36]同じ空の下 触れ合えるのなら\n[04:08.46]どこまでもまっすぐな気持ちで\n[04:11.71]いつまでも続いてく光で\n[04:14.72]全てを包みたいから\n",
+  "translation": "[00:10.820]在渐变渐远的云间\n[00:16.250]倾注落下的光辉照耀了谁呢\n[00:23.750]带着夏日的残影飞入天空\n[00:30.270]思念却依然停留在此\n[00:35.500]残留的痛楚总有一天\n[00:39.960]会消失不见\n[00:43.040]我已经不再迷茫\n[00:47.700]越过蓝天之下\n[00:50.690]只要比昨天更加靠近\n[00:55.470]一点点都好 请微笑着吧\n[01:01.070]乘着风儿\n[01:03.700]让这颗心一直都这样自由下去\n[01:08.810]在这同一片天空之下 若是能够彼此触碰的话\n[01:16.890]便始终以坦率的心境\n[01:20.150]永远都以延续不断的光芒\n[01:23.070]试着去包容这全部的一切吧\n[01:30.190]「这份真心」\n[01:30.220]抬头仰望着的白云之间\n[01:45.500]透明的光辉在映照着什么呢\n[01:52.970]带着令人怀念的梦 振翅高飞\n[01:59.490]将憧憬紧握于手中\n[02:04.640]季节轮回辗转\n[02:09.120]因为你一直在身边 便已不再需要泪水\n[02:15.260]融入蓝天之中\n[02:18.300]若是就这样保持着温柔 轻唤着那个名字\n[02:23.050]一点点都好 请回过头吧\n[02:28.610]轻风之中 这颗心所期望着的场所\n[02:36.340]若是能在这片无垠蓝天之下被找到的话\n[02:44.440]那便怀着超越任何人的新情感\n[02:47.650]以这世间至极柔和的光芒\n[02:50.630]想将一切都传达\n[02:57.740]「请你笑纳」\n[03:07.480]心宛如水滴般摇晃\n[03:14.090]我只需怀揣着\n[03:16.780]微弱渺然的回忆\n[03:20.540]就能够一直勇往直前哟\n[03:27.260]「一起到只属于两人的远方世界去吧」\n[03:38.360]就这样越过蓝天之下\n[03:42.570]只要比昨天更加靠近\n[03:47.430]一点点都好 请微笑着吧\n[03:52.930]乘着风儿\n[03:55.580]让这颗心一直都这样自由下去\n[04:00.670]在这同一片天空之下 若是能够彼此触碰的话\n[04:08.780]便始终以坦率的心境\n[04:12.020]永远都以延续不断的光芒\n[04:14.940]试着去包容这全部的一切吧",
   "synced": true,
+  "wordLines": [
+    {
+      "startTime": 0,
+      "endTime": 1000,
+      "words": [
+        {
+          "text": " 作词 : riya",
+          "startTime": 0,
+          "endTime": 1000
+        }
+      ]
+    },
+    {
+      "startTime": 1000,
+      "endTime": 2000,
+      "words": [
+        {
+          "text": " 作曲 : 菊地創",
+          "startTime": 1000,
+          "endTime": 2000
+        }
+      ]
+    },
+    {
+      "startTime": 2000,
+      "endTime": 3000,
+      "words": [
+        {
+          "text": " 编曲 : 菊地創",
+          "startTime": 2000,
+          "endTime": 3000
+        }
+      ]
+    },
+    {
+      "startTime": 10820,
+      "endTime": 14710,
+      "words": [
+        {
+          "text": "遠",
+          "startTime": 10820,
+          "endTime": 11470
+        },
+        {
+          "text": "ざ",
+          "startTime": 11470,
+          "endTime": 11800
+        },
+        {
+          "text": "か",
+          "startTime": 11800,
+          "endTime": 12200
+        },
+        {
+          "text": "る",
+          "startTime": 12200,
+          "endTime": 13040
+        },
+        {
+          "text": "雲",
+          "startTime": 13040,
+          "endTime": 13520
+        },
+        {
+          "text": "の",
+          "startTime": 13520,
+          "endTime": 13830
+        },
+        {
+          "text": "合",
+          "startTime": 13830,
+          "endTime": 14160
+        },
+        {
+          "text": "間",
+          "startTime": 14160,
+          "endTime": 14710
+        }
+      ]
+    },
+    {
+      "startTime": 16250,
+      "endTime": 23280,
+      "words": [
+        {
+          "text": "降",
+          "startTime": 16250,
+          "endTime": 16520
+        },
+        {
+          "text": "り",
+          "startTime": 16520,
+          "endTime": 16710
+        },
+        {
+          "text": "注",
+          "startTime": 16710,
+          "endTime": 17140
+        },
+        {
+          "text": "ぐ",
+          "startTime": 17140,
+          "endTime": 17330
+        },
+        {
+          "text": "輝",
+          "startTime": 17330,
+          "endTime": 18260
+        },
+        {
+          "text": "き",
+          "startTime": 18260,
+          "endTime": 18720
+        },
+        {
+          "text": "は",
+          "startTime": 18720,
+          "endTime": 20290
+        },
+        {
+          "text": "誰",
+          "startTime": 20290,
+          "endTime": 20990
+        },
+        {
+          "text": "を",
+          "startTime": 20990,
+          "endTime": 21180
+        },
+        {
+          "text": "照",
+          "startTime": 21180,
+          "endTime": 21540
+        },
+        {
+          "text": "ら",
+          "startTime": 21540,
+          "endTime": 21900
+        },
+        {
+          "text": "す",
+          "startTime": 21900,
+          "endTime": 23280
+        }
+      ]
+    },
+    {
+      "startTime": 23750,
+      "endTime": 30010,
+      "words": [
+        {
+          "text": "夏",
+          "startTime": 23750,
+          "endTime": 24450
+        },
+        {
+          "text": "の",
+          "startTime": 24450,
+          "endTime": 24740
+        },
+        {
+          "text": "日",
+          "startTime": 24740,
+          "endTime": 25190
+        },
+        {
+          "text": "の",
+          "startTime": 25190,
+          "endTime": 26060
+        },
+        {
+          "text": "影",
+          "startTime": 26060,
+          "endTime": 26500
+        },
+        {
+          "text": "を",
+          "startTime": 26500,
+          "endTime": 26660
+        },
+        {
+          "text": "連",
+          "startTime": 26660,
+          "endTime": 26880
+        },
+        {
+          "text": "れ",
+          "startTime": 26880,
+          "endTime": 27310
+        },
+        {
+          "text": "て",
+          "startTime": 27310,
+          "endTime": 28440
+        },
+        {
+          "text": "飛",
+          "startTime": 28440,
+          "endTime": 28700
+        },
+        {
+          "text": "び",
+          "startTime": 28700,
+          "endTime": 28900
+        },
+        {
+          "text": "立",
+          "startTime": 28900,
+          "endTime": 29070
+        },
+        {
+          "text": "つ",
+          "startTime": 29070,
+          "endTime": 30010
+        }
+      ]
+    },
+    {
+      "startTime": 30270,
+      "endTime": 35050,
+      "words": [
+        {
+          "text": "想",
+          "startTime": 30270,
+          "endTime": 30930
+        },
+        {
+          "text": "い",
+          "startTime": 30930,
+          "endTime": 31200
+        },
+        {
+          "text": "は",
+          "startTime": 31200,
+          "endTime": 31630
+        },
+        {
+          "text": "ま",
+          "startTime": 31630,
+          "endTime": 32310
+        },
+        {
+          "text": "だ",
+          "startTime": 32310,
+          "endTime": 32500
+        },
+        {
+          "text": "こ",
+          "startTime": 32500,
+          "endTime": 32880
+        },
+        {
+          "text": "こ",
+          "startTime": 32880,
+          "endTime": 33270
+        },
+        {
+          "text": "に",
+          "startTime": 33270,
+          "endTime": 35050
+        }
+      ]
+    },
+    {
+      "startTime": 35500,
+      "endTime": 39310,
+      "words": [
+        {
+          "text": "残",
+          "startTime": 35500,
+          "endTime": 36460
+        },
+        {
+          "text": "っ",
+          "startTime": 36460,
+          "endTime": 36610
+        },
+        {
+          "text": "た",
+          "startTime": 36610,
+          "endTime": 36820
+        },
+        {
+          "text": "痛",
+          "startTime": 36820,
+          "endTime": 37230
+        },
+        {
+          "text": "み",
+          "startTime": 37230,
+          "endTime": 37440
+        },
+        {
+          "text": "は",
+          "startTime": 37440,
+          "endTime": 37840
+        },
+        {
+          "text": "い",
+          "startTime": 37840,
+          "endTime": 37990
+        },
+        {
+          "text": "つ",
+          "startTime": 37990,
+          "endTime": 38220
+        },
+        {
+          "text": "か",
+          "startTime": 38220,
+          "endTime": 39310
+        }
+      ]
+    },
+    {
+      "startTime": 39960,
+      "endTime": 42720,
+      "words": [
+        {
+          "text": "消",
+          "startTime": 39960,
+          "endTime": 40280
+        },
+        {
+          "text": "え",
+          "startTime": 40280,
+          "endTime": 40440
+        },
+        {
+          "text": "て",
+          "startTime": 40440,
+          "endTime": 40670
+        },
+        {
+          "text": "行",
+          "startTime": 40670,
+          "endTime": 41050
+        },
+        {
+          "text": "く",
+          "startTime": 41050,
+          "endTime": 41260
+        },
+        {
+          "text": "か",
+          "startTime": 41260,
+          "endTime": 41470
+        },
+        {
+          "text": "ら",
+          "startTime": 41470,
+          "endTime": 42720
+        }
+      ]
+    },
+    {
+      "startTime": 43040,
+      "endTime": 46550,
+      "words": [
+        {
+          "text": "も",
+          "startTime": 43040,
+          "endTime": 43170
+        },
+        {
+          "text": "う",
+          "startTime": 43170,
+          "endTime": 43480
+        },
+        {
+          "text": "何",
+          "startTime": 43480,
+          "endTime": 43900
+        },
+        {
+          "text": "も",
+          "startTime": 43900,
+          "endTime": 44110
+        },
+        {
+          "text": "迷",
+          "startTime": 44110,
+          "endTime": 44520
+        },
+        {
+          "text": "わ",
+          "startTime": 44520,
+          "endTime": 44730
+        },
+        {
+          "text": "な",
+          "startTime": 44730,
+          "endTime": 44930
+        },
+        {
+          "text": "い",
+          "startTime": 44930,
+          "endTime": 46550
+        }
+      ]
+    },
+    {
+      "startTime": 47700,
+      "endTime": 50510,
+      "words": [
+        {
+          "text": "青",
+          "startTime": 47700,
+          "endTime": 48160
+        },
+        {
+          "text": "空",
+          "startTime": 48160,
+          "endTime": 48930
+        },
+        {
+          "text": "を",
+          "startTime": 48930,
+          "endTime": 49120
+        },
+        {
+          "text": "越",
+          "startTime": 49120,
+          "endTime": 49270
+        },
+        {
+          "text": "え",
+          "startTime": 49270,
+          "endTime": 49570
+        },
+        {
+          "text": "て",
+          "startTime": 49570,
+          "endTime": 50510
+        }
+      ]
+    },
+    {
+      "startTime": 50690,
+      "endTime": 55360,
+      "words": [
+        {
+          "text": "昨",
+          "startTime": 50690,
+          "endTime": 50990
+        },
+        {
+          "text": "日",
+          "startTime": 50990,
+          "endTime": 51350
+        },
+        {
+          "text": "よ",
+          "startTime": 51350,
+          "endTime": 51790
+        },
+        {
+          "text": "り",
+          "startTime": 51790,
+          "endTime": 52020
+        },
+        {
+          "text": "も",
+          "startTime": 52020,
+          "endTime": 52350
+        },
+        {
+          "text": "も",
+          "startTime": 52350,
+          "endTime": 52690
+        },
+        {
+          "text": "っ",
+          "startTime": 52690,
+          "endTime": 52820
+        },
+        {
+          "text": "と",
+          "startTime": 52820,
+          "endTime": 52990
+        },
+        {
+          "text": "近",
+          "startTime": 52990,
+          "endTime": 53420
+        },
+        {
+          "text": "付",
+          "startTime": 53420,
+          "endTime": 53620
+        },
+        {
+          "text": "け",
+          "startTime": 53620,
+          "endTime": 54000
+        },
+        {
+          "text": "た",
+          "startTime": 54000,
+          "endTime": 54230
+        },
+        {
+          "text": "ら",
+          "startTime": 54230,
+          "endTime": 55360
+        }
+      ]
+    },
+    {
+      "startTime": 55470,
+      "endTime": 60960,
+      "words": [
+        {
+          "text": "少",
+          "startTime": 55470,
+          "endTime": 55990
+        },
+        {
+          "text": "し",
+          "startTime": 55990,
+          "endTime": 56450
+        },
+        {
+          "text": "で",
+          "startTime": 56450,
+          "endTime": 56760
+        },
+        {
+          "text": "い",
+          "startTime": 56760,
+          "endTime": 57000
+        },
+        {
+          "text": "い",
+          "startTime": 57000,
+          "endTime": 57650
+        },
+        {
+          "text": "の ",
+          "startTime": 57650,
+          "endTime": 59470
+        },
+        {
+          "text": "微",
+          "startTime": 59470,
+          "endTime": 59600
+        },
+        {
+          "text": "笑",
+          "startTime": 59600,
+          "endTime": 59990
+        },
+        {
+          "text": "ん",
+          "startTime": 59990,
+          "endTime": 60520
+        },
+        {
+          "text": "で",
+          "startTime": 60520,
+          "endTime": 60960
+        }
+      ]
+    },
+    {
+      "startTime": 61070,
+      "endTime": 63500,
+      "words": [
+        {
+          "text": "風",
+          "startTime": 61070,
+          "endTime": 61750
+        },
+        {
+          "text": "に",
+          "startTime": 61750,
+          "endTime": 62080
+        },
+        {
+          "text": "乗",
+          "startTime": 62080,
+          "endTime": 62420
+        },
+        {
+          "text": "っ",
+          "startTime": 62420,
+          "endTime": 62540
+        },
+        {
+          "text": "て",
+          "startTime": 62540,
+          "endTime": 63500
+        }
+      ]
+    },
+    {
+      "startTime": 63700,
+      "endTime": 68440,
+      "words": [
+        {
+          "text": "こ",
+          "startTime": 63700,
+          "endTime": 63970
+        },
+        {
+          "text": "の",
+          "startTime": 63970,
+          "endTime": 64150
+        },
+        {
+          "text": "心",
+          "startTime": 64150,
+          "endTime": 64990
+        },
+        {
+          "text": "が",
+          "startTime": 64990,
+          "endTime": 65290
+        },
+        {
+          "text": "ず",
+          "startTime": 65290,
+          "endTime": 65630
+        },
+        {
+          "text": "っ",
+          "startTime": 65630,
+          "endTime": 65800
+        },
+        {
+          "text": "と",
+          "startTime": 65800,
+          "endTime": 65980
+        },
+        {
+          "text": "自",
+          "startTime": 65980,
+          "endTime": 66240
+        },
+        {
+          "text": "由",
+          "startTime": 66240,
+          "endTime": 66640
+        },
+        {
+          "text": "な",
+          "startTime": 66640,
+          "endTime": 66930
+        },
+        {
+          "text": "ま",
+          "startTime": 66930,
+          "endTime": 67330
+        },
+        {
+          "text": "ま",
+          "startTime": 67330,
+          "endTime": 68440
+        }
+      ]
+    },
+    {
+      "startTime": 68810,
+      "endTime": 76560,
+      "words": [
+        {
+          "text": "同",
+          "startTime": 68810,
+          "endTime": 69240
+        },
+        {
+          "text": "じ",
+          "startTime": 69240,
+          "endTime": 69630
+        },
+        {
+          "text": "空",
+          "startTime": 69630,
+          "endTime": 70250
+        },
+        {
+          "text": "の",
+          "startTime": 70250,
+          "endTime": 70440
+        },
+        {
+          "text": "下 ",
+          "startTime": 70440,
+          "endTime": 72420
+        },
+        {
+          "text": "触",
+          "startTime": 72420,
+          "endTime": 72550
+        },
+        {
+          "text": "れ",
+          "startTime": 72550,
+          "endTime": 74970
+        },
+        {
+          "text": "合",
+          "startTime": 74970,
+          "endTime": 75000
+        },
+        {
+          "text": "え",
+          "startTime": 75000,
+          "endTime": 75030
+        },
+        {
+          "text": "る",
+          "startTime": 75030,
+          "endTime": 75110
+        },
+        {
+          "text": "の",
+          "startTime": 75110,
+          "endTime": 75330
+        },
+        {
+          "text": "な",
+          "startTime": 75330,
+          "endTime": 75540
+        },
+        {
+          "text": "ら",
+          "startTime": 75540,
+          "endTime": 76560
+        }
+      ]
+    },
+    {
+      "startTime": 76890,
+      "endTime": 79910,
+      "words": [
+        {
+          "text": "ど",
+          "startTime": 76890,
+          "endTime": 77120
+        },
+        {
+          "text": "こ",
+          "startTime": 77120,
+          "endTime": 77350
+        },
+        {
+          "text": "ま",
+          "startTime": 77350,
+          "endTime": 77560
+        },
+        {
+          "text": "で",
+          "startTime": 77560,
+          "endTime": 77750
+        },
+        {
+          "text": "も",
+          "startTime": 77750,
+          "endTime": 77970
+        },
+        {
+          "text": "ま",
+          "startTime": 77970,
+          "endTime": 78200
+        },
+        {
+          "text": "っ",
+          "startTime": 78200,
+          "endTime": 78290
+        },
+        {
+          "text": "す",
+          "startTime": 78290,
+          "endTime": 78460
+        },
+        {
+          "text": "ぐ",
+          "startTime": 78460,
+          "endTime": 78780
+        },
+        {
+          "text": "な",
+          "startTime": 78780,
+          "endTime": 78950
+        },
+        {
+          "text": "気",
+          "startTime": 78950,
+          "endTime": 79160
+        },
+        {
+          "text": "持",
+          "startTime": 79160,
+          "endTime": 79350
+        },
+        {
+          "text": "ち",
+          "startTime": 79350,
+          "endTime": 79580
+        },
+        {
+          "text": "で",
+          "startTime": 79580,
+          "endTime": 79910
+        }
+      ]
+    },
+    {
+      "startTime": 80150,
+      "endTime": 83040,
+      "words": [
+        {
+          "text": "い",
+          "startTime": 80150,
+          "endTime": 80350
+        },
+        {
+          "text": "つ",
+          "startTime": 80350,
+          "endTime": 80560
+        },
+        {
+          "text": "ま",
+          "startTime": 80560,
+          "endTime": 80800
+        },
+        {
+          "text": "で",
+          "startTime": 80800,
+          "endTime": 80990
+        },
+        {
+          "text": "も",
+          "startTime": 80990,
+          "endTime": 81150
+        },
+        {
+          "text": "続",
+          "startTime": 81150,
+          "endTime": 81640
+        },
+        {
+          "text": "い",
+          "startTime": 81640,
+          "endTime": 81810
+        },
+        {
+          "text": "て",
+          "startTime": 81810,
+          "endTime": 81960
+        },
+        {
+          "text": "く",
+          "startTime": 81960,
+          "endTime": 82100
+        },
+        {
+          "text": "光",
+          "startTime": 82100,
+          "endTime": 82820
+        },
+        {
+          "text": "で",
+          "startTime": 82820,
+          "endTime": 83040
+        }
+      ]
+    },
+    {
+      "startTime": 83070,
+      "endTime": 90190,
+      "words": [
+        {
+          "text": "全",
+          "startTime": 83070,
+          "endTime": 83610
+        },
+        {
+          "text": "て",
+          "startTime": 83610,
+          "endTime": 83810
+        },
+        {
+          "text": "を",
+          "startTime": 83810,
+          "endTime": 85350
+        },
+        {
+          "text": "包",
+          "startTime": 85350,
+          "endTime": 86000
+        },
+        {
+          "text": "み",
+          "startTime": 86000,
+          "endTime": 86860
+        },
+        {
+          "text": "た",
+          "startTime": 86860,
+          "endTime": 86930
+        },
+        {
+          "text": "い",
+          "startTime": 86930,
+          "endTime": 87260
+        },
+        {
+          "text": "か",
+          "startTime": 87260,
+          "endTime": 87490
+        },
+        {
+          "text": "ら",
+          "startTime": 87490,
+          "endTime": 90190
+        }
+      ]
+    },
+    {
+      "startTime": 90190,
+      "endTime": 90220,
+      "words": [
+        {
+          "text": ".",
+          "startTime": 90190,
+          "endTime": 90200
+        },
+        {
+          "text": ".",
+          "startTime": 90200,
+          "endTime": 90210
+        },
+        {
+          "text": ".",
+          "startTime": 90210,
+          "endTime": 90220
+        }
+      ]
+    },
+    {
+      "startTime": 90220,
+      "endTime": 104080,
+      "words": [
+        {
+          "text": "見",
+          "startTime": 90220,
+          "endTime": 90280
+        },
+        {
+          "text": "上",
+          "startTime": 90280,
+          "endTime": 90310
+        },
+        {
+          "text": "げ",
+          "startTime": 90310,
+          "endTime": 100890
+        },
+        {
+          "text": "て",
+          "startTime": 100890,
+          "endTime": 101390
+        },
+        {
+          "text": "る",
+          "startTime": 101390,
+          "endTime": 102200
+        },
+        {
+          "text": "雲",
+          "startTime": 102200,
+          "endTime": 102710
+        },
+        {
+          "text": "の",
+          "startTime": 102710,
+          "endTime": 102850
+        },
+        {
+          "text": "白",
+          "startTime": 102850,
+          "endTime": 103480
+        },
+        {
+          "text": "に",
+          "startTime": 103480,
+          "endTime": 104080
+        }
+      ]
+    },
+    {
+      "startTime": 105500,
+      "endTime": 112440,
+      "words": [
+        {
+          "text": "透",
+          "startTime": 105500,
+          "endTime": 105910
+        },
+        {
+          "text": "明",
+          "startTime": 105910,
+          "endTime": 106350
+        },
+        {
+          "text": "な",
+          "startTime": 106350,
+          "endTime": 106520
+        },
+        {
+          "text": "輝",
+          "startTime": 106520,
+          "endTime": 107460
+        },
+        {
+          "text": "き",
+          "startTime": 107460,
+          "endTime": 107930
+        },
+        {
+          "text": "は",
+          "startTime": 107930,
+          "endTime": 109530
+        },
+        {
+          "text": "何",
+          "startTime": 109530,
+          "endTime": 110230
+        },
+        {
+          "text": "を",
+          "startTime": 110230,
+          "endTime": 110640
+        },
+        {
+          "text": "映",
+          "startTime": 110640,
+          "endTime": 111120
+        },
+        {
+          "text": "す",
+          "startTime": 111120,
+          "endTime": 112440
+        }
+      ]
+    },
+    {
+      "startTime": 112970,
+      "endTime": 119210,
+      "words": [
+        {
+          "text": "懐",
+          "startTime": 112970,
+          "endTime": 113630
+        },
+        {
+          "text": "か",
+          "startTime": 113630,
+          "endTime": 113920
+        },
+        {
+          "text": "し",
+          "startTime": 113920,
+          "endTime": 114090
+        },
+        {
+          "text": "い",
+          "startTime": 114090,
+          "endTime": 115230
+        },
+        {
+          "text": "夢",
+          "startTime": 115230,
+          "endTime": 115690
+        },
+        {
+          "text": "を",
+          "startTime": 115690,
+          "endTime": 115840
+        },
+        {
+          "text": "連",
+          "startTime": 115840,
+          "endTime": 116090
+        },
+        {
+          "text": "れ",
+          "startTime": 116090,
+          "endTime": 116510
+        },
+        {
+          "text": "て",
+          "startTime": 116510,
+          "endTime": 117440
+        },
+        {
+          "text": "羽",
+          "startTime": 117440,
+          "endTime": 117910
+        },
+        {
+          "text": "ば",
+          "startTime": 117910,
+          "endTime": 118080
+        },
+        {
+          "text": "た",
+          "startTime": 118080,
+          "endTime": 118270
+        },
+        {
+          "text": "く",
+          "startTime": 118270,
+          "endTime": 119210
+        }
+      ]
+    },
+    {
+      "startTime": 119490,
+      "endTime": 124210,
+      "words": [
+        {
+          "text": "憧",
+          "startTime": 119490,
+          "endTime": 120460
+        },
+        {
+          "text": "れ",
+          "startTime": 120460,
+          "endTime": 120920
+        },
+        {
+          "text": "を",
+          "startTime": 120920,
+          "endTime": 121540
+        },
+        {
+          "text": "手",
+          "startTime": 121540,
+          "endTime": 121770
+        },
+        {
+          "text": "に",
+          "startTime": 121770,
+          "endTime": 122060
+        },
+        {
+          "text": "し",
+          "startTime": 122060,
+          "endTime": 122560
+        },
+        {
+          "text": "て",
+          "startTime": 122560,
+          "endTime": 124210
+        }
+      ]
+    },
+    {
+      "startTime": 124640,
+      "endTime": 128740,
+      "words": [
+        {
+          "text": "過",
+          "startTime": 124640,
+          "endTime": 125070
+        },
+        {
+          "text": "ご",
+          "startTime": 125070,
+          "endTime": 125450
+        },
+        {
+          "text": "し",
+          "startTime": 125450,
+          "endTime": 125810
+        },
+        {
+          "text": "た",
+          "startTime": 125810,
+          "endTime": 125970
+        },
+        {
+          "text": "季",
+          "startTime": 125970,
+          "endTime": 126160
+        },
+        {
+          "text": "節",
+          "startTime": 126160,
+          "endTime": 126660
+        },
+        {
+          "text": "は",
+          "startTime": 126660,
+          "endTime": 127020
+        },
+        {
+          "text": "い",
+          "startTime": 127020,
+          "endTime": 127180
+        },
+        {
+          "text": "つ",
+          "startTime": 127180,
+          "endTime": 127440
+        },
+        {
+          "text": "も",
+          "startTime": 127440,
+          "endTime": 128740
+        }
+      ]
+    },
+    {
+      "startTime": 129120,
+      "endTime": 134950,
+      "words": [
+        {
+          "text": "側",
+          "startTime": 129120,
+          "endTime": 129660
+        },
+        {
+          "text": "に",
+          "startTime": 129660,
+          "endTime": 129880
+        },
+        {
+          "text": "あ",
+          "startTime": 129880,
+          "endTime": 130190
+        },
+        {
+          "text": "る",
+          "startTime": 130190,
+          "endTime": 130450
+        },
+        {
+          "text": "か",
+          "startTime": 130450,
+          "endTime": 130680
+        },
+        {
+          "text": "ら ",
+          "startTime": 130680,
+          "endTime": 132230
+        },
+        {
+          "text": "も",
+          "startTime": 132230,
+          "endTime": 132590
+        },
+        {
+          "text": "う",
+          "startTime": 132590,
+          "endTime": 132680
+        },
+        {
+          "text": "涙",
+          "startTime": 132680,
+          "endTime": 133310
+        },
+        {
+          "text": "は",
+          "startTime": 133310,
+          "endTime": 133530
+        },
+        {
+          "text": "い",
+          "startTime": 133530,
+          "endTime": 133710
+        },
+        {
+          "text": "ら",
+          "startTime": 133710,
+          "endTime": 133910
+        },
+        {
+          "text": "な",
+          "startTime": 133910,
+          "endTime": 134190
+        },
+        {
+          "text": "い",
+          "startTime": 134190,
+          "endTime": 134950
+        }
+      ]
+    },
+    {
+      "startTime": 135260,
+      "endTime": 138090,
+      "words": [
+        {
+          "text": "青",
+          "startTime": 135260,
+          "endTime": 135740
+        },
+        {
+          "text": "空",
+          "startTime": 135740,
+          "endTime": 136340
+        },
+        {
+          "text": "に",
+          "startTime": 136340,
+          "endTime": 136750
+        },
+        {
+          "text": "溶",
+          "startTime": 136750,
+          "endTime": 136920
+        },
+        {
+          "text": "け",
+          "startTime": 136920,
+          "endTime": 137130
+        },
+        {
+          "text": "て",
+          "startTime": 137130,
+          "endTime": 138090
+        }
+      ]
+    },
+    {
+      "startTime": 138300,
+      "endTime": 142960,
+      "words": [
+        {
+          "text": "優",
+          "startTime": 138300,
+          "endTime": 138700
+        },
+        {
+          "text": "し",
+          "startTime": 138700,
+          "endTime": 139030
+        },
+        {
+          "text": "い",
+          "startTime": 139030,
+          "endTime": 139350
+        },
+        {
+          "text": "ま",
+          "startTime": 139350,
+          "endTime": 139580
+        },
+        {
+          "text": "ま",
+          "startTime": 139580,
+          "endTime": 139870
+        },
+        {
+          "text": "そ",
+          "startTime": 139870,
+          "endTime": 140190
+        },
+        {
+          "text": "の",
+          "startTime": 140190,
+          "endTime": 140380
+        },
+        {
+          "text": "名",
+          "startTime": 140380,
+          "endTime": 140550
+        },
+        {
+          "text": "前",
+          "startTime": 140550,
+          "endTime": 140960
+        },
+        {
+          "text": "呼",
+          "startTime": 140960,
+          "endTime": 141210
+        },
+        {
+          "text": "べ",
+          "startTime": 141210,
+          "endTime": 141590
+        },
+        {
+          "text": "た",
+          "startTime": 141590,
+          "endTime": 141820
+        },
+        {
+          "text": "ら",
+          "startTime": 141820,
+          "endTime": 142960
+        }
+      ]
+    },
+    {
+      "startTime": 143050,
+      "endTime": 148510,
+      "words": [
+        {
+          "text": "少",
+          "startTime": 143050,
+          "endTime": 143600
+        },
+        {
+          "text": "し",
+          "startTime": 143600,
+          "endTime": 144040
+        },
+        {
+          "text": "で",
+          "startTime": 144040,
+          "endTime": 144120
+        },
+        {
+          "text": "い",
+          "startTime": 144120,
+          "endTime": 144880
+        },
+        {
+          "text": "い",
+          "startTime": 144880,
+          "endTime": 145240
+        },
+        {
+          "text": "の ",
+          "startTime": 145240,
+          "endTime": 146970
+        },
+        {
+          "text": "振",
+          "startTime": 146970,
+          "endTime": 147280
+        },
+        {
+          "text": "り",
+          "startTime": 147280,
+          "endTime": 147470
+        },
+        {
+          "text": "向",
+          "startTime": 147470,
+          "endTime": 147600
+        },
+        {
+          "text": "い",
+          "startTime": 147600,
+          "endTime": 148060
+        },
+        {
+          "text": "て",
+          "startTime": 148060,
+          "endTime": 148510
+        }
+      ]
+    },
+    {
+      "startTime": 148610,
+      "endTime": 156020,
+      "words": [
+        {
+          "text": "風",
+          "startTime": 148610,
+          "endTime": 149300
+        },
+        {
+          "text": "の",
+          "startTime": 149300,
+          "endTime": 149650
+        },
+        {
+          "text": "中",
+          "startTime": 149650,
+          "endTime": 150110
+        },
+        {
+          "text": "で ",
+          "startTime": 150110,
+          "endTime": 151270
+        },
+        {
+          "text": "こ",
+          "startTime": 151270,
+          "endTime": 151530
+        },
+        {
+          "text": "の",
+          "startTime": 151530,
+          "endTime": 151700
+        },
+        {
+          "text": "心",
+          "startTime": 151700,
+          "endTime": 152570
+        },
+        {
+          "text": "が",
+          "startTime": 152570,
+          "endTime": 152870
+        },
+        {
+          "text": "望",
+          "startTime": 152870,
+          "endTime": 153390
+        },
+        {
+          "text": "ん",
+          "startTime": 153390,
+          "endTime": 153560
+        },
+        {
+          "text": "で",
+          "startTime": 153560,
+          "endTime": 153820
+        },
+        {
+          "text": "い",
+          "startTime": 153820,
+          "endTime": 154000
+        },
+        {
+          "text": "る",
+          "startTime": 154000,
+          "endTime": 154180
+        },
+        {
+          "text": "場",
+          "startTime": 154180,
+          "endTime": 154450
+        },
+        {
+          "text": "所",
+          "startTime": 154450,
+          "endTime": 155990
+        },
+        {
+          "text": "を",
+          "startTime": 155990,
+          "endTime": 156020
+        }
+      ]
+    },
+    {
+      "startTime": 156340,
+      "endTime": 164160,
+      "words": [
+        {
+          "text": "広",
+          "startTime": 156340,
+          "endTime": 156890
+        },
+        {
+          "text": "い",
+          "startTime": 156890,
+          "endTime": 157200
+        },
+        {
+          "text": "空",
+          "startTime": 157200,
+          "endTime": 157810
+        },
+        {
+          "text": "の",
+          "startTime": 157810,
+          "endTime": 157990
+        },
+        {
+          "text": "下 ",
+          "startTime": 157990,
+          "endTime": 159980
+        },
+        {
+          "text": "見",
+          "startTime": 159980,
+          "endTime": 160440
+        },
+        {
+          "text": "付",
+          "startTime": 160440,
+          "endTime": 160650
+        },
+        {
+          "text": "け",
+          "startTime": 160650,
+          "endTime": 160820
+        },
+        {
+          "text": "ら",
+          "startTime": 160820,
+          "endTime": 160880
+        },
+        {
+          "text": "れ",
+          "startTime": 160880,
+          "endTime": 162690
+        },
+        {
+          "text": "た",
+          "startTime": 162690,
+          "endTime": 162900
+        },
+        {
+          "text": "な",
+          "startTime": 162900,
+          "endTime": 163100
+        },
+        {
+          "text": "ら",
+          "startTime": 163100,
+          "endTime": 164160
+        }
+      ]
+    },
+    {
+      "startTime": 164440,
+      "endTime": 167450,
+      "words": [
+        {
+          "text": "誰",
+          "startTime": 164440,
+          "endTime": 164930
+        },
+        {
+          "text": "よ",
+          "startTime": 164930,
+          "endTime": 165120
+        },
+        {
+          "text": "り",
+          "startTime": 165120,
+          "endTime": 165330
+        },
+        {
+          "text": "も",
+          "startTime": 165330,
+          "endTime": 165540
+        },
+        {
+          "text": "新",
+          "startTime": 165540,
+          "endTime": 166100
+        },
+        {
+          "text": "し",
+          "startTime": 166100,
+          "endTime": 166190
+        },
+        {
+          "text": "い",
+          "startTime": 166190,
+          "endTime": 166520
+        },
+        {
+          "text": "気",
+          "startTime": 166520,
+          "endTime": 166710
+        },
+        {
+          "text": "持",
+          "startTime": 166710,
+          "endTime": 166910
+        },
+        {
+          "text": "ち",
+          "startTime": 166910,
+          "endTime": 167150
+        },
+        {
+          "text": "で",
+          "startTime": 167150,
+          "endTime": 167450
+        }
+      ]
+    },
+    {
+      "startTime": 167650,
+      "endTime": 170580,
+      "words": [
+        {
+          "text": "何",
+          "startTime": 167650,
+          "endTime": 168160
+        },
+        {
+          "text": "よ",
+          "startTime": 168160,
+          "endTime": 168350
+        },
+        {
+          "text": "り",
+          "startTime": 168350,
+          "endTime": 168560
+        },
+        {
+          "text": "も",
+          "startTime": 168560,
+          "endTime": 168740
+        },
+        {
+          "text": "柔",
+          "startTime": 168740,
+          "endTime": 169160
+        },
+        {
+          "text": "ら",
+          "startTime": 169160,
+          "endTime": 169340
+        },
+        {
+          "text": "か",
+          "startTime": 169340,
+          "endTime": 169590
+        },
+        {
+          "text": "い",
+          "startTime": 169590,
+          "endTime": 169700
+        },
+        {
+          "text": "光",
+          "startTime": 169700,
+          "endTime": 170390
+        },
+        {
+          "text": "で",
+          "startTime": 170390,
+          "endTime": 170580
+        }
+      ]
+    },
+    {
+      "startTime": 170630,
+      "endTime": 177740,
+      "words": [
+        {
+          "text": "全",
+          "startTime": 170630,
+          "endTime": 171180
+        },
+        {
+          "text": "て",
+          "startTime": 171180,
+          "endTime": 171430
+        },
+        {
+          "text": "を",
+          "startTime": 171430,
+          "endTime": 172960
+        },
+        {
+          "text": "届",
+          "startTime": 172960,
+          "endTime": 173620
+        },
+        {
+          "text": "け",
+          "startTime": 173620,
+          "endTime": 174030
+        },
+        {
+          "text": "た",
+          "startTime": 174030,
+          "endTime": 174450
+        },
+        {
+          "text": "い",
+          "startTime": 174450,
+          "endTime": 174830
+        },
+        {
+          "text": "か",
+          "startTime": 174830,
+          "endTime": 175080
+        },
+        {
+          "text": "ら",
+          "startTime": 175080,
+          "endTime": 177740
+        }
+      ]
+    },
+    {
+      "startTime": 177740,
+      "endTime": 187480,
+      "words": [
+        {
+          "text": ".",
+          "startTime": 177740,
+          "endTime": 180980
+        },
+        {
+          "text": ".",
+          "startTime": 180980,
+          "endTime": 184220
+        },
+        {
+          "text": ".",
+          "startTime": 184220,
+          "endTime": 187480
+        }
+      ]
+    },
+    {
+      "startTime": 187480,
+      "endTime": 192520,
+      "words": [
+        {
+          "text": "雫",
+          "startTime": 187480,
+          "endTime": 188250
+        },
+        {
+          "text": "の",
+          "startTime": 188250,
+          "endTime": 188580
+        },
+        {
+          "text": "よ",
+          "startTime": 188580,
+          "endTime": 189000
+        },
+        {
+          "text": "う",
+          "startTime": 189000,
+          "endTime": 189070
+        },
+        {
+          "text": "に",
+          "startTime": 189070,
+          "endTime": 190830
+        },
+        {
+          "text": "心",
+          "startTime": 190830,
+          "endTime": 191770
+        },
+        {
+          "text": "を",
+          "startTime": 191770,
+          "endTime": 191850
+        },
+        {
+          "text": "揺",
+          "startTime": 191850,
+          "endTime": 192140
+        },
+        {
+          "text": "ら",
+          "startTime": 192140,
+          "endTime": 192280
+        },
+        {
+          "text": "す",
+          "startTime": 192280,
+          "endTime": 192520
+        }
+      ]
+    },
+    {
+      "startTime": 194090,
+      "endTime": 196610,
+      "words": [
+        {
+          "text": "微",
+          "startTime": 194090,
+          "endTime": 194490
+        },
+        {
+          "text": "か",
+          "startTime": 194490,
+          "endTime": 194740
+        },
+        {
+          "text": "な",
+          "startTime": 194740,
+          "endTime": 195130
+        },
+        {
+          "text": "思",
+          "startTime": 195130,
+          "endTime": 195980
+        },
+        {
+          "text": "い",
+          "startTime": 195980,
+          "endTime": 196200
+        },
+        {
+          "text": "出",
+          "startTime": 196200,
+          "endTime": 196610
+        }
+      ]
+    },
+    {
+      "startTime": 196780,
+      "endTime": 200230,
+      "words": [
+        {
+          "text": "そ",
+          "startTime": 196780,
+          "endTime": 197340
+        },
+        {
+          "text": "れ",
+          "startTime": 197340,
+          "endTime": 197940
+        },
+        {
+          "text": "だ",
+          "startTime": 197940,
+          "endTime": 198320
+        },
+        {
+          "text": "け",
+          "startTime": 198320,
+          "endTime": 198700
+        },
+        {
+          "text": "持",
+          "startTime": 198700,
+          "endTime": 199300
+        },
+        {
+          "text": "っ",
+          "startTime": 199300,
+          "endTime": 199380
+        },
+        {
+          "text": "て",
+          "startTime": 199380,
+          "endTime": 200230
+        }
+      ]
+    },
+    {
+      "startTime": 200540,
+      "endTime": 207260,
+      "words": [
+        {
+          "text": "止",
+          "startTime": 200540,
+          "endTime": 201150
+        },
+        {
+          "text": "ま",
+          "startTime": 201150,
+          "endTime": 201700
+        },
+        {
+          "text": "ら",
+          "startTime": 201700,
+          "endTime": 202090
+        },
+        {
+          "text": "ず",
+          "startTime": 202090,
+          "endTime": 202780
+        },
+        {
+          "text": "に",
+          "startTime": 202780,
+          "endTime": 203320
+        },
+        {
+          "text": "向",
+          "startTime": 203320,
+          "endTime": 203820
+        },
+        {
+          "text": "か",
+          "startTime": 203820,
+          "endTime": 204990
+        },
+        {
+          "text": "う",
+          "startTime": 204990,
+          "endTime": 205190
+        },
+        {
+          "text": "よ",
+          "startTime": 205190,
+          "endTime": 207260
+        }
+      ]
+    },
+    {
+      "startTime": 207260,
+      "endTime": 218360,
+      "words": [
+        {
+          "text": ".",
+          "startTime": 207260,
+          "endTime": 210960
+        },
+        {
+          "text": ".",
+          "startTime": 210960,
+          "endTime": 214660
+        },
+        {
+          "text": ".",
+          "startTime": 214660,
+          "endTime": 218360
+        }
+      ]
+    },
+    {
+      "startTime": 218360,
+      "endTime": 222440,
+      "words": [
+        {
+          "text": "こ",
+          "startTime": 218360,
+          "endTime": 218610
+        },
+        {
+          "text": "の",
+          "startTime": 218610,
+          "endTime": 218800
+        },
+        {
+          "text": "ま",
+          "startTime": 218800,
+          "endTime": 218990
+        },
+        {
+          "text": "ま",
+          "startTime": 218990,
+          "endTime": 219570
+        },
+        {
+          "text": "青",
+          "startTime": 219570,
+          "endTime": 220030
+        },
+        {
+          "text": "空",
+          "startTime": 220030,
+          "endTime": 220710
+        },
+        {
+          "text": "を",
+          "startTime": 220710,
+          "endTime": 221020
+        },
+        {
+          "text": "越",
+          "startTime": 221020,
+          "endTime": 221310
+        },
+        {
+          "text": "え",
+          "startTime": 221310,
+          "endTime": 221470
+        },
+        {
+          "text": "て",
+          "startTime": 221470,
+          "endTime": 222440
+        }
+      ]
+    },
+    {
+      "startTime": 222570,
+      "endTime": 227290,
+      "words": [
+        {
+          "text": "昨",
+          "startTime": 222570,
+          "endTime": 222880
+        },
+        {
+          "text": "日",
+          "startTime": 222880,
+          "endTime": 223240
+        },
+        {
+          "text": "よ",
+          "startTime": 223240,
+          "endTime": 223670
+        },
+        {
+          "text": "り",
+          "startTime": 223670,
+          "endTime": 223890
+        },
+        {
+          "text": "も",
+          "startTime": 223890,
+          "endTime": 224230
+        },
+        {
+          "text": "も",
+          "startTime": 224230,
+          "endTime": 224570
+        },
+        {
+          "text": "っ",
+          "startTime": 224570,
+          "endTime": 224710
+        },
+        {
+          "text": "と",
+          "startTime": 224710,
+          "endTime": 224870
+        },
+        {
+          "text": "近",
+          "startTime": 224870,
+          "endTime": 225320
+        },
+        {
+          "text": "付",
+          "startTime": 225320,
+          "endTime": 225520
+        },
+        {
+          "text": "け",
+          "startTime": 225520,
+          "endTime": 225900
+        },
+        {
+          "text": "た",
+          "startTime": 225900,
+          "endTime": 226150
+        },
+        {
+          "text": "ら",
+          "startTime": 226150,
+          "endTime": 227290
+        }
+      ]
+    },
+    {
+      "startTime": 227430,
+      "endTime": 232800,
+      "words": [
+        {
+          "text": "少",
+          "startTime": 227430,
+          "endTime": 227900
+        },
+        {
+          "text": "し",
+          "startTime": 227900,
+          "endTime": 228340
+        },
+        {
+          "text": "で",
+          "startTime": 228340,
+          "endTime": 228430
+        },
+        {
+          "text": "い",
+          "startTime": 228430,
+          "endTime": 229190
+        },
+        {
+          "text": "い",
+          "startTime": 229190,
+          "endTime": 229560
+        },
+        {
+          "text": "の ",
+          "startTime": 229560,
+          "endTime": 231310
+        },
+        {
+          "text": "微",
+          "startTime": 231310,
+          "endTime": 231370
+        },
+        {
+          "text": "笑",
+          "startTime": 231370,
+          "endTime": 231880
+        },
+        {
+          "text": "ん",
+          "startTime": 231880,
+          "endTime": 232370
+        },
+        {
+          "text": "で",
+          "startTime": 232370,
+          "endTime": 232800
+        }
+      ]
+    },
+    {
+      "startTime": 232930,
+      "endTime": 235440,
+      "words": [
+        {
+          "text": "風",
+          "startTime": 232930,
+          "endTime": 233640
+        },
+        {
+          "text": "に",
+          "startTime": 233640,
+          "endTime": 233980
+        },
+        {
+          "text": "乗",
+          "startTime": 233980,
+          "endTime": 234320
+        },
+        {
+          "text": "っ",
+          "startTime": 234320,
+          "endTime": 234410
+        },
+        {
+          "text": "て",
+          "startTime": 234410,
+          "endTime": 235440
+        }
+      ]
+    },
+    {
+      "startTime": 235580,
+      "endTime": 240310,
+      "words": [
+        {
+          "text": "こ",
+          "startTime": 235580,
+          "endTime": 235860
+        },
+        {
+          "text": "の",
+          "startTime": 235860,
+          "endTime": 236020
+        },
+        {
+          "text": "心",
+          "startTime": 236020,
+          "endTime": 236870
+        },
+        {
+          "text": "が",
+          "startTime": 236870,
+          "endTime": 237190
+        },
+        {
+          "text": "ず",
+          "startTime": 237190,
+          "endTime": 237510
+        },
+        {
+          "text": "っ",
+          "startTime": 237510,
+          "endTime": 237670
+        },
+        {
+          "text": "と",
+          "startTime": 237670,
+          "endTime": 237850
+        },
+        {
+          "text": "自",
+          "startTime": 237850,
+          "endTime": 238100
+        },
+        {
+          "text": "由",
+          "startTime": 238100,
+          "endTime": 238500
+        },
+        {
+          "text": "な",
+          "startTime": 238500,
+          "endTime": 238800
+        },
+        {
+          "text": "ま",
+          "startTime": 238800,
+          "endTime": 239220
+        },
+        {
+          "text": "ま",
+          "startTime": 239220,
+          "endTime": 240310
+        }
+      ]
+    },
+    {
+      "startTime": 240670,
+      "endTime": 248440,
+      "words": [
+        {
+          "text": "同",
+          "startTime": 240670,
+          "endTime": 241130
+        },
+        {
+          "text": "じ",
+          "startTime": 241130,
+          "endTime": 241520
+        },
+        {
+          "text": "空",
+          "startTime": 241520,
+          "endTime": 242130
+        },
+        {
+          "text": "の",
+          "startTime": 242130,
+          "endTime": 242310
+        },
+        {
+          "text": "下 ",
+          "startTime": 242310,
+          "endTime": 244270
+        },
+        {
+          "text": "触",
+          "startTime": 244270,
+          "endTime": 244740
+        },
+        {
+          "text": "れ",
+          "startTime": 244740,
+          "endTime": 246860
+        },
+        {
+          "text": "合",
+          "startTime": 246860,
+          "endTime": 246890
+        },
+        {
+          "text": "え",
+          "startTime": 246890,
+          "endTime": 246920
+        },
+        {
+          "text": "る",
+          "startTime": 246920,
+          "endTime": 246990
+        },
+        {
+          "text": "の",
+          "startTime": 246990,
+          "endTime": 247200
+        },
+        {
+          "text": "な",
+          "startTime": 247200,
+          "endTime": 247410
+        },
+        {
+          "text": "ら",
+          "startTime": 247410,
+          "endTime": 248440
+        }
+      ]
+    },
+    {
+      "startTime": 248780,
+      "endTime": 251870,
+      "words": [
+        {
+          "text": "ど",
+          "startTime": 248780,
+          "endTime": 249020
+        },
+        {
+          "text": "こ",
+          "startTime": 249020,
+          "endTime": 249250
+        },
+        {
+          "text": "ま",
+          "startTime": 249250,
+          "endTime": 249440
+        },
+        {
+          "text": "で",
+          "startTime": 249440,
+          "endTime": 249630
+        },
+        {
+          "text": "も",
+          "startTime": 249630,
+          "endTime": 249840
+        },
+        {
+          "text": "ま",
+          "startTime": 249840,
+          "endTime": 250060
+        },
+        {
+          "text": "っ",
+          "startTime": 250060,
+          "endTime": 250150
+        },
+        {
+          "text": "す",
+          "startTime": 250150,
+          "endTime": 250330
+        },
+        {
+          "text": "ぐ",
+          "startTime": 250330,
+          "endTime": 250650
+        },
+        {
+          "text": "な",
+          "startTime": 250650,
+          "endTime": 250800
+        },
+        {
+          "text": "気",
+          "startTime": 250800,
+          "endTime": 251040
+        },
+        {
+          "text": "持",
+          "startTime": 251040,
+          "endTime": 251210
+        },
+        {
+          "text": "ち",
+          "startTime": 251210,
+          "endTime": 251450
+        },
+        {
+          "text": "で",
+          "startTime": 251450,
+          "endTime": 251870
+        }
+      ]
+    },
+    {
+      "startTime": 252020,
+      "endTime": 254940,
+      "words": [
+        {
+          "text": "い",
+          "startTime": 252020,
+          "endTime": 252210
+        },
+        {
+          "text": "つ",
+          "startTime": 252210,
+          "endTime": 252450
+        },
+        {
+          "text": "ま",
+          "startTime": 252450,
+          "endTime": 252670
+        },
+        {
+          "text": "で",
+          "startTime": 252670,
+          "endTime": 252860
+        },
+        {
+          "text": "も",
+          "startTime": 252860,
+          "endTime": 253020
+        },
+        {
+          "text": "続",
+          "startTime": 253020,
+          "endTime": 253500
+        },
+        {
+          "text": "い",
+          "startTime": 253500,
+          "endTime": 253680
+        },
+        {
+          "text": "て",
+          "startTime": 253680,
+          "endTime": 253820
+        },
+        {
+          "text": "く",
+          "startTime": 253820,
+          "endTime": 253980
+        },
+        {
+          "text": "光",
+          "startTime": 253980,
+          "endTime": 254740
+        },
+        {
+          "text": "で",
+          "startTime": 254740,
+          "endTime": 254940
+        }
+      ]
+    },
+    {
+      "startTime": 254940,
+      "endTime": 263710,
+      "words": [
+        {
+          "text": "全",
+          "startTime": 254940,
+          "endTime": 255490
+        },
+        {
+          "text": "て",
+          "startTime": 255490,
+          "endTime": 255730
+        },
+        {
+          "text": "を",
+          "startTime": 255730,
+          "endTime": 257230
+        },
+        {
+          "text": "包",
+          "startTime": 257230,
+          "endTime": 257910
+        },
+        {
+          "text": "み",
+          "startTime": 257910,
+          "endTime": 258360
+        },
+        {
+          "text": "た",
+          "startTime": 258360,
+          "endTime": 258640
+        },
+        {
+          "text": "い",
+          "startTime": 258640,
+          "endTime": 259160
+        },
+        {
+          "text": "か",
+          "startTime": 259160,
+          "endTime": 259410
+        },
+        {
+          "text": "ら",
+          "startTime": 259410,
+          "endTime": 263710
+        }
+      ]
+    }
+  ],
+  "wordSource": "netease-yrc",
+  "wordSourceUrl": "https://music.163.com/api/song/lyric?id=718551&lv=-1&tv=-1&yv=-1",
+  "wordMatch": {
+    "neteaseId": "718551",
+    "duration": 284.013,
+    "delta": 0.06900000000001683
+  },
+  "wordFetchedAt": "2026-12-05",
   "instrumental": false,
-  "source": "lrclib",
-  "sourceUrl": "https://lrclib.net/api/get/9972437",
+  "source": "netease",
+  "sourceUrl": "https://music.163.com/song?id=718551",
   "match": {
     "title": "比翼の羽根",
     "artist": "eufonius",
     "album": "比翼の羽根",
-    "duration": 284.01,
-    "delta": 0.07200000000000273
+    "duration": 284.013,
+    "delta": 0.06900000000001683
   },
   "fetchedAt": "2026-12-05"
 }

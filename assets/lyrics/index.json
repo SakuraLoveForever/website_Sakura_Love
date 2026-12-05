@@ -12,7 +12,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/5359013"
+      "sourceUrl": "https://lrclib.net/api/get/5359013",
+      "wordSynced": false
     },
     {
       "id": "audio-02-2",
@@ -24,8 +25,9 @@
       "duration": 221.535,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/23312172"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=547971231",
+      "wordSynced": true
     },
     {
       "id": "audio-02-4",
@@ -37,8 +39,9 @@
       "duration": 250.41,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/16168397"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=543988784",
+      "wordSynced": true
     },
     {
       "id": "audio-akame-1",
@@ -50,8 +53,9 @@
       "duration": 270.002,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/5203846"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=28936241",
+      "wordSynced": true
     },
     {
       "id": "audio-akame-2",
@@ -63,8 +67,9 @@
       "duration": 261.329,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/2407463"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=29744626",
+      "wordSynced": true
     },
     {
       "id": "audio-akame-3",
@@ -76,8 +81,9 @@
       "duration": 257.985,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/9167028"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=28854949",
+      "wordSynced": true
     },
     {
       "id": "audio-chitanda-1",
@@ -90,7 +96,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/19428939"
+      "sourceUrl": "https://lrclib.net/api/get/19428939",
+      "wordSynced": false
     },
     {
       "id": "audio-chitanda-2",
@@ -100,10 +107,11 @@
       "audio": "assets/music/chitanda/2.mp3",
       "neteaseId": "27552690",
       "duration": 267.912,
-      "synced": false,
+      "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/16391179"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=27552690",
+      "wordSynced": true
     },
     {
       "id": "audio-chtholly-1",
@@ -115,8 +123,9 @@
       "duration": 304.091,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/1874889"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=2721051837",
+      "wordSynced": true
     },
     {
       "id": "audio-elaina-1",
@@ -129,7 +138,8 @@
       "synced": true,
       "instrumental": false,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=1938041211"
+      "sourceUrl": "https://music.163.com/song?id=1938041211",
+      "wordSynced": false
     },
     {
       "id": "audio-eriyi-1",
@@ -142,7 +152,8 @@
       "synced": true,
       "instrumental": false,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=423703393"
+      "sourceUrl": "https://music.163.com/song?id=423703393",
+      "wordSynced": false
     },
     {
       "id": "audio-eriyi-2",
@@ -155,7 +166,8 @@
       "synced": true,
       "instrumental": false,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=2617935584"
+      "sourceUrl": "https://music.163.com/song?id=2617935584",
+      "wordSynced": false
     },
     {
       "id": "audio-esdeath-1",
@@ -168,7 +180,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/5203846"
+      "sourceUrl": "https://lrclib.net/api/get/5203846",
+      "wordSynced": false
     },
     {
       "id": "audio-esdeath-2",
@@ -181,7 +194,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/2407463"
+      "sourceUrl": "https://lrclib.net/api/get/2407463",
+      "wordSynced": false
     },
     {
       "id": "audio-esdeath-3",
@@ -194,7 +208,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/9167028"
+      "sourceUrl": "https://lrclib.net/api/get/9167028",
+      "wordSynced": false
     },
     {
       "id": "audio-iroha-1",
@@ -207,7 +222,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/26928263"
+      "sourceUrl": "https://lrclib.net/api/get/26928263",
+      "wordSynced": false
     },
     {
       "id": "audio-kaguya-1",
@@ -220,7 +236,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/26928263"
+      "sourceUrl": "https://lrclib.net/api/get/26928263",
+      "wordSynced": false
     },
     {
       "id": "audio-krul-1",
@@ -232,8 +249,9 @@
       "duration": 283.92,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/10611462"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=32102071",
+      "wordSynced": true
     },
     {
       "id": "audio-mine-1",
@@ -246,7 +264,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/5203846"
+      "sourceUrl": "https://lrclib.net/api/get/5203846",
+      "wordSynced": false
     },
     {
       "id": "audio-mine-2",
@@ -259,7 +278,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/2407463"
+      "sourceUrl": "https://lrclib.net/api/get/2407463",
+      "wordSynced": false
     },
     {
       "id": "audio-mine-3",
@@ -272,7 +292,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/9167028"
+      "sourceUrl": "https://lrclib.net/api/get/9167028",
+      "wordSynced": false
     },
     {
       "id": "audio-shinoa-1",
@@ -284,8 +305,9 @@
       "duration": 283.92,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/10611462"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=32102071",
+      "wordSynced": true
     },
     {
       "id": "audio-sora-1",
@@ -297,8 +319,9 @@
       "duration": 284.082,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/9972437"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=718551",
+      "wordSynced": true
     },
     {
       "id": "audio-sora-2",
@@ -311,7 +334,8 @@
       "synced": false,
       "instrumental": true,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=477931"
+      "sourceUrl": "https://music.163.com/song?id=477931",
+      "wordSynced": false
     },
     {
       "id": "audio-sora-3",
@@ -324,7 +348,8 @@
       "synced": false,
       "instrumental": true,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=477913"
+      "sourceUrl": "https://music.163.com/song?id=477913",
+      "wordSynced": false
     },
     {
       "id": "audio-toki-1",
@@ -336,8 +361,9 @@
       "duration": 253.623,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/3080868"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=31649312",
+      "wordSynced": true
     },
     {
       "id": "audio-toki-2",
@@ -347,10 +373,11 @@
       "audio": "assets/music/toki/2.mp3",
       "neteaseId": "722932",
       "duration": 228.963,
-      "synced": false,
+      "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/3672190"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=722932",
+      "wordSynced": true
     },
     {
       "id": "audio-toki-3",
@@ -362,8 +389,9 @@
       "duration": 228.911,
       "synced": true,
       "instrumental": false,
-      "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/4109264"
+      "source": "netease",
+      "sourceUrl": "https://music.163.com/song?id=722932",
+      "wordSynced": true
     },
     {
       "id": "audio-toki-4",
@@ -376,7 +404,8 @@
       "synced": true,
       "instrumental": false,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=498096"
+      "sourceUrl": "https://music.163.com/song?id=498096",
+      "wordSynced": true
     },
     {
       "id": "audio-violet-1",
@@ -389,7 +418,8 @@
       "synced": false,
       "instrumental": true,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=1957279659"
+      "sourceUrl": "https://music.163.com/song?id=1957279659",
+      "wordSynced": false
     },
     {
       "id": "audio-violet-2",
@@ -402,7 +432,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/1011096"
+      "sourceUrl": "https://lrclib.net/api/get/1011096",
+      "wordSynced": false
     },
     {
       "id": "audio-violet-3",
@@ -415,7 +446,8 @@
       "synced": false,
       "instrumental": true,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=1824725160"
+      "sourceUrl": "https://music.163.com/song?id=1824725160",
+      "wordSynced": false
     },
     {
       "id": "audio-violet-4",
@@ -428,7 +460,8 @@
       "synced": false,
       "instrumental": true,
       "source": "netease",
-      "sourceUrl": "https://music.163.com/song?id=534512244"
+      "sourceUrl": "https://music.163.com/song?id=534512244",
+      "wordSynced": false
     },
     {
       "id": "audio-yachiyo-1",
@@ -441,7 +474,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/26928263"
+      "sourceUrl": "https://lrclib.net/api/get/26928263",
+      "wordSynced": false
     },
     {
       "id": "netease-1475841362",
@@ -454,7 +488,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/1038418"
+      "sourceUrl": "https://lrclib.net/api/get/1038418",
+      "wordSynced": false
     },
     {
       "id": "audio-emilia-1",
@@ -467,7 +502,8 @@
       "synced": false,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/16859487"
+      "sourceUrl": "https://lrclib.net/api/get/16859487",
+      "wordSynced": false
     },
     {
       "id": "audio-emilia-2",
@@ -480,7 +516,8 @@
       "synced": true,
       "instrumental": false,
       "source": "lrclib",
-      "sourceUrl": "https://lrclib.net/api/get/1038722"
+      "sourceUrl": "https://lrclib.net/api/get/1038722",
+      "wordSynced": false
     }
   ],
   "missing": [
@@ -492,7 +529,7 @@
       "audio": "assets/music/02/3.mp3",
       "neteaseId": null,
       "duration": 106.998,
-      "reason": "lrclib: HTTP 404; netease: no verified lyric record"
+      "reason": "netease: no verified lyric record"
     },
     {
       "id": "audio-akame-4",
@@ -502,27 +539,7 @@
       "audio": "assets/music/akame/4.mp3",
       "neteaseId": "29758107",
       "duration": 293.695,
-      "reason": "lrclib: HTTP 404; netease: Duration mismatch: source 291.271s, audio 293.695s, delta 2.424000s"
-    },
-    {
-      "id": "audio-esdeath-4",
-      "group": "esdeath",
-      "title": "ライアーマスク",
-      "artist": "真山りか",
-      "audio": "assets/music/esdeath/4.mp3",
-      "neteaseId": "29758107",
-      "duration": 293.695,
-      "reason": "lrclib: HTTP 404; netease: Duration mismatch: source 291.271s, audio 293.695s, delta 2.424000s"
-    },
-    {
-      "id": "audio-mine-4",
-      "group": "mine",
-      "title": "ライアーマスク",
-      "artist": "真山りか",
-      "audio": "assets/music/mine/4.mp3",
-      "neteaseId": "29758107",
-      "duration": 293.695,
-      "reason": "lrclib: HTTP 404; netease: Duration mismatch: source 291.271s, audio 293.695s, delta 2.424000s"
+      "reason": "netease: Duration mismatch: source 291.271s, audio 293.695s, delta 2.424000s; netease: no verified lyric record"
     },
     {
       "id": "audio-rem-4",
@@ -532,7 +549,7 @@
       "audio": "assets/music/rem/4.mp3",
       "neteaseId": null,
       "duration": 311.249688,
-      "reason": "lrclib: HTTP 404; netease: no verified lyric record"
+      "reason": "netease: no verified lyric record"
     }
   ]
 }
