@@ -1,0 +1,22 @@
+{
+  "id": "audio-toki-2",
+  "group": "toki",
+  "title": "Euterpe",
+  "artist": "EGOIST",
+  "audio": "assets/music/toki/2.mp3",
+  "neteaseId": "722932",
+  "duration": 228.963,
+  "lyric": "咲いた野の花よ\nああ どうか教えておくれ\n人は何故 傷つけあって\n争うのでしょう\n凛と咲く花よ\nそこから何が見える\n人は何故 許しあうこと\nできないのでしょう\n雨が過ぎて夏は青を移した\n一つになって\n小さく揺れた 私の前で\n何も言わずに\n枯れていく友に\nお前は何を思う\n言葉を持たぬその葉でなんと\n愛を伝える ah\n夏の陽は陰って風が靡いた\n二つ重なって\n生きた証を私は唄おう\n名もなき者のため",
+  "synced": false,
+  "instrumental": false,
+  "source": "lrclib",
+  "sourceUrl": "https://lrclib.net/api/get/3672190",
+  "match": {
+    "title": "Euterpe",
+    "artist": "EGOIST",
+    "album": "Departures - Anata Ni Okuru Ai No Uta",
+    "duration": 228,
+    "delta": 0.9629999999999939
+  },
+  "fetchedAt": "2026-12-05"
+}

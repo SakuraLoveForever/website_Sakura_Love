@@ -156,7 +156,7 @@ test('揭幕和分类错峰中原生按压保持命中区域，减少动效后�
   const pressedBox = await galleryNext.boundingBox();
   expect(pressedBox.y).toBeCloseTo(box.y, 2);
   await page.mouse.up();
-  await expect(page.locator('#preview-count')).toHaveText('2 / 5');
+  await expect(page.locator('#preview-count')).toHaveText('2 / 6');
 
   await page.locator('#work-filters button').first().evaluate(control => {
     control.click();
@@ -177,7 +177,7 @@ test('揭幕和分类错峰中原生按压保持命中区域，减少动效后�
   expect(await page.evaluate(() => matchMedia('(prefers-reduced-motion: reduce)').matches)).toBe(true);
   await page.locator('#work-list button').first().click();
   await galleryNext.click();
-  await expect(page.locator('#preview-count')).toHaveText('2 / 5');
+  await expect(page.locator('#preview-count')).toHaveText('2 / 6');
   expect(await page.evaluate(() => document.getAnimations().filter(a => a.id.startsWith('sakura-')).length)).toBe(0);
 });
 
@@ -205,7 +205,7 @@ test('动效脚本缺失时静态章节仍可读', async ({ page, baseURL }) => 
   await page.route('**/assets/editorial/motion.js', route => route.abort());
   await page.reload();
   await expect(page.locator('[data-motion-reveal]')).toHaveCount(0);
-  for (const id of ['work', 'profile', 'music', 'contact']) {
+  for (const id of ['work', 'profile', 'music']) {
     await expect(page.locator('#' + id)).toHaveCSS('opacity', '1');
   }
 });

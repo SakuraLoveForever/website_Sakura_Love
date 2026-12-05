@@ -1,0 +1,22 @@
+{
+  "id": "audio-emilia-1",
+  "group": "rezero",
+  "title": "Stay Alive",
+  "artist": "EMILIA (CV: 高橋李依)",
+  "audio": "assets/music/emilia/1.mp3",
+  "neteaseId": null,
+  "duration": 267.238458,
+  "lyric": "mikansei no PAZURU\ndoushite darou?  nanika ga tarinai\n\n\tAn incomplete puzzle\nWhy, I wonder? There's something missing\n\nikichigai no unmei\nhanarete yuku koto mo  shiri nagara\nmata aruku\n\n\tA fate of just barely missing one another\nWhile knowing that I'm getting further away,\nI begin walking again\n\nI Stay Alive\nima wa hitori  yami o samayou dake\nsouteigai no setsunasa ga  mune no naka  kienu mama de\n\n\tI stay alive\nFor now, I'm alone and merely wander through the darkness\nWith the unexpected sadness in my chest unfading\n\nfuantei na SHIISOO\nhanare sugite  katahou mienai\n\n\tAn unstable see-saw\nIt's gotten too far away- I can't see the other end of it\n\nmejirushi sae nai kara\nfutto me o tojite wa\nmata inoru\n\n\tBecause there isn't even a single waypoint,\nI suddenly close my eyes\nand pray again\n\nOh, Stay Alive\nima wa donna koto o omotteru no deshou?\nnaite inai kedo  hitori wa yappari  sabishikutte sa\nzutto inotta\n\n\tOh, stay alive\nWhat could you be thinking about now?\nI'm not crying, but as expected, being alone is so lonely so\nI've prayed all this time\n\nmikansei no PAZURU\numaku ikanakute\noto mo nai sunda kaze ni\nkokoro yurasu\n\n\tAn incomplete puzzle...\nIt's not going well...\nThis clear wind that passed without a single sound\nSets my heart swaying\n\nI Stay Alive\nima wa doko de nani o shiteru no?\nsouteigai no setsunasa ga  mune no naka  kienu mama de\n\n\tI stay alive\nWhere are you now and what are you currently doing?\nWith the unexpected sadness in my chest unfading\n\nStay Alive\n\n\tStay alive",
+  "synced": false,
+  "instrumental": false,
+  "source": "lrclib",
+  "sourceUrl": "https://lrclib.net/api/get/16859487",
+  "match": {
+    "title": "Stay Alive",
+    "artist": "EMILIA(CV:RIE TAKAHASHI)",
+    "album": "Re:Zero Stay Alive - S1ED2",
+    "duration": 267,
+    "delta": 0.23845799999998007
+  },
+  "fetchedAt": "2026-12-05"
+}

@@ -6,14 +6,16 @@ if (launch) setupTutu(launch);
 function setupTutu(button) {
   const style = document.createElement('style');
   style.textContent = [
-    '.tutu-dock{position:fixed;z-index:80;right:12px;bottom:12px;width:calc(min(280px,48vw)*var(--tutu-scale,1));height:calc(min(560px,82vh)*var(--tutu-scale,1));pointer-events:none;user-select:none;color:#eeeef3}',
+    '.tutu-dock{position:fixed;z-index:80;left:12px;bottom:12px;right:auto;width:calc(min(280px,48vw)*var(--tutu-scale,1));height:calc(min(560px,82vh)*var(--tutu-scale,1));pointer-events:none;user-select:none;color:#eeeef3}',
     '.tutu-dock[hidden],.tutu-dock [hidden]{display:none}.tutu-dock canvas{display:block;width:100%!important;height:100%!important;pointer-events:none}',
+    // Past the hero the mascot floats over dense text, so she recedes until the pointer reaches her.
+    '.tutu-dock{transition:opacity .28s ease}.tutu-dock[data-dim="true"]{opacity:.32}.tutu-dock[data-dim="true"]:focus-within{opacity:1}',
     '.tutu-chrome{position:absolute;display:grid;place-items:center;min-width:40px;width:40px;height:40px;padding:0;border:1px solid var(--line,#383842);border-radius:50%;background:#15181eee;color:inherit;opacity:0;pointer-events:none;transition:opacity .18s ease;backdrop-filter:blur(10px)}',
     '.tutu-dock[data-controls] .tutu-chrome,.tutu-chrome:focus-visible{opacity:1;pointer-events:auto}.tutu-chrome:hover,.tutu-chrome[aria-expanded=true]{color:var(--accent,#b7bbff);border-color:currentColor}',
-    '.tutu-menu{left:-48px;top:45%;font-size:20px}.tutu-dock[data-controls-right] .tutu-menu{left:auto;right:-48px}.tutu-resize{right:0;bottom:8px;cursor:nwse-resize;touch-action:none}.tutu-resize svg{width:18px;height:18px}',
-    '.tutu-settings{position:fixed;pointer-events:auto;width:min(264px,calc(100vw - 24px));padding:14px;background:#171b21;border:1px solid var(--line,#383842);border-radius:12px;box-shadow:0 16px 48px #0006;z-index:1}',
-    '.tutu-settings header,.tutu-settings label{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px}.tutu-settings p{font-size:13px;margin:9px 0}.tutu-settings input{width:100%;margin:8px 0;accent-color:var(--accent,#b7bbff)}',
-    '.tutu-settings button{min-height:32px;padding:2px 9px;border:1px solid var(--line,#383842);border-radius:8px;background:none;color:inherit;cursor:pointer}.tutu-settings button:hover{border-color:var(--accent,#b7bbff)}.tutu-size-steps{display:grid;grid-template-columns:1fr 2fr 1fr;gap:7px}',
+    '.tutu-menu,.tutu-resize{left:var(--tutu-controls-left,-48px);top:var(--tutu-controls-top,45%)}.tutu-menu{font-size:20px}.tutu-resize{top:calc(var(--tutu-controls-top,45%) + 48px);cursor:nwse-resize;touch-action:none}.tutu-resize svg{width:18px;height:18px}',
+    '.tutu-settings{position:fixed;pointer-events:auto;width:min(280px,calc(100vw - 24px));padding:16px;background:#171b21;border:1px solid var(--line,#383842);border-radius:12px;box-shadow:0 16px 48px #0006;z-index:1}',
+    '.tutu-settings header,.tutu-settings label{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:13px}.tutu-settings header{height:32px}.tutu-settings p{font-size:13px;margin:4px 0 20px;color:var(--muted,#a2a2ae)}.tutu-settings input{display:block;width:100%;margin:12px 0 16px;accent-color:var(--accent,#b7bbff)}',
+    '.tutu-settings button{min-height:32px;padding:2px 9px;border:1px solid var(--line,#383842);border-radius:8px;background:none;color:inherit;cursor:pointer}.tutu-settings .tutu-close{width:32px;height:32px;padding:0}.tutu-settings button:hover{border-color:var(--accent,#b7bbff)}.tutu-size-steps{display:grid;grid-template-columns:40px 1fr 40px;gap:8px}.tutu-size-steps button{height:36px}',
     '.tutu-speech,.tutu-load-status{position:absolute;left:50%;top:var(--tutu-head,24px);max-width:220px;width:max-content;padding:8px 12px;background:#141721ee;border:1px solid #ffffff26;border-radius:14px 14px 14px 4px;transform:translate(-50%,-100%);font-size:13px;line-height:1.45;margin:0;pointer-events:none}',
     '.tutu-load-status{top:64%;border-radius:8px;transform:translateX(-50%)}.tutu-dock :focus-visible{outline:2px solid var(--accent,#b7bbff);outline-offset:3px}',
   ].join('\n');
@@ -29,9 +31,9 @@ function setupTutu(button) {
     '<button class="tutu-chrome tutu-menu" type="button" aria-label="看板娘设置" aria-expanded="false" aria-controls="tutu-settings" hidden>⋮</button>',
     '<button class="tutu-chrome tutu-resize" type="button" aria-label="拖动调整看板娘大小" title="拖动调整大小" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H3v-6M15 3h6v6M3 21l7.5-7.5M21 3l-7.5 7.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>',
     '<section id="tutu-settings" class="tutu-settings" aria-label="看板娘设置" hidden><header><strong>看板娘设置</strong><button type="button" class="tutu-close" aria-label="关闭看板娘设置">×</button></header>',
-    '<p>草莓兔兔</p><label for="tutu-size">看板娘大小 <output for="tutu-size">100%</output></label>',
-    '<input id="tutu-size" type="range" min="60" max="160" value="100" aria-label="看板娘大小">',
-    '<div class="tutu-size-steps"><button type="button" data-size="-10" aria-label="缩小看板娘">−</button><button type="button" data-size="reset">100%</button><button type="button" data-size="10" aria-label="放大看板娘">＋</button></div></section>',
+    '<p>草莓兔兔</p><label for="tutu-size">看板娘大小 <output for="tutu-size">60%</output></label>',
+    '<input id="tutu-size" type="range" min="60" max="160" value="60" aria-label="看板娘大小">',
+    '<div class="tutu-size-steps"><button type="button" data-size="-10" aria-label="缩小看板娘">−</button><button type="button" data-size="reset">重置 100%</button><button type="button" data-size="10" aria-label="放大看板娘">＋</button></div></section>',
     '<p class="tutu-speech" aria-hidden="true" hidden></p>',
     '<p class="tutu-load-status" role="status" hidden></p>',
   ].join('');
@@ -97,12 +99,21 @@ function setupTutu(button) {
 
   function positionChrome() {
     const rect = dock.getBoundingClientRect();
-    dock.toggleAttribute('data-controls-right', rect.left < 60 && rect.right + 60 <= innerWidth);
+    if (panel.hidden) dock.toggleAttribute('data-controls-right', rect.left < 60 && rect.right + 60 <= innerWidth);
+    const right = dock.hasAttribute('data-controls-right');
+    const panelRect = panel.getBoundingClientRect();
+    const left = panel.hidden ? (right ? rect.right + 8 : rect.left - 48) : (right ? panelRect.left - 48 : panelRect.right + 8);
+    const top = panel.hidden ? clamp(rect.top + rect.height * .45, 4, innerHeight - 92) : panel.querySelector('header').getBoundingClientRect().top - 4;
+    dock.style.setProperty('--tutu-controls-left', (left - rect.left) + 'px');
+    dock.style.setProperty('--tutu-controls-top', (top - rect.top) + 'px');
   }
 
   function positionPanel(left, top) {
-    panel.style.left = clamp(left, 8, Math.max(8, innerWidth - panel.offsetWidth - 8)) + 'px';
+    const right = dock.hasAttribute('data-controls-right');
+    const minLeft = right ? 56 : 8;
+    panel.style.left = clamp(left, minLeft, Math.max(minLeft, innerWidth - panel.offsetWidth - (right ? 8 : 56))) + 'px';
     panel.style.top = clamp(top, 8, Math.max(8, innerHeight - panel.offsetHeight - 8)) + 'px';
+    positionChrome();
   }
 
   function fit() {
@@ -208,6 +219,7 @@ function setupTutu(button) {
 
   function syncChrome() {
     dock.toggleAttribute('data-controls', !panel.hidden || Boolean(resizing));
+    syncDim();
   }
 
   function togglePanel(openPanel) {
@@ -218,9 +230,12 @@ function setupTutu(button) {
     if (opening) {
       // Anchor once so resizing the model cannot move the slider under the pointer.
       const rect = dock.getBoundingClientRect();
-      const left = rect.left >= panel.offsetWidth + 58 ? rect.left - panel.offsetWidth - 56 : rect.right + 48;
-      positionPanel(left, rect.top + rect.height * .45 - 16);
+      const control = menu.getBoundingClientRect();
+      dock.toggleAttribute('data-controls-right', rect.left < panel.offsetWidth + 56 && rect.right + panel.offsetWidth + 56 <= innerWidth);
+      const left = dock.hasAttribute('data-controls-right') ? rect.right + 56 : rect.left - panel.offsetWidth - 56;
+      positionPanel(left, control.top - 13);
     }
+    if (!openPanel) positionChrome();
   }
 
   function setSize(value, persist = false) {
@@ -269,6 +284,25 @@ function setupTutu(button) {
   for (const step of panel.querySelectorAll('[data-size]')) {
     step.addEventListener('click', () => setSize(step.dataset.size === 'reset' ? 100 : Number(size.value) + Number(step.dataset.size), true));
   }
+  // The dock is pointer-events:none (dragging and speech use document-level hit tests), so CSS :hover
+  // cannot wake her up. Track the pointer instead and keep her solid while it is over the character.
+  let dimFrame = 0;
+  let pointerNear = false;
+  function syncDim() {
+    dimFrame = 0;
+    const scrolled = !dock.hidden && scrollY > innerHeight * .6;
+    dock.dataset.dim = String(scrolled && !pointerNear && !drag && !resizing && panel.hidden);
+  }
+  addEventListener('scroll', () => { if (!dimFrame) dimFrame = requestAnimationFrame(syncDim); }, { passive: true });
+  addEventListener('pointermove', event => {
+    if (dock.hidden) return;
+    const rect = dock.getBoundingClientRect();
+    const near = event.clientX >= rect.left && event.clientX <= rect.right &&
+      event.clientY >= rect.top && event.clientY <= rect.bottom;
+    if (near === pointerNear) return;
+    pointerNear = near;
+    syncDim();
+  }, { passive: true });
   new ResizeObserver(fit).observe(dock);
   media.addEventListener('change', syncMotion);
   window.addEventListener('sakura:motion-change', syncMotion);
@@ -347,6 +381,7 @@ function setupTutu(button) {
     event.stopPropagation();
     const rect = dock.getBoundingClientRect();
     drag = { id: event.pointerId, startX: event.clientX, startY: event.clientY, x: event.clientX - rect.left, y: event.clientY - rect.top, moved: false };
+    syncDim();
   }, true);
   document.addEventListener('pointerup', finishDrag);
   document.addEventListener('pointercancel', finishDrag);
@@ -363,6 +398,7 @@ function setupTutu(button) {
       } catch {}
     }
     drag = null;
+    syncDim();
   }
 
   document.addEventListener('click', event => {

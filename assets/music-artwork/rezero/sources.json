@@ -1,0 +1,121 @@
+{
+  "updatedAt": "2026-12-05",
+  "description": "User-provided originals copied byte-for-byte; no image editing or re-encoding. Local source paths record provenance, not redistribution permission.",
+  "images": [
+    {
+      "character": "emilia",
+      "path": "assets/music-artwork/rezero/emilia/1.png",
+      "source": "E:/ACM/美好图片与视频/图片/从零开始的异世界生活/爱蜜莉雅/银发紫眸少女肖像.png",
+      "sha256": "d43e3f2294f40bdacf75f862fa843652fc16df368617b91fe701c1697c5867bf",
+      "bytes": 1536685
+    },
+    {
+      "character": "emilia",
+      "path": "assets/music-artwork/rezero/emilia/2.png",
+      "source": "E:/ACM/美好图片与视频/图片/从零开始的异世界生活/爱蜜莉雅/Clip_20261024_162805.png",
+      "sha256": "ef2fa9126d1b2801604086562fa36be955d28789f16c7ae0d133b70f9978d7a9",
+      "bytes": 1147354
+    },
+    {
+      "character": "rem",
+      "path": "assets/music-artwork/rezero/rem/1.png",
+      "source": "E:/ACM/美好图片与视频/图片/从零开始的异世界生活/雷姆/蓝发女仆少女肖像.png",
+      "sha256": "5673cb8ec114f7cd982caa0ce967b318532041a1a18cb9c8963da4bd599c56c1",
+      "bytes": 1511494
+    },
+    {
+      "character": "rem",
+      "path": "assets/music-artwork/rezero/rem/2.png",
+      "source": "E:/ACM/美好图片与视频/图片/从零开始的异世界生活/雷姆/蓝发少女的俏皮一指 wink.png",
+      "sha256": "0812a87b413f77fa6d07f7c499aa9d8fd72947e0054c984bcbaa4e67a6413ffc",
+      "bytes": 1465732
+    },
+    {
+      "character": "rem",
+      "path": "assets/music-artwork/rezero/rem/3.png",
+      "source": "E:/ACM/美好图片与视频/图片/从零开始的异世界生活/雷姆/蓝发女仆的温柔微笑.png",
+      "sha256": "ca9e1136799230d6827685ea12b1016c19b65220e2d724d5e2d944e5572154b6",
+      "bytes": 1524286
+    },
+    {
+      "character": "rem",
+      "path": "assets/music-artwork/rezero/rem/4.jpg",
+      "source": "E:/ACM/美好图片与视频/图片/从零开始的异世界生活/雷姆/雷姆.jpg",
+      "sha256": "c46860608f206637a69d767bb35b2c7e77dab00b59148648d992ce24aa0a43c5",
+      "bytes": 1464820
+    },
+    {
+      "character": "rem",
+      "path": "assets/music-artwork/rezero/rem/5.png",
+      "source": "E:/ACM/美好图片与视频/图片/从零开始的异世界生活/雷姆/梦幻星空下的蓝发少女 (1).png",
+      "sha256": "b3abf49d72a52e455e6f2dab5bc5ef1f9991598345d4bfc53577c81d153132c7",
+      "bytes": 1599729
+    }
+  ],
+  "retainedAudio": [
+    {
+      "path": "assets/music/emilia/1.mp3",
+      "sha256": "796906591584974ffe009317847b4909dec0e35319050a241faeb87414e1eb2f"
+    },
+    {
+      "path": "assets/music/emilia/2.mp3",
+      "sha256": "82d40e83b87f9201e3341499fe5978d9cda74569961e59b70339a88f2cb8fa91"
+    },
+    {
+      "path": "assets/music/rem/1.mp3",
+      "sha256": "8e3b97b1746876b070ed7bdd0e9d49366a40c5454427161b0f0eadf68dc15529"
+    },
+    {
+      "path": "assets/music/rem/2.mp3",
+      "sha256": "20ed836c0ad3599d606772a9ad0c01c49af90c7601e56023ba732f2e13856105"
+    },
+    {
+      "path": "assets/music/rem/3.mp3",
+      "sha256": "759ac69a223cf559af9f1a5b356c25296d8b542753100cacb789d7b476eb5aba"
+    },
+    {
+      "path": "assets/music/rem/4.mp3",
+      "sha256": "f88098aa291bc297204fb79e0f50d0c8fd012267419cdda6855a1537cc002c71"
+    },
+    {
+      "path": "assets/music/rem/5.mp3",
+      "sha256": "c6a2f44db55bafcba7c6b472ff2c1f2a57360ee8798d489912449bbd66fe938e"
+    }
+  ],
+  "musicSources": [
+    {
+      "title": "Memento",
+      "artist": "nonoc",
+      "officialRelease": "https://nonoc.bitfan.id/contents/187872",
+      "officialVideo": "https://www.youtube.com/watch?v=jfvB3DPJ4FU",
+      "neteaseId": "1475841362",
+      "metadataEndpoint": "https://music.163.com/api/song/detail?ids=%5B1475841362%5D",
+      "onlineDuration": 304.483,
+      "availability": {
+        "localAudio": false,
+        "checkedAt": "2026-12-05",
+        "publicPlayerCode": -110,
+        "publicPlayerUrl": null,
+        "note": "Unauthenticated official endpoint returned no URL. No preview, temporary URL, lyrics, account cookie or restricted media was saved."
+      }
+    }
+  ],
+  "seriesSources": [
+    {
+      "groups": [
+        "iroha",
+        "kaguya",
+        "yachiyo"
+      ],
+      "url": "https://www.cho-kaguyahime.com/",
+      "evidence": "Official CHARACTER section lists かぐや / 酒寄彩葉 / 月見ヤチヨ."
+    },
+    {
+      "groups": [
+        "eriyi"
+      ],
+      "url": "https://lz.zulong.com/",
+      "evidence": "Official 龙族：卡塞尔之门 website description names 上杉绘梨衣; existing two songs also identify 龙族."
+    }
+  ]
+}

@@ -10,23 +10,27 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/macroflow-scripts.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/f3208069efaab056757bcc2fd4bd129e0e07126d/screenshots/scripts.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/scripts.png"
+        },
+        {
+          "url": "assets/projects/editorial/macroflow-workflows.png",
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/workflows.png"
         },
         {
           "url": "assets/projects/editorial/macroflow-modules.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/f3208069efaab056757bcc2fd4bd129e0e07126d/screenshots/modules.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/modules.png"
         },
         {
           "url": "assets/projects/editorial/macroflow-plugins.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/f3208069efaab056757bcc2fd4bd129e0e07126d/screenshots/plugins.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/plugins.png"
         },
         {
           "url": "assets/projects/editorial/macroflow-logs.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/f3208069efaab056757bcc2fd4bd129e0e07126d/screenshots/logs.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/logs.png"
         },
         {
           "url": "assets/projects/editorial/macroflow-settings.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/f3208069efaab056757bcc2fd4bd129e0e07126d/screenshots/settings.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/settings.png"
         }
       ],
       "cover": "assets/projects/editorial/macroflow-scripts.png"
@@ -56,11 +60,11 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/soul-quotes.png",
-          "source": "https://github.com/SakuraLoveForever/soul_quotes_archive/blob/132b03cdf667aad9d7cc8d62fc17fb0ce540c946/assets/preview.png"
+          "source": "https://github.com/SakuraLoveForever/soul_quotes_archive/blob/1d5655cc057312151ea7ea200d8e020a5c85802e/assets/preview.png"
         },
         {
           "url": "assets/projects/editorial/soul-quotes-detail.png",
-          "source": "https://github.com/SakuraLoveForever/soul_quotes_archive/blob/132b03cdf667aad9d7cc8d62fc17fb0ce540c946/assets/preview-detail.png"
+          "source": "https://github.com/SakuraLoveForever/soul_quotes_archive/blob/1d5655cc057312151ea7ea200d8e020a5c85802e/assets/preview-detail.png"
         }
       ]
     },
@@ -88,15 +92,15 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/pc-guardian-startup.png",
-          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/defbd9176a9c21212019503cb74587d5e547915e/docs/images/startup-page.png"
+          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/73d2db711e01636989df061363ed20102fe0204d/docs/images/startup-page.png"
         },
         {
           "url": "assets/projects/editorial/pc-guardian-power.png",
-          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/defbd9176a9c21212019503cb74587d5e547915e/docs/images/power-page.png"
+          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/73d2db711e01636989df061363ed20102fe0204d/docs/images/power-page.png"
         },
         {
           "url": "assets/projects/editorial/pc-guardian-settings.png",
-          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/defbd9176a9c21212019503cb74587d5e547915e/docs/images/settings-page.png"
+          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/73d2db711e01636989df061363ed20102fe0204d/docs/images/settings-page.png"
         }
       ]
     },
@@ -128,7 +132,7 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/appcounter.png",
-          "source": "https://github.com/SakuraLoveForever/AppCounter/blob/3d36e4d6c2f9176c510207ce1994f508ca6d4068/screenshots/app-screenshot.png"
+          "source": "https://github.com/SakuraLoveForever/AppCounter/blob/92733421dae3a2fe89dad604140659b64a31d6f0/screenshots/app-screenshot.png"
         }
       ]
     },
@@ -142,7 +146,7 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/youtube-unlike.png",
-          "source": "https://greasyfork.s3.us-east-2.amazonaws.com/i4yh7do6wn83znp7isyqvvimy6d2"
+          "source": "https://github.com/SakuraLoveForever/youtube_unlike_delete_script/blob/f6ff27cf933eccdc3c1aedad1368ae6c4f952638/docs/images/youtube-unlike-preview.png"
         }
       ]
     },
@@ -156,7 +160,23 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/autoclean.png",
-          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/4b58eebc59ed92c3ec1aadec117f9734ef86a2c7/docs/images/autoclean-preview.png"
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-preview.png"
+        },
+        {
+          "url": "assets/projects/editorial/autoclean-logs.png",
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-logs.png"
+        },
+        {
+          "url": "assets/projects/editorial/autoclean-app-cache.png",
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-app-cache.png"
+        },
+        {
+          "url": "assets/projects/editorial/autoclean-rammap.png",
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-rammap.png"
+        },
+        {
+          "url": "assets/projects/editorial/autoclean-settings.png",
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-settings.png"
         }
       ]
     },
@@ -170,7 +190,7 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/anime.png",
-          "source": "https://github.com/SakuraLoveForever/Anime/blob/defd83fb9f57f31125cc43fe42ba2905e52c7e1a/pic/1.png"
+          "source": "https://github.com/SakuraLoveForever/Anime/blob/e821195bdf7c748a900a13d86645fd5918338a49/pic/1.png"
         },
         {
           "url": "assets/projects/editorial/anime-readme.png",
@@ -523,66 +543,41 @@ window.sakuraEditorialData = {
       "onlineDuration": 253.441
     },
     {
+      "title": "Wishing",
+      "artist": "レム (CV: 水瀬いのり)",
+      "url": "assets/music/rem/4.mp3",
+      "group": "rezero",
+      "neteaseId": null,
+      "duration": 311.249688,
+      "onlineDuration": null
+    },
+    {
+      "title": "Memento",
+      "artist": "nonoc",
+      "group": "rezero",
+      "neteaseId": "1475841362",
+      "duration": null,
+      "onlineDuration": 304.483,
+      "source": "https://nonoc.bitfan.id/contents/187872",
+      "officialVideo": "https://www.youtube.com/watch?v=jfvB3DPJ4FU",
+      "unavailableReason": "缺少本地完整音源；官方网易云接口当前未提供公开播放地址。"
+    },
+    {
       "title": "Stay Alive",
       "artist": "EMILIA (CV: 高橋李依)",
       "url": "assets/music/emilia/1.mp3",
-      "group": "emilia",
+      "group": "rezero",
       "neteaseId": null,
-      "duration": 267.3,
+      "duration": 267.238458,
       "onlineDuration": null
     },
     {
       "title": "STYX HELIX",
       "artist": "MYTH & ROID",
       "url": "assets/music/emilia/2.mp3",
-      "group": "emilia",
+      "group": "rezero",
       "neteaseId": null,
-      "duration": 289.7,
-      "onlineDuration": null
-    },
-    {
-      "title": "STRAIGHT BET",
-      "artist": "MYTH & ROID",
-      "url": "assets/music/rem/1.mp3",
-      "group": "rem",
-      "neteaseId": null,
-      "duration": 251.5,
-      "onlineDuration": null
-    },
-    {
-      "title": "Stay Alive (Stella ver.)",
-      "artist": "高橋李依",
-      "url": "assets/music/rem/2.mp3",
-      "group": "rem",
-      "neteaseId": null,
-      "duration": 267.3,
-      "onlineDuration": null
-    },
-    {
-      "title": "STYX HELIX (Rem ver.)",
-      "artist": "MYTH & ROID",
-      "url": "assets/music/rem/3.mp3",
-      "group": "rem",
-      "neteaseId": null,
-      "duration": 291.4,
-      "onlineDuration": null
-    },
-    {
-      "title": "Wishing",
-      "artist": "レム (CV: 水瀬いのり)",
-      "url": "assets/music/rem/4.mp3",
-      "group": "rem",
-      "neteaseId": null,
-      "duration": 311.2,
-      "onlineDuration": null
-    },
-    {
-      "title": "Re:ゼロから始める異世界生活 OST",
-      "artist": "末廣健一郎",
-      "url": "assets/music/rem/5.mp3",
-      "group": "rem",
-      "neteaseId": null,
-      "duration": 259.7,
+      "duration": 289.622494,
       "onlineDuration": null
     }
   ],
@@ -751,15 +746,118 @@ window.sakuraEditorialData = {
     },
     {
       "id": "emilia",
-      "name": "艾米利亚",
+      "name": "爱蜜莉雅",
       "thumbnail": "assets/thumbnails/emilia.jpg",
-      "images": []
+      "images": [
+        "assets/music-artwork/rezero/emilia/1.png",
+        "assets/music-artwork/rezero/emilia/2.png"
+      ],
+      "playlistGroup": "rezero"
     },
     {
       "id": "rem",
       "name": "雷姆",
       "thumbnail": "assets/thumbnails/rem.jpg",
-      "images": []
+      "images": [
+        "assets/music-artwork/rezero/rem/1.png",
+        "assets/music-artwork/rezero/rem/2.png",
+        "assets/music-artwork/rezero/rem/3.png",
+        "assets/music-artwork/rezero/rem/4.jpg",
+        "assets/music-artwork/rezero/rem/5.png"
+      ],
+      "playlistGroup": "rezero"
+    }
+  ],
+  "musicSeries": [
+    {
+      "id": "rezero",
+      "name": "Re:从零开始的异世界生活",
+      "groups": [
+        "emilia",
+        "rem"
+      ]
+    },
+    {
+      "id": "darling",
+      "name": "DARLING in the FRANXX",
+      "groups": [
+        "02"
+      ]
+    },
+    {
+      "id": "akame",
+      "name": "斩·赤红之瞳！",
+      "groups": [
+        "akame",
+        "esdeath",
+        "mine"
+      ]
+    },
+    {
+      "id": "hyouka",
+      "name": "冰菓",
+      "groups": [
+        "chitanda"
+      ]
+    },
+    {
+      "id": "sukasuka",
+      "name": "末日时在做什么？有没有空？可以来拯救吗？",
+      "groups": [
+        "chtholly"
+      ]
+    },
+    {
+      "id": "elaina",
+      "name": "魔女之旅",
+      "groups": [
+        "elaina"
+      ]
+    },
+    {
+      "id": "dragonraja",
+      "name": "龙族",
+      "groups": [
+        "eriyi"
+      ]
+    },
+    {
+      "id": "cosmic-kaguya",
+      "name": "超时空辉夜姬！",
+      "groups": [
+        "iroha",
+        "kaguya",
+        "yachiyo"
+      ]
+    },
+    {
+      "id": "seraph",
+      "name": "终结的炽天使",
+      "groups": [
+        "krul",
+        "shinoa"
+      ]
+    },
+    {
+      "id": "yosuga",
+      "name": "缘之空",
+      "groups": [
+        "sora"
+      ]
+    },
+    {
+      "id": "guilty-crown",
+      "name": "罪恶王冠",
+      "groups": [
+        "toki"
+      ]
+    },
+    {
+      "id": "violet",
+      "name": "紫罗兰永恒花园",
+      "groups": [
+        "violet"
+      ]
     }
   ]
 };

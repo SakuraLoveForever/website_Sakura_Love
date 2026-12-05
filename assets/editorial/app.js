@@ -230,15 +230,19 @@ workList.addEventListener("keydown", event => {
 const audio = byId("audio");
 const spectrum = byId("audio-spectrum");
 const context = spectrum.getContext("2d");
-const choice = byId("track-choice");
+const musicSearch = byId("music-search");
+const playlist = byId("music-playlist");
+const seriesList = byId("music-series");
 const playMode = byId("track-mode");
 const mute = byId("track-mute");
-const trackSections = new Map();
-let choiceGroup;
+let musicSeries = [];
+let selectedSeries;
+let seriesEntries = [];
 try {
   const savedMode = localStorage.getItem("musicLibraryMode") ?? localStorage.getItem("sakura-play-mode");
-  if (savedMode === "random") playMode.value = "random";
+  if (["random", "repeat"].includes(savedMode)) playMode.value = savedMode;
 } catch {}
+audio.loop = playMode.value === "repeat";
 const seek = byId("track-progress");
 const play = byId("track-play");
 const previous = byId("track-prev");
@@ -464,7 +468,7 @@ function createAudioGraph() {
   } catch {}
 }
 function startAudio() {
-  if (!tracks.length) return;
+  if (!audio.sakuraTrack?.url) return;
   wantsPlayback = true;
   if (streamRequest?.pending) return;
   createAudioGraph();
@@ -529,51 +533,143 @@ function showArtwork(index) {
   artworkImage.src = source;
   artworkImage.alt = artworkGroup.name + " · 图片 " + (artworkIndex + 1);
   artwork.style.setProperty("--music-artwork-url", `url(${JSON.stringify(new URL(source, document.baseURI).href)})`);
-  byId("music-artwork-label").textContent = artworkGroup.name;
+  byId("music-artwork-label").textContent = artworkGroup.name + " · 角色画册";
   byId("music-artwork-position").textContent = (artworkIndex + 1) + " / " + sources.length;
   artworkPrevious.disabled = artworkNext.disabled = sources.length < 2;
+}
+function entriesForSeries(series) {
+  const playlists = new Set(series.groups.map(id => {
+    const group = musicGroups.get(id);
+    return group.playlistGroup || group.id;
+  }));
+  return tracks.flatMap((track, index) => playlists.has(track.group) ? [{ track, index }] : []);
+}
+function matchesSearch(value) {
+  return value.toLocaleLowerCase().includes(musicSearch.value.trim().toLocaleLowerCase());
+}
+function renderPlaylist() {
+  const wholeSeries = matchesSearch(selectedSeries.name) || selectedSeries.groups.some(id => matchesSearch(musicGroups.get(id).name));
+  const visible = seriesEntries.filter(({ track }) => wholeSeries || matchesSearch(track.title + " " + (track.artist || "")));
+  const cards = visible.map(({ track, index }) => {
+    const card = make("div", "", "music-track");
+    const control = make("button", "", "music-track-play");
+    control.type = "button";
+    control.disabled = !track.url;
+    control.dataset.track = index;
+    control.setAttribute("aria-pressed", String(index === trackIndex));
+    const meta = make("span", "", "music-track-meta micro");
+    meta.append(make("span", String(seriesEntries.findIndex(item => item.index === index) + 1).padStart(2, "0")), make("span", track.url ? time(track.duration) : "待入库"));
+    control.append(meta, make("strong", track.title), make("small", track.artist || ""));
+    control.addEventListener("click", () => {
+      if (index === trackIndex) startAudio();
+      else setTrack(index, true);
+    });
+    card.append(control);
+    if (!track.url) {
+      card.title = track.unavailableReason || "尚无可播放音源";
+      if (track.source) {
+        const link = make("a", "官方发行页 ↗", "music-official-link");
+        link.href = track.source;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.setAttribute("aria-label", track.title + " 官方发行页");
+        card.append(link);
+      }
+    }
+    return card;
+  });
+  playlist.replaceChildren(...cards);
+  byId("music-playlist-note").textContent = !visible.length ? "当前番剧没有匹配的歌曲" : selectedSeries.groups.length > 1
+    ? "番剧共用歌单 · 切换角色只浏览对应画册，不打断音乐。" : "画册浏览与播放独立 · 点击歌曲开始播放。";
 }
 function showMusicGroup(id) {
   const group = musicGroups.get(id);
   if (artworkGroup === group) return;
   artworkGroup = group;
   showArtwork(0);
+  byId("music-breadcrumb").textContent = selectedSeries.name + " / " + group.name;
   for (const [key, control] of musicGroupButtons) control.setAttribute("aria-pressed", String(key === id));
-
-  const selected = musicGroupButtons.get(id);
-  if (!selected) return;
-  const row = selected.getBoundingClientRect();
-  const list = groupList.getBoundingClientRect();
-  if (row.top < list.top) groupList.scrollTop += row.top - list.top;
-  else if (row.bottom > list.bottom) groupList.scrollTop += row.bottom - list.bottom;
+  try { localStorage.setItem("sakura-editorial-music-role", id); } catch {}
+}
+function selectMusicSeries(series, role = series.groups[0], initialize = false) {
+  const changed = selectedSeries !== series;
+  selectedSeries = series;
+  seriesEntries = entriesForSeries(series);
+  if (changed) {
+    musicGroupButtons.clear();
+    groupList.replaceChildren(...series.groups.map(id => {
+      const group = musicGroups.get(id);
+      const control = make("button", "", "music-group-card");
+      control.type = "button";
+      control.dataset.group = id;
+      control.setAttribute("aria-pressed", "false");
+      const image = document.createElement("img");
+      image.alt = "";
+      image.decoding = "async";
+      image.src = group.images?.[0] || group.thumbnail;
+      control.append(image, make("span", group.name));
+      control.addEventListener("click", () => showMusicGroup(id));
+      musicGroupButtons.set(id, control);
+      return control;
+    }));
+    byId("music-series-title").textContent = series.name;
+    for (const control of seriesList.children) control.setAttribute("aria-pressed", String(control.dataset.series === series.id));
+  }
+  showMusicGroup(role);
+  if (initialize || !seriesEntries.some(({ index }) => index === trackIndex)) {
+    const first = seriesEntries.find(({ track }) => track.url);
+    if (first) setTrack(first.index, !initialize && !audio.paused);
+  }
+  renderPlaylist();
+}
+function renderSeries() {
+  const matches = musicSeries.filter(series => matchesSearch(series.name) ||
+    series.groups.some(id => matchesSearch(musicGroups.get(id).name)) ||
+    entriesForSeries(series).some(({ track }) => matchesSearch(track.title + " " + (track.artist || ""))));
+  seriesList.replaceChildren(...matches.map(series => {
+    const control = make("button", "", "music-series-button");
+    control.type = "button";
+    control.dataset.series = series.id;
+    control.setAttribute("aria-pressed", String(selectedSeries === series));
+    control.append(make("span", series.name), make("span", "›", "music-series-arrow"));
+    control.lastElementChild.setAttribute("aria-hidden", "true");
+    control.addEventListener("click", () => selectMusicSeries(series, series.groups.includes(artworkGroup?.id) ? artworkGroup.id : series.groups[0]));
+    return control;
+  }));
+  byId("music-search-status").textContent = matches.length ? "" : "没有匹配的番剧、角色或歌曲";
+  if (selectedSeries) renderPlaylist();
 }
 function setTrack(index, autoplay = false) {
-  if (!tracks.length) return;
+  if (!tracks[index]?.url) return;
   trackVersion++;
   streamRequest?.controller.abort();
   streamRequest = undefined;
   wantsPlayback = autoplay;
   lastPlaybackTime = 0;
-  trackIndex = (index + tracks.length) % tracks.length;
+  trackIndex = index;
   const track = tracks[trackIndex];
   audioStatus.textContent = "";
   byId("track-title").textContent = track.title;
   byId("track-artist").textContent = track.artist || "";
-  if (choiceGroup !== track.group) {
-    choiceGroup = track.group;
-    choice.replaceChildren(...trackSections.get(track.group).map(({ track, index }) =>
-      new Option(track.artist ? track.title + " · " + track.artist : track.title, String(index))));
-  }
-  choice.value = String(trackIndex);
-  showMusicGroup(track.group);
+  const sourceRole = track.url.split("/").at(-2);
+  const sourceGroup = musicGroups.get(sourceRole) || artworkGroup;
+  byId("transport-image").src = sourceGroup.images?.[0] || sourceGroup.thumbnail;
   audio.sakuraTrack = track;
   audio.sakuraOnline = false;
   audio.removeAttribute("crossorigin");
   audio.src = track.url;
-  byId("transport-track").textContent = track.title;
+  for (const control of playlist.querySelectorAll("[data-track]")) {
+    control.setAttribute("aria-pressed", String(Number(control.dataset.track) === trackIndex));
+  }
   document.dispatchEvent(new CustomEvent("sakura:track-change", { detail: { track } }));
   updateTime();
   if (autoplay) startAudio();
+}
+function adjacentTrack(direction, autoplay) {
+  const playable = seriesEntries.filter(({ track }) => track.url);
+  const position = playable.findIndex(({ index }) => index === trackIndex);
+  const next = (position + direction + playable.length) % playable.length;
+  if (playable.length) setTrack(playable[next].index, autoplay);
 }
 function updatePlayback() {
   const playing = !audio.paused && !audio.ended;
@@ -592,12 +688,10 @@ for (const event of ["playing", "seeking", "seeked", "waiting", "emptied", "volu
   audio.addEventListener(event, redrawSpectrum);
 }
 audio.addEventListener("ended", () => {
-  if (playMode.value !== "random" || tracks.length < 2) {
-    setTrack(trackIndex + 1, true);
-    return;
-  }
-  const other = Math.floor(Math.random() * (tracks.length - 1));
-  setTrack(other >= trackIndex ? other + 1 : other, true);
+  if (playMode.value === "repeat") { audio.currentTime = 0; startAudio(); return; }
+  const others = seriesEntries.filter(({ track, index }) => track.url && index !== trackIndex);
+  if (playMode.value === "random" && others.length) setTrack(others[Math.floor(Math.random() * others.length)].index, true);
+  else adjacentTrack(1, true);
 });
 audio.addEventListener("error", recoverAudio);
 play.addEventListener("click", () => {
@@ -605,13 +699,13 @@ play.addEventListener("click", () => {
   else if (audio.paused) startAudio();
   else { wantsPlayback = false; audio.pause(); }
 });
-previous.addEventListener("click", () => setTrack(trackIndex - 1, !audio.paused));
-next.addEventListener("click", () => setTrack(trackIndex + 1, !audio.paused));
-choice.addEventListener("change", () => setTrack(Number(choice.value), !audio.paused));
+previous.addEventListener("click", () => adjacentTrack(-1, !audio.paused));
+next.addEventListener("click", () => adjacentTrack(1, !audio.paused));
 seek.addEventListener("input", () => {
   if (Number.isFinite(audio.duration)) audio.currentTime = Number(seek.value) / 1000 * audio.duration;
 });
 playMode.addEventListener("change", () => {
+  audio.loop = playMode.value === "repeat";
   try { localStorage.setItem("musicLibraryMode", playMode.value); } catch {}
 });
 function setMuted(muted) {
@@ -633,43 +727,38 @@ volume.addEventListener("input", () => {
 artworkPrevious.addEventListener("click", () => showArtwork(artworkIndex - 1));
 artworkNext.addEventListener("click", () => showArtwork(artworkIndex + 1));
 
-function initializeTracks(groups) {
+musicSearch.addEventListener("input", renderSeries);
+const musicTabs = [...document.querySelectorAll(".music-tabs [role=tab]")];
+function selectMusicTab(control) {
+  for (const tab of musicTabs) {
+    const selected = tab === control;
+    tab.setAttribute("aria-selected", String(selected));
+    tab.tabIndex = selected ? 0 : -1;
+    byId(tab.getAttribute("aria-controls")).hidden = !selected;
+  }
+}
+for (const control of musicTabs) {
+  control.addEventListener("click", () => selectMusicTab(control));
+  control.addEventListener("keydown", event => {
+    const next = keyboardIndex(event.key, musicTabs.indexOf(control), musicTabs.length);
+    if (next === null) return;
+    event.preventDefault();
+    selectMusicTab(musicTabs[next]);
+    musicTabs[next].focus();
+  });
+}
+function initializeTracks(groups, series) {
   if (!tracks.length) return;
   for (const group of groups) musicGroups.set(group.id, group);
-  for (const [index, track] of tracks.entries()) {
-    if (!trackSections.has(track.group)) trackSections.set(track.group, []);
-    trackSections.get(track.group).push({ index, track });
-  }
-  for (const [id, entries] of trackSections) {
-    const group = musicGroups.get(id);
-    const title = group?.name || "本地音乐";
-    if (!group) continue;
-
-    const control = make("button", "", "music-group-card");
-    control.dataset.group = id;
-    control.setAttribute("aria-pressed", "false");
-    const thumbnail = document.createElement("img");
-    thumbnail.alt = "";
-    thumbnail.loading = "lazy";
-    thumbnail.decoding = "async";
-    const thumbnailSource = group.thumbnail || group.images?.[0];
-    if (thumbnailSource) thumbnail.src = thumbnailSource;
-    const text = make("span", "", "music-group-copy");
-    text.append(make("strong", title), make("small", entries.length + " 首"));
-    control.append(thumbnail, text, make("span", "↗", "music-group-arrow"));
-    control.lastElementChild.setAttribute("aria-hidden", "true");
-    control.addEventListener("click", () => {
-      try { localStorage.setItem("sakura-editorial-music-role", id); } catch {}
-      if (tracks[trackIndex].group !== id) setTrack(entries[0].index, !audio.paused);
-    });
-    groupList.append(control);
-    musicGroupButtons.set(id, control);
-  }
-  byId("music-collection-count").textContent = tracks.length + " 首";
-  for (const control of [choice, previous, play, next]) control.disabled = false;
+  musicSeries = series;
+  byId("music-collection-count").textContent = series.length + " 部";
+  for (const control of [previous, play, next]) control.disabled = false;
   let savedRole;
   try { savedRole = localStorage.getItem("sakura-editorial-music-role") ?? localStorage.getItem("bgCharacter"); } catch {}
-  setTrack(trackSections.get(savedRole)?.[0]?.index ?? 0);
+  const group = musicGroups.get(savedRole) || groups[0];
+  const initialSeries = series.find(item => item.groups.includes(group.id));
+  selectMusicSeries(initialSeries, group.id, true);
+  renderSeries();
 }
 
 let feedbackTimer;
@@ -716,27 +805,6 @@ if (localWebsite) {
   });
 }
 
-function initializeContact(contact) {
-  if (contact.email && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email)) {
-    const mail = byId("contact-email");
-    mail.href = "mailto:" + contact.email;
-    mail.hidden = false;
-    const copy = byId("contact-copy");
-    copy.disabled = false;
-    copy.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(contact.email);
-        announce("邮箱已复制");
-      } catch { announce(contact.email); }
-    });
-  }
-  const github = safeLink(contact.github);
-  if (github) {
-    byId("contact-github").href = github;
-    byId("contact-github").hidden = false;
-  }
-}
-
 const command = byId("command-dialog");
 const commandInput = byId("command-input");
 const commandList = byId("command-list");
@@ -745,7 +813,6 @@ const sectionCommands = [
   { name: "浏览作品", anchor: "work" },
   { name: "查看个人经历", anchor: "profile" },
   { name: "打开音乐收藏", anchor: "music" },
-  { name: "联系", anchor: "contact" },
 ];
 let commands = [];
 let commandIndex = 0;
@@ -818,8 +885,7 @@ try {
   byId("work-preview").hidden = !projects.length;
   tracks = data.tracks || [];
   initializeProjects();
-  initializeTracks(data.musicGroups || []);
-  initializeContact(data.contact || {});
+  initializeTracks(data.musicGroups || [], data.musicSeries || []);
   scheduleScroll();
 } catch (error) {
   byId("data-error").hidden = false;

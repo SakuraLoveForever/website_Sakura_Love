@@ -1,0 +1,23 @@
+{
+  "id": "audio-violet-3",
+  "group": "violet",
+  "title": "《紫罗兰永恒花园》ED 交响版 纯音乐",
+  "artist": "大白梨SoDa",
+  "audio": "assets/music/violet/3.mp3",
+  "neteaseId": "1824725160",
+  "duration": 209.136,
+  "lyric": "",
+  "translation": "",
+  "synced": false,
+  "instrumental": true,
+  "source": "netease",
+  "sourceUrl": "https://music.163.com/song?id=1824725160",
+  "match": {
+    "title": "《紫罗兰永恒花园》ED 交响版 纯音乐",
+    "artist": "大白梨SoDa",
+    "album": "《紫罗兰永恒花园》ED 交响版 纯音乐",
+    "duration": 209.081,
+    "delta": 0.05500000000000682
+  },
+  "fetchedAt": "2026-12-05"
+}

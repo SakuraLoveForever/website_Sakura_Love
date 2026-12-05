@@ -84,6 +84,7 @@ async function openPlayer(page, baseURL, entry, failLibrary) {
     return route.continue();
   });
   await page.goto(entry, { waitUntil: 'domcontentloaded' });
+  await page.getByRole('tab', { name: '实时频谱' }).click();
   const canvas = page.locator('#audio-spectrum');
   const audio = page.locator('#audio');
   await canvas.scrollIntoViewIfNeeded();

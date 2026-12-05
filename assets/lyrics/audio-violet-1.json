@@ -1,0 +1,23 @@
+{
+  "id": "audio-violet-1",
+  "group": "violet",
+  "title": "Sincerely（钢琴版）",
+  "artist": "Noriチャ",
+  "audio": "assets/music/violet/1.mp3",
+  "neteaseId": "1957279659",
+  "duration": 293.376,
+  "lyric": "",
+  "translation": "",
+  "synced": false,
+  "instrumental": true,
+  "source": "netease",
+  "sourceUrl": "https://music.163.com/song?id=1957279659",
+  "match": {
+    "title": "Sincerely（钢琴版）",
+    "artist": "Noriチャ",
+    "album": "紫罗兰永恒花园",
+    "duration": 293.326,
+    "delta": 0.049999999999954525
+  },
+  "fetchedAt": "2026-12-05"
+}

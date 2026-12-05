@@ -52,26 +52,31 @@ test('正式主页显示已审核的作品、经历和音乐目录', async ({ pa
   await expect(page.locator('#preview-image')).toHaveCSS('object-fit', 'contain');
   const images = new Set();
   const image = page.locator('#preview-image');
-  for (let position = 1; position <= 5; position++) {
-    await expect(page.locator('#preview-count')).toHaveText(position + ' / 5');
+  for (let position = 1; position <= 6; position++) {
+    await expect(page.locator('#preview-count')).toHaveText(position + ' / 6');
     await expectLoadedImage(image);
     images.add(await image.getAttribute('src'));
-    if (position < 5) await page.locator('#preview-next').click();
+    if (position < 6) await page.locator('#preview-next').click();
   }
-  expect(images.size).toBe(5);
+  expect(images.size).toBe(6);
 
   await expect(page.getByRole('table', { name: '学习经历' }).locator('tbody tr')).toHaveCount(5);
   await expect(page.getByRole('table', { name: '获奖经历' }).locator('tbody tr')).toHaveCount(7);
 
-  const groups = page.getByRole('group', { name: '音乐收藏分组' });
-  await expect(groups.getByRole('button')).toHaveCount(18);
-  const track = page.getByRole('combobox', { name: '当前角色曲目' });
-  await expect(track.locator('option:checked')).toHaveText(/^Beautiful World\b/);
-  const akame = groups.getByRole('button', { name: /赤瞳/ });
-  await akame.click();
+  const series = page.getByRole('group', { name: '音乐收藏番剧' });
+  await expect(series.getByRole('button')).toHaveCount(12);
+  await expect(page.locator('#track-title')).toHaveText(/^Beautiful World\b/);
+  const roles = new Set();
+  for (const button of await series.getByRole('button').all()) {
+    await button.click();
+    for (const id of await page.locator('#music-groups [data-group]').evaluateAll(nodes => nodes.map(node => node.dataset.group))) roles.add(id);
+  }
+  expect(roles.size).toBe(18);
+  await series.locator('[data-series="akame"]').click();
+  const akame = page.getByRole('group', { name: '当前番剧角色' }).getByRole('button', { name: '赤瞳', exact: true });
   await expect(akame).toHaveAttribute('aria-pressed', 'true');
-  await expect(track.locator('option:checked')).toHaveText(/^Skyreach\b/);
-  await expect(track.locator('option')).toHaveCount(4);
+  await expect(page.locator('#track-title')).toHaveText(/^Skyreach\b/);
+  await expect(page.locator('#music-playlist .music-track')).toHaveCount(12);
   await expect(page.getByRole('slider', { name: '音量' })).toHaveValue('8');
   expect(await page.locator('#audio').evaluate(audio => audio.volume)).toBeCloseTo(.08);
 });

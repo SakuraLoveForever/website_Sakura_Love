@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-27",
+  "updatedAt": "2026-12-05",
   "tracks": [
     {
       "role": "02",
@@ -387,9 +387,10 @@
       "title": "Stay Alive",
       "artist": "EMILIA (CV: 高橋李依)",
       "album": "Re:ゼロから始める異世界生活",
-      "duration": 267.3,
+      "duration": 267.238458,
       "neteaseId": null,
-      "onlineDuration": null
+      "onlineDuration": null,
+      "playlistGroup": "rezero"
     },
     {
       "role": "emilia",
@@ -397,9 +398,10 @@
       "title": "STYX HELIX",
       "artist": "MYTH & ROID",
       "album": "Re:ゼロから始める異世界生活",
-      "duration": 289.7,
+      "duration": 289.622494,
       "neteaseId": null,
-      "onlineDuration": null
+      "onlineDuration": null,
+      "playlistGroup": "rezero"
     },
     {
       "role": "rem",
@@ -437,9 +439,10 @@
       "title": "Wishing",
       "artist": "レム (CV: 水瀬いのり)",
       "album": "Re:ゼロから始める異世界生活",
-      "duration": 311.2,
+      "duration": 311.249688,
       "neteaseId": null,
-      "onlineDuration": null
+      "onlineDuration": null,
+      "playlistGroup": "rezero"
     },
     {
       "role": "rem",
@@ -450,6 +453,19 @@
       "duration": 259.7,
       "neteaseId": null,
       "onlineDuration": null
+    },
+    {
+      "role": "rezero",
+      "trackNumber": 2,
+      "title": "Memento",
+      "artist": "nonoc",
+      "album": "TVアニメ「Re:ゼロから始める異世界生活」第2期エンディングテーマ「Memento」 歌：nonoc",
+      "duration": null,
+      "neteaseId": "1475841362",
+      "onlineDuration": 304.483,
+      "source": "https://nonoc.bitfan.id/contents/187872",
+      "officialVideo": "https://www.youtube.com/watch?v=jfvB3DPJ4FU",
+      "unavailableReason": "缺少本地完整音源；官方网易云接口当前未提供公开播放地址。"
     }
   ]
 }

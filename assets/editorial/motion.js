@@ -19,7 +19,7 @@ function animate(node, keyframes, options, id) {
 }
 
 const reveals = [...document.querySelectorAll(
-  ".section > .section-heading, .work-toolbar, .work-layout, .dossier-chapter, .music-group-panel, .music-library-main, .music-lyrics-panel, .contact-section > div, .site-footer"
+  ".section > .section-heading, .work-toolbar, .work-layout, .dossier-chapter, .music-group-panel, .music-library-main, .music-lyrics-panel, .site-footer"
 )];
 const observer = new IntersectionObserver(entries => {
   for (const entry of entries) {

@@ -1,0 +1,20 @@
+# Installed dependencies and generated desktop outputs
+/node_modules/
+/launcher/bin/
+/launcher/obj/
+/launcher/publish/
+
+# Local acceptance evidence and test runner outputs
+/artifacts/
+/test-results/
+/playwright-report/
+/blob-report/
+/repomix-output.xml
+/debug-current.png
+/launcher-8081-check.png
+/test-*.png
+
+# Machine-local settings and Python bytecode (keep skill sources)
+/.claude/settings.local.json
+__pycache__/
+*.py[cod]

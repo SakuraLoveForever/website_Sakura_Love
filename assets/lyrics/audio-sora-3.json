@@ -1,0 +1,23 @@
+{
+  "id": "audio-sora-3",
+  "group": "sora",
+  "title": "ヨスガノソラ メインテーマ -遠い空へ-",
+  "artist": "市川淳",
+  "audio": "assets/music/sora/3.mp3",
+  "neteaseId": "477913",
+  "duration": 211.2,
+  "lyric": "",
+  "translation": "",
+  "synced": false,
+  "instrumental": true,
+  "source": "netease",
+  "sourceUrl": "https://music.163.com/song?id=477913",
+  "match": {
+    "title": "ヨスガノソラ メインテーマ -遠い空へ-",
+    "artist": "市川淳",
+    "album": "『ヨスガノソラ』オリジナルサウンドトラック-New-",
+    "duration": 211.133,
+    "delta": 0.06699999999997885
+  },
+  "fetchedAt": "2026-12-05"
+}

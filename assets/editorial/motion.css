@@ -54,7 +54,6 @@
     & dialog[open]::backdrop { animation: motion-backdrop-in 240ms ease-out; }
     & .navigation nav a::after { transition: transform 360ms var(--motion-ease); }
     & .navigation nav a:is(:hover, :focus-visible)::after { transform: scaleX(1); }
-    & .contact-links .text-link { transition: color var(--motion-fast); }
   }
 }
 
