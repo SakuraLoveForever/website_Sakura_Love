@@ -9,6 +9,13 @@ const wordLines = [
   { startTime: 1000, endTime: 6000, words: [{ text: '短', startTime: 1000, endTime: 2000 }, { text: '長い', startTime: 3000, endTime: 6000 }] },
   { startTime: 7000, endTime: 8000, words: [{ text: '次', startTime: 7000, endTime: 8000 }] },
 ];
+async function openPlaylist(page) {
+  if (!await page.locator('#music-songs-panel').isVisible()) {
+    await page.getByRole('button', { name: '歌单', exact: true }).click();
+    await expect(page.locator('#music-songs-panel')).toBeVisible();
+  }
+}
+
 async function openWords(page, options = {}) {
   await page.addInitScript(() => {
     const frame = window.requestAnimationFrame.bind(window);
@@ -55,6 +62,7 @@ test('真实播放帧内连续填色，暂停冻结，恢复继续且点击歌�
 });
 test('逐字旧请求延迟不覆盖新歌，切曲清除词状态', async ({ page }) => {
   await openWords(page, { delay: 900 });
+  await openPlaylist(page);
   await page.getByRole('button', { name: /Stay Alive/ }).click();
   await expect(page.locator('#music-lyrics')).toHaveText('NEW_LINE');
   await page.waitForTimeout(1100); await expect(page.locator('#music-lyrics')).toHaveText('NEW_LINE');

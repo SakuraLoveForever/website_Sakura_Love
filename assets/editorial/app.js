@@ -873,4 +873,9 @@ try {
   byId("data-error").hidden = false;
   console.error(error);
 }
+
+// The browser owns popover dismissal and focus restoration; mirror its state for the player button.
+byId("music-songs-panel").addEventListener("toggle", event => {
+  byId("music-playlist-toggle").setAttribute("aria-expanded", String(event.newState === "open"));
+});
 })();

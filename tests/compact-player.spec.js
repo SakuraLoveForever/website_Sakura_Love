@@ -4,6 +4,13 @@ const path = require('node:path');
 
 test.use({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
 
+async function openPlaylist(page) {
+  if (!await page.locator('#music-songs-panel').isVisible()) {
+    await page.getByRole('button', { name: '歌单', exact: true }).click();
+    await expect(page.locator('#music-songs-panel')).toBeVisible();
+  }
+}
+
 async function open(page) {
   await page.addInitScript(() => localStorage.setItem('live2dEnabled', 'false'));
   await page.goto('/');
@@ -19,20 +26,23 @@ async function selectTheme(page, theme) {
   }, theme);
 }
 
-test('歌单歌词频谱默认同时显示，歌曲使用紧凑行', async ({ page }) => {
+test('歌词频谱默认显示，底部歌单按需展开且歌曲使用紧凑行', async ({ page }) => {
   await open(page);
   await expect(page.locator('.music-tabs')).toHaveCount(0);
-  for (const id of ['music-songs-panel', 'music-lyrics-panel', 'music-spectrum-panel']) {
+  for (const id of ['music-lyrics-panel', 'music-spectrum-panel']) {
     await expect(page.locator('#' + id)).toBeVisible();
   }
   await expect(page.locator('#music-playlist .music-track')).toHaveCount(4);
   await expect(page.locator('#music-groups .music-group-card')).toHaveCount(3);
+  await expect(page.locator('#music-songs-panel')).toBeHidden();
+  await openPlaylist(page);
   const heights = await page.locator('.music-track-play').evaluateAll(nodes => nodes.map(node => node.getBoundingClientRect().height));
   expect(heights.every(height => height >= 44 && height <= 48)).toBe(true);
 });
 
 test('共享歌单的续播顺序只有四首且切角色不重置音频', async ({ page }) => {
   await open(page);
+  await openPlaylist(page);
   await page.locator('#music-playlist button').first().click();
   const audio = page.locator('#audio');
   await expect.poll(() => audio.evaluate(audio => audio.currentTime)).toBeGreaterThan(.2);
@@ -96,7 +106,7 @@ for (const theme of ['editorial', 'apple', 'rem']) {
   });
 }
 
-for (const [width, height] of [[1280, 800], [1440, 900], [1920, 1080]]) {
+for (const [width, height] of [[1280, 800], [1440, 900], [1808, 1061], [1920, 1080]]) {
   test(`紧凑工作区三主题 ${width}x${height}`, async ({ page }) => {
     await page.setViewportSize({ width, height });
     await open(page);
@@ -104,15 +114,21 @@ for (const [width, height] of [[1280, 800], [1440, 900], [1920, 1080]]) {
       await selectTheme(page, theme);
       await expect(page.locator('#music-artwork-image')).toHaveCSS('object-fit', 'contain');
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
-      const result = await page.locator('.music-detail').evaluate(node => ({
-        height: node.getBoundingClientRect().height,
-        overflow: node.scrollWidth > node.clientWidth,
-      }));
-      expect(result.height).toBeLessThanOrEqual(285);
-      expect(result.overflow).toBe(false);
+      const geometry = await page.evaluate(() => {
+        const rect = selector => { const r = document.querySelector(selector).getBoundingClientRect(); return { x: r.x, y: r.y, width: r.width, height: r.height, right: r.right, bottom: r.bottom }; };
+        return { image: rect('#music-artwork'), lyrics: rect('#music-lyrics-panel'), scroll: rect('#music-lyrics'), spectrum: rect('#music-spectrum-panel'), roles: rect('.music-role-rail'), directory: rect('.music-group-panel') };
+      });
+      expect(geometry.image.height).toBeGreaterThanOrEqual(760);
+      expect(geometry.scroll.height).toBeGreaterThanOrEqual(500);
+      expect(geometry.lyrics.x).toBeGreaterThanOrEqual(geometry.image.right);
+      expect(geometry.spectrum.y).toBeGreaterThanOrEqual(geometry.lyrics.bottom);
+      expect(geometry.spectrum.height).toBeGreaterThanOrEqual(160);
+      expect(geometry.spectrum.height).toBeLessThanOrEqual(180);
+      expect(geometry.roles.x).toBeGreaterThanOrEqual(geometry.directory.x);
+      expect(geometry.roles.right).toBeLessThanOrEqual(geometry.directory.right);
       await page.locator('#music-artwork-image').evaluate(image => scrollBy({ top: image.getBoundingClientRect().top - 90, behavior: 'instant' }));
-      fs.mkdirSync(path.resolve('artifacts/compact-player-20261205'), { recursive: true });
-      await page.screenshot({ path: path.resolve(`artifacts/compact-player-20261205/${theme}-${width}x${height}.png`) });
+      fs.mkdirSync(path.resolve('artifacts/music-three-column-20261205'), { recursive: true });
+      await page.screenshot({ path: path.resolve(`artifacts/music-three-column-20261205/${theme}-${width}x${height}.png`) });
     }
   });
 }
@@ -140,3 +156,49 @@ for (const [series, roles, source] of [
     expect(await audio.evaluate(audio => audio.paused)).toBe(true);
   });
 }
+
+
+test('三栏：右侧大歌词和下方频谱，角色归左下，图片完整且下方无内容', async ({ page }) => {
+  await open(page);
+  const box = async selector => page.locator(selector).boundingBox();
+  const image = await box('#music-artwork');
+  const lyric = await box('#music-lyrics-panel');
+  const spectrum = await box('#music-spectrum-panel');
+  const roles = await box('.music-role-rail');
+  const directory = await box('.music-group-panel');
+  expect(lyric.x).toBeGreaterThanOrEqual(image.x + image.width);
+  expect(spectrum.y).toBeGreaterThanOrEqual(lyric.y + lyric.height);
+  expect((await box('#music-lyrics')).height).toBeGreaterThanOrEqual(500);
+  expect(spectrum.height).toBeGreaterThanOrEqual(160);
+  expect(spectrum.height).toBeLessThanOrEqual(180);
+  expect(image.height).toBeGreaterThanOrEqual(760);
+  expect(roles.x).toBeGreaterThanOrEqual(directory.x);
+  expect(roles.x + roles.width).toBeLessThanOrEqual(directory.x + directory.width);
+  expect(await page.locator('.music-role-rail').evaluate(node => node.closest('.music-group-panel') !== null)).toBe(true);
+  await expect(page.locator('.music-directory-note, .music-library-main .music-detail')).toHaveCount(0);
+  await expect(page.locator('#music-artwork-image')).toHaveCSS('object-fit', 'contain');
+  await expect(page.locator('#music-songs-panel')).toBeHidden();
+});
+
+test('底部歌单默认收起，打开选歌不强关，Escape及外点关闭并保留播放', async ({ page }) => {
+  await open(page);
+  const trigger = page.getByRole('button', { name: '歌单', exact: true });
+  const panel = page.locator('#music-songs-panel');
+  await expect(trigger).toBeVisible();
+  await expect(panel).toBeHidden();
+  await trigger.click();
+  await expect(panel).toBeVisible();
+  await openPlaylist(page);
+  await page.locator('#music-playlist button').first().click();
+  await expect.poll(() => page.locator('#audio').evaluate(a => a.currentTime)).toBeGreaterThan(.2);
+  await expect(panel).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(panel).toBeHidden();
+  await expect(trigger).toBeFocused();
+  expect(await page.locator('#audio').evaluate(a => a.paused)).toBe(false);
+  await trigger.press('Enter');
+  await expect(panel).toBeVisible();
+  await page.locator('#music-title').click();
+  await expect(panel).toBeHidden();
+  expect(await page.locator('#audio').evaluate(a => a.paused)).toBe(false);
+});

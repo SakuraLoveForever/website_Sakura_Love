@@ -5,6 +5,13 @@ const path = require('node:path');
 test.use({ viewport: { width: 1440, height: 900 }, reducedMotion: 'reduce' });
 const artifacts = path.join(__dirname, '../artifacts/music-library-20261205');
 
+async function openPlaylist(page) {
+  if (!await page.locator('#music-songs-panel').isVisible()) {
+    await page.getByRole('button', { name: '歌单', exact: true }).click();
+    await expect(page.locator('#music-songs-panel')).toBeVisible();
+  }
+}
+
 async function openLibrary(page, baseURL, savedRole) {
   await page.addInitScript(role => {
     localStorage.setItem('live2dEnabled', 'false');
@@ -42,6 +49,7 @@ test('左侧只选番剧，右侧对应角色且目录操作不自动播放', as
   await expect(page.locator('#music-playlist')).toContainText('Memento');
   await expect(page.locator('#music-playlist')).toContainText('Stay Alive');
   await expect(page.locator('#music-playlist')).toContainText('STYX HELIX');
+  await openPlaylist(page);
   await expect(page.getByRole('button', { name: /Memento/ })).toBeDisabled();
   await expect(page.getByRole('button', { name: /Memento/ })).toContainText('待入库');
   await expect(page.getByRole('link', { name: 'Memento 官方发行页' })).toHaveAttribute('href', 'https://nonoc.bitfan.id/contents/187872');
@@ -50,6 +58,7 @@ test('左侧只选番剧，右侧对应角色且目录操作不自动播放', as
 test('共用歌单切换角色和画册保持真实播放进度，暂停状态也保持', async ({ page, baseURL }) => {
   await openLibrary(page, baseURL, 'rem');
   await expect(page.locator('[data-series="rezero"]')).toHaveAttribute('aria-pressed', 'true');
+  await openPlaylist(page);
   await page.getByRole('button', { name: /Wishing/, exact: false }).click();
   const audio = page.locator('#audio');
   await expect.poll(() => audio.evaluate(audio => audio.currentTime)).toBeGreaterThan(.3);
@@ -80,6 +89,7 @@ test('赤瞳番剧共享四首原曲，角色切换和续播不串其它番剧',
   await expect(page.locator('#music-groups .music-group-card')).toHaveCount(3);
   await expect(page.locator('#music-artwork-prev')).toBeDisabled();
   await expect(page.locator('#music-artwork-next')).toBeDisabled();
+  await openPlaylist(page);
   await page.locator('#music-playlist button').first().click();
   const audio = page.locator('#audio');
   await expect.poll(() => audio.evaluate(audio => audio.currentTime)).toBeGreaterThan(.2);
@@ -91,6 +101,7 @@ test('赤瞳番剧共享四首原曲，角色切换和续播不串其它番剧',
     expect(await audio.evaluate(audio => audio.currentTime)).toBeGreaterThanOrEqual(8);
     expect(await audio.evaluate(audio => audio.paused)).toBe(false);
   }
+  await openPlaylist(page);
   await page.locator('#music-playlist button').last().click();
   await page.locator('#track-next').click();
   await expect(page.locator('#track-title')).toHaveText('Skyreach');
@@ -126,12 +137,13 @@ test('搜索番剧角色歌曲，空搜索结果不切歌', async ({ page, baseU
 test('歌词与频谱常驻可读，循环和随机限于当前歌单', async ({ page, baseURL }) => {
   await openLibrary(page, baseURL, 'rem');
   await expect(page.locator('.music-tabs')).toHaveCount(0);
-  for (const id of ['music-songs-panel', 'music-lyrics-panel', 'music-spectrum-panel']) {
+  for (const id of ['music-lyrics-panel', 'music-spectrum-panel']) {
     await expect(page.locator('#' + id)).toBeVisible();
   }
   await expect(page.locator('#lyrics-status')).not.toBeEmpty();
   await page.locator('#track-mode').selectOption('repeat');
   await expect(page.locator('#audio')).toHaveJSProperty('loop', true);
+  await openPlaylist(page);
   await page.getByRole('button', { name: /Wishing/ }).click();
   await expect.poll(() => page.locator('#audio').evaluate(audio => audio.currentTime)).toBeGreaterThan(.2);
   await page.locator('#audio').evaluate(audio => { audio.currentTime = audio.duration - .15; });
@@ -180,8 +192,11 @@ test('常驻歌词保留真实解析、时间同步和点击跳转，失败状�
 
 test('快速切歌保持最终曲目一致，真实错误可见且音量仍限制35%', async ({ page, baseURL }) => {
   await openLibrary(page, baseURL, 'rem');
+  await openPlaylist(page);
   await page.getByRole('button', { name: /Wishing/ }).click();
+  await openPlaylist(page);
   await page.getByRole('button', { name: /Stay Alive/ }).click();
+  await openPlaylist(page);
   await page.getByRole('button', { name: /STYX HELIX/ }).click();
   await expect(page.locator('#track-title')).toHaveText('STYX HELIX');
   await expect(page.getByRole('button', { name: /STYX HELIX/ })).toBeFocused();
@@ -189,6 +204,7 @@ test('快速切歌保持最终曲目一致，真实错误可见且音量仍限�
   await page.getByRole('slider', { name: '音量' }).fill('35');
   expect(await page.locator('#audio').evaluate(audio => audio.volume)).toBe(.35);
   await page.route('**/assets/music/**', route => route.fulfill({ status: 404, body: 'Not found' }));
+  await openPlaylist(page);
   await page.getByRole('button', { name: /Wishing/ }).click();
   await expect(page.locator('#audio-status')).toContainText(/无法/);
 });
