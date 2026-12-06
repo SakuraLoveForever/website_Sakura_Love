@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "entries": [
     {
       "id": "audio-02-1",
@@ -181,7 +181,7 @@
       "instrumental": false,
       "source": "lrclib",
       "sourceUrl": "https://lrclib.net/api/get/5203846",
-      "wordSynced": false
+      "wordSynced": true
     },
     {
       "id": "audio-esdeath-2",
@@ -195,7 +195,7 @@
       "instrumental": false,
       "source": "lrclib",
       "sourceUrl": "https://lrclib.net/api/get/2407463",
-      "wordSynced": false
+      "wordSynced": true
     },
     {
       "id": "audio-esdeath-3",
@@ -209,7 +209,7 @@
       "instrumental": false,
       "source": "lrclib",
       "sourceUrl": "https://lrclib.net/api/get/9167028",
-      "wordSynced": false
+      "wordSynced": true
     },
     {
       "id": "audio-iroha-1",
@@ -265,7 +265,7 @@
       "instrumental": false,
       "source": "lrclib",
       "sourceUrl": "https://lrclib.net/api/get/5203846",
-      "wordSynced": false
+      "wordSynced": true
     },
     {
       "id": "audio-mine-2",
@@ -279,7 +279,7 @@
       "instrumental": false,
       "source": "lrclib",
       "sourceUrl": "https://lrclib.net/api/get/2407463",
-      "wordSynced": false
+      "wordSynced": true
     },
     {
       "id": "audio-mine-3",
@@ -293,7 +293,7 @@
       "instrumental": false,
       "source": "lrclib",
       "sourceUrl": "https://lrclib.net/api/get/9167028",
-      "wordSynced": false
+      "wordSynced": true
     },
     {
       "id": "audio-shinoa-1",
@@ -499,11 +499,11 @@
       "audio": "assets/music/emilia/1.mp3",
       "neteaseId": null,
       "duration": 267.238458,
-      "synced": false,
+      "synced": true,
       "instrumental": false,
       "source": "lrclib",
       "sourceUrl": "https://lrclib.net/api/get/16859487",
-      "wordSynced": false
+      "wordSynced": true
     },
     {
       "id": "audio-emilia-2",

@@ -1,0 +1,803 @@
+{
+  "longEdge": 2560,
+  "quality": 95,
+  "format": "WebP",
+  "resampling": "LANCZOS",
+  "images": [
+    {
+      "original": "assets/backgrounds/02/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/02/1.webp",
+      "originalSha256": "6e1254eba16e6524cd3f668f0fbef559982a545d0cef9310d0d2e5361a71ea5a",
+      "originalBytes": 26615890,
+      "displayBytes": 359602,
+      "originalSize": [
+        6144,
+        3456
+      ],
+      "displaySize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "original": "assets/backgrounds/02/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/02/2.webp",
+      "originalSha256": "dc534fc6f98c84ac0ab460bc0101300ea1cb48ca49c04380f1d61e729c9f4e2f",
+      "originalBytes": 1180900,
+      "displayBytes": 141904,
+      "originalSize": [
+        1024,
+        1450
+      ],
+      "displaySize": [
+        1024,
+        1450
+      ]
+    },
+    {
+      "original": "assets/backgrounds/akame/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/akame/1.webp",
+      "originalSha256": "af59e18fd7da92834b6b445a5dcc86d6e604f3e1968dd5cc637529d1b467d05b",
+      "originalBytes": 2432317,
+      "displayBytes": 332974,
+      "originalSize": [
+        1375,
+        2000
+      ],
+      "displaySize": [
+        1375,
+        2000
+      ]
+    },
+    {
+      "original": "assets/backgrounds/chitanda/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/chitanda/1.webp",
+      "originalSha256": "bfa4173b8400dbfb0b6e8bc16df409196f3f5d004f016cca2c2eb0ce1c7f1949",
+      "originalBytes": 640266,
+      "displayBytes": 53942,
+      "originalSize": [
+        1080,
+        607
+      ],
+      "displaySize": [
+        1080,
+        607
+      ]
+    },
+    {
+      "original": "assets/backgrounds/chitanda/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/chitanda/2.webp",
+      "originalSha256": "056ca8dc8b7f40d81e5733ad3ede9b6f37b11957a5208431d0a6f748d9195c0b",
+      "originalBytes": 689336,
+      "displayBytes": 60016,
+      "originalSize": [
+        1080,
+        607
+      ],
+      "displaySize": [
+        1080,
+        607
+      ]
+    },
+    {
+      "original": "assets/backgrounds/chitanda/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/chitanda/3.webp",
+      "originalSha256": "1f3d364ab37d398794a9c54f9b23849d2294541099e17f2104b8007512be734a",
+      "originalBytes": 455757,
+      "displayBytes": 40724,
+      "originalSize": [
+        1080,
+        607
+      ],
+      "displaySize": [
+        1080,
+        607
+      ]
+    },
+    {
+      "original": "assets/backgrounds/chtholly/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/chtholly/1.webp",
+      "originalSha256": "aff360c35a2b13a3704a801669933f2ada478457c58abd8cb05fba8ebeec4490",
+      "originalBytes": 532943,
+      "displayBytes": 56364,
+      "originalSize": [
+        600,
+        838
+      ],
+      "displaySize": [
+        600,
+        838
+      ]
+    },
+    {
+      "original": "assets/backgrounds/elaina/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/elaina/1.webp",
+      "originalSha256": "bc95f6f422c3d9dde2ecd665dd07aa0c4734baeb878c370cae829e9c6f3dab89",
+      "originalBytes": 663637,
+      "displayBytes": 82596,
+      "originalSize": [
+        552,
+        610
+      ],
+      "displaySize": [
+        552,
+        610
+      ]
+    },
+    {
+      "original": "assets/backgrounds/elaina/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/elaina/2.webp",
+      "originalSha256": "52d8558858aa98a717a0c294cdc988ae34537eff6f9a55d9f68d83bedfde8610",
+      "originalBytes": 1060645,
+      "displayBytes": 108844,
+      "originalSize": [
+        768,
+        727
+      ],
+      "displaySize": [
+        768,
+        727
+      ]
+    },
+    {
+      "original": "assets/backgrounds/elaina/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/elaina/3.webp",
+      "originalSha256": "666a179400a898ede9c01d78bdd6f58fa3c117e779f222452aa50cadb2dbe1d8",
+      "originalBytes": 551350,
+      "displayBytes": 146410,
+      "originalSize": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "original": "assets/backgrounds/elaina/4.jpg",
+      "display": "assets/music-artwork/display/backgrounds/elaina/4.webp",
+      "originalSha256": "071021360fa09162aeef1895b952c469135f803c1dbe38bdad21f12b17f9ad14",
+      "originalBytes": 634489,
+      "displayBytes": 211320,
+      "originalSize": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "original": "assets/backgrounds/eriyi/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/eriyi/1.webp",
+      "originalSha256": "77c59d3a4652c518324246f71aedf496171e30106ba8038714190f3674f4391a",
+      "originalBytes": 11056806,
+      "displayBytes": 601504,
+      "originalSize": [
+        5864,
+        5864
+      ],
+      "displaySize": [
+        2560,
+        2560
+      ]
+    },
+    {
+      "original": "assets/backgrounds/esdeath/1.jpg",
+      "display": "assets/backgrounds/esdeath/1.jpg",
+      "originalSha256": "84a407f3c612bcb7cbe54d339d4e1e6430c43b8f5317238e5d2d553140fb9351",
+      "originalBytes": 371121,
+      "displayBytes": 371121,
+      "originalSize": [
+        2048,
+        1280
+      ],
+      "displaySize": [
+        2048,
+        1280
+      ]
+    },
+    {
+      "original": "assets/backgrounds/esdeath/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/esdeath/2.webp",
+      "originalSha256": "9c0050f02cd6842d9f679f2b3ec7831f8bd1974546c2a0f74dc8b633ad4009d6",
+      "originalBytes": 2535619,
+      "displayBytes": 396020,
+      "originalSize": [
+        2756,
+        2752
+      ],
+      "displaySize": [
+        2560,
+        2556
+      ]
+    },
+    {
+      "original": "assets/backgrounds/esdeath/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/esdeath/3.webp",
+      "originalSha256": "ac0a29f1e15b768b95c0d8c208dc962c192bf64b7865ac8b974cf2cd0defabc1",
+      "originalBytes": 9721143,
+      "displayBytes": 788078,
+      "originalSize": [
+        4320,
+        4320
+      ],
+      "displaySize": [
+        2560,
+        2560
+      ]
+    },
+    {
+      "original": "assets/backgrounds/esdeath/4.jpg",
+      "display": "assets/music-artwork/display/backgrounds/esdeath/4.webp",
+      "originalSha256": "8ea29e2aa38539eda0bc9677e1ef8e760ca9a51513d43d0efc6baf47d076924d",
+      "originalBytes": 1212392,
+      "displayBytes": 204652,
+      "originalSize": [
+        1056,
+        1036
+      ],
+      "displaySize": [
+        1056,
+        1036
+      ]
+    },
+    {
+      "original": "assets/backgrounds/iroha/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/iroha/1.webp",
+      "originalSha256": "dd3f0c1729dbcf9ac41357bb6e7791e5748bd4579afe9c772da11f049b984765",
+      "originalBytes": 2332936,
+      "displayBytes": 342634,
+      "originalSize": [
+        907,
+        907
+      ],
+      "displaySize": [
+        907,
+        907
+      ]
+    },
+    {
+      "original": "assets/backgrounds/iroha/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/iroha/2.webp",
+      "originalSha256": "9e20d0ce810406cba72ce6c88785efe2c04c6cc4710a95b7a09fc2bdfe81a5c2",
+      "originalBytes": 888391,
+      "displayBytes": 145208,
+      "originalSize": [
+        942,
+        942
+      ],
+      "displaySize": [
+        942,
+        942
+      ]
+    },
+    {
+      "original": "assets/backgrounds/kaguya/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/kaguya/1.webp",
+      "originalSha256": "f4c1482c84fc196827a22051c845c12eceaf06ee5a7d5fcdfdb84f7214a9459b",
+      "originalBytes": 2959066,
+      "displayBytes": 586498,
+      "originalSize": [
+        2388,
+        2388
+      ],
+      "displaySize": [
+        2388,
+        2388
+      ]
+    },
+    {
+      "original": "assets/backgrounds/krul/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/krul/1.webp",
+      "originalSha256": "8beee5b60d92e7c722560c9adee556d6ce23b7871c4683be624fd5bc0e597036",
+      "originalBytes": 782827,
+      "displayBytes": 145516,
+      "originalSize": [
+        1324,
+        748
+      ],
+      "displaySize": [
+        1324,
+        748
+      ]
+    },
+    {
+      "original": "assets/backgrounds/krul/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/krul/2.webp",
+      "originalSha256": "3289048db4a01ea0d837c56f03cd25efe4319333015f4bb8efb12059894deb73",
+      "originalBytes": 395258,
+      "displayBytes": 84142,
+      "originalSize": [
+        704,
+        720
+      ],
+      "displaySize": [
+        704,
+        720
+      ]
+    },
+    {
+      "original": "assets/backgrounds/krul/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/krul/3.webp",
+      "originalSha256": "2c61125bc873b78952661aabc95ff035d1f3cb7dabbf7ef7afdab7a509cfe044",
+      "originalBytes": 549316,
+      "displayBytes": 106252,
+      "originalSize": [
+        1156,
+        720
+      ],
+      "displaySize": [
+        1156,
+        720
+      ]
+    },
+    {
+      "original": "assets/backgrounds/krul/4.jpg",
+      "display": "assets/music-artwork/display/backgrounds/krul/4.webp",
+      "originalSha256": "4654f4536465c48a4d8e6be569f2dd9ccf2f94202abdb9f79c6bc07efb87ddb1",
+      "originalBytes": 603431,
+      "displayBytes": 97128,
+      "originalSize": [
+        847,
+        847
+      ],
+      "displaySize": [
+        847,
+        847
+      ]
+    },
+    {
+      "original": "assets/backgrounds/mine/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/mine/1.webp",
+      "originalSha256": "d8dc706a2eab26dafa357a5a581ed547016037f110cf896e42e21f8bb6276735",
+      "originalBytes": 175981,
+      "displayBytes": 99210,
+      "originalSize": [
+        1024,
+        1008
+      ],
+      "displaySize": [
+        1024,
+        1008
+      ]
+    },
+    {
+      "original": "assets/backgrounds/mine/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/mine/2.webp",
+      "originalSha256": "5c46dc2a0576923f9ffe64de96a8188e735c7c5e769028ddb60b0589f385c61f",
+      "originalBytes": 634305,
+      "displayBytes": 103354,
+      "originalSize": [
+        1168,
+        720
+      ],
+      "displaySize": [
+        1168,
+        720
+      ]
+    },
+    {
+      "original": "assets/backgrounds/mine/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/mine/3.webp",
+      "originalSha256": "4c843c4f577312d03d462964f546de5977913519216bc7dc0fbef9f804023f0d",
+      "originalBytes": 5660840,
+      "displayBytes": 439264,
+      "originalSize": [
+        4916,
+        4916
+      ],
+      "displaySize": [
+        2560,
+        2560
+      ]
+    },
+    {
+      "original": "assets/backgrounds/shinoa/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/shinoa/1.webp",
+      "originalSha256": "c658feddbc1c0aaad8f6a7760ebd8ad075ad05ca6f7a6ebc473c111156d591a7",
+      "originalBytes": 389846,
+      "displayBytes": 73206,
+      "originalSize": [
+        696,
+        720
+      ],
+      "displaySize": [
+        696,
+        720
+      ]
+    },
+    {
+      "original": "assets/backgrounds/shinoa/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/shinoa/2.webp",
+      "originalSha256": "392872b80fd8dd6cf44f547e63b77798eff8838150d947a11a56ded4afe0e912",
+      "originalBytes": 446280,
+      "displayBytes": 75758,
+      "originalSize": [
+        860,
+        860
+      ],
+      "displaySize": [
+        860,
+        860
+      ]
+    },
+    {
+      "original": "assets/backgrounds/shinoa/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/shinoa/3.webp",
+      "originalSha256": "cf3913e5d55529c59b29621fcd4495a08b56070d73e5071cdd0c5472f88acb55",
+      "originalBytes": 433312,
+      "displayBytes": 88438,
+      "originalSize": [
+        696,
+        720
+      ],
+      "displaySize": [
+        696,
+        720
+      ]
+    },
+    {
+      "original": "assets/backgrounds/shinoa/4.jpg",
+      "display": "assets/music-artwork/display/backgrounds/shinoa/4.webp",
+      "originalSha256": "8eb5c40bf1e0469252bb61b23e3d64780c428795eaa3ffdea454102096f4ce4c",
+      "originalBytes": 715140,
+      "displayBytes": 126968,
+      "originalSize": [
+        1208,
+        720
+      ],
+      "displaySize": [
+        1208,
+        720
+      ]
+    },
+    {
+      "original": "assets/backgrounds/sora/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/sora/1.webp",
+      "originalSha256": "18daf5127be1f9bf22b427b91fe0bd9d752340efe78dd92609746bce0a2851a2",
+      "originalBytes": 916085,
+      "displayBytes": 549248,
+      "originalSize": [
+        2080,
+        2192
+      ],
+      "displaySize": [
+        2080,
+        2192
+      ]
+    },
+    {
+      "original": "assets/backgrounds/toki/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/toki/1.webp",
+      "originalSha256": "b059089a026aacd5a709ba2c75110ffda47d77e49243cfbdb3b1761147afd4d3",
+      "originalBytes": 1203096,
+      "displayBytes": 108732,
+      "originalSize": [
+        1022,
+        1022
+      ],
+      "displaySize": [
+        1022,
+        1022
+      ]
+    },
+    {
+      "original": "assets/backgrounds/toki/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/toki/2.webp",
+      "originalSha256": "976c50c2dc4c2b1d495bdfbc6f9cbb47594a263c9063ddafccc70351620ffccb",
+      "originalBytes": 1220265,
+      "displayBytes": 159580,
+      "originalSize": [
+        866,
+        867
+      ],
+      "displaySize": [
+        866,
+        867
+      ]
+    },
+    {
+      "original": "assets/backgrounds/toki/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/toki/3.webp",
+      "originalSha256": "369b35a6a5012db2afcf86c5e40f0d120b5627da4541f910713a109f5c0bce42",
+      "originalBytes": 369774,
+      "displayBytes": 48790,
+      "originalSize": [
+        445,
+        445
+      ],
+      "displaySize": [
+        445,
+        445
+      ]
+    },
+    {
+      "original": "assets/backgrounds/toki/4.jpg",
+      "display": "assets/music-artwork/display/backgrounds/toki/4.webp",
+      "originalSha256": "967c1da9bff371b3398622374c424eefa38c962cecc93864d09b9adec1afd874",
+      "originalBytes": 571196,
+      "displayBytes": 75148,
+      "originalSize": [
+        561,
+        561
+      ],
+      "displaySize": [
+        561,
+        561
+      ]
+    },
+    {
+      "original": "assets/backgrounds/toki/5.jpg",
+      "display": "assets/music-artwork/display/backgrounds/toki/5.webp",
+      "originalSha256": "7108ae8b6f99e6a864a15946e3e89e663131919c7e0d3fd536c80721535efe1c",
+      "originalBytes": 2323661,
+      "displayBytes": 193062,
+      "originalSize": [
+        1920,
+        1080
+      ],
+      "displaySize": [
+        1920,
+        1080
+      ]
+    },
+    {
+      "original": "assets/backgrounds/toki/6.jpg",
+      "display": "assets/music-artwork/display/backgrounds/toki/6.webp",
+      "originalSha256": "b45874c54c867518f9e8a435d8b61c591e2b782fe25100648fe46f5a813848aa",
+      "originalBytes": 766254,
+      "displayBytes": 92280,
+      "originalSize": [
+        652,
+        652
+      ],
+      "displaySize": [
+        652,
+        652
+      ]
+    },
+    {
+      "original": "assets/backgrounds/violet/2.jpg",
+      "display": "assets/backgrounds/violet/2.jpg",
+      "originalSha256": "35f5d9b4051ad744b941c9b60de4541e50e4439f0cdb52eb00d6ed2a482e781f",
+      "originalBytes": 53813,
+      "displayBytes": 53813,
+      "originalSize": [
+        1192,
+        671
+      ],
+      "displaySize": [
+        1192,
+        671
+      ]
+    },
+    {
+      "original": "assets/backgrounds/violet/3.jpg",
+      "display": "assets/backgrounds/violet/3.jpg",
+      "originalSha256": "00b79c563448f6744779fd7712eff618806a95e8b706bc2135db311f519ab2b7",
+      "originalBytes": 20032,
+      "displayBytes": 20032,
+      "originalSize": [
+        540,
+        304
+      ],
+      "displaySize": [
+        540,
+        304
+      ]
+    },
+    {
+      "original": "assets/backgrounds/violet/5.jpg",
+      "display": "assets/music-artwork/display/backgrounds/violet/5.webp",
+      "originalSha256": "2b2afbd51bbd821560637f4eec5e9f9ce5742cbcd5e47876318fa117bf180103",
+      "originalBytes": 610126,
+      "displayBytes": 166178,
+      "originalSize": [
+        987,
+        987
+      ],
+      "displaySize": [
+        987,
+        987
+      ]
+    },
+    {
+      "original": "assets/backgrounds/violet/6.jpg",
+      "display": "assets/backgrounds/violet/6.jpg",
+      "originalSha256": "8e39e9882b7f7ca985634a9482a091fb17e907df4dff5a22fdd04e09476b5b46",
+      "originalBytes": 45908,
+      "displayBytes": 45908,
+      "originalSize": [
+        580,
+        579
+      ],
+      "displaySize": [
+        580,
+        579
+      ]
+    },
+    {
+      "original": "assets/backgrounds/violet/7.jpg",
+      "display": "assets/music-artwork/display/backgrounds/violet/7.webp",
+      "originalSha256": "a68142aa7f8f7fccea1d38a7f6e0bcbce5f9b6697fd9062fcde03908edde3610",
+      "originalBytes": 688388,
+      "displayBytes": 215366,
+      "originalSize": [
+        1024,
+        1024
+      ],
+      "displaySize": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "original": "assets/backgrounds/yachiyo/1.jpg",
+      "display": "assets/music-artwork/display/backgrounds/yachiyo/1.webp",
+      "originalSha256": "154d656dbe726e36c8698f5156cf84b62bd2ab6784d86c1703400f752bef5a2f",
+      "originalBytes": 740087,
+      "displayBytes": 146118,
+      "originalSize": [
+        590,
+        590
+      ],
+      "displaySize": [
+        590,
+        590
+      ]
+    },
+    {
+      "original": "assets/backgrounds/yachiyo/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/yachiyo/2.webp",
+      "originalSha256": "cc3c779585976d2ad5dbde5ced344f668be91484e8b70fb946390c1db9fe62d1",
+      "originalBytes": 1796672,
+      "displayBytes": 217278,
+      "originalSize": [
+        926,
+        926
+      ],
+      "displaySize": [
+        926,
+        926
+      ]
+    },
+    {
+      "original": "assets/backgrounds/yachiyo/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/yachiyo/3.webp",
+      "originalSha256": "69ef41e5447c25abe727910c2f3c58178a8f53721f001e5025a36564593bd43a",
+      "originalBytes": 1531634,
+      "displayBytes": 177176,
+      "originalSize": [
+        946,
+        946
+      ],
+      "displaySize": [
+        946,
+        946
+      ]
+    },
+    {
+      "original": "assets/backgrounds/yachiyo/4.jpg",
+      "display": "assets/music-artwork/display/backgrounds/yachiyo/4.webp",
+      "originalSha256": "65a95f530b8703a4192a7191bcf3fc173d2c3d7dcf1b5ef13034fd90355e9ce2",
+      "originalBytes": 1519811,
+      "displayBytes": 211402,
+      "originalSize": [
+        842,
+        842
+      ],
+      "displaySize": [
+        842,
+        842
+      ]
+    },
+    {
+      "original": "assets/music-artwork/rezero/emilia/1.png",
+      "display": "assets/music-artwork/display/music-artwork/rezero/emilia/1.webp",
+      "originalSha256": "d43e3f2294f40bdacf75f862fa843652fc16df368617b91fe701c1697c5867bf",
+      "originalBytes": 1536685,
+      "displayBytes": 152102,
+      "originalSize": [
+        1254,
+        1254
+      ],
+      "displaySize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "original": "assets/music-artwork/rezero/emilia/2.png",
+      "display": "assets/music-artwork/display/music-artwork/rezero/emilia/2.webp",
+      "originalSha256": "ef2fa9126d1b2801604086562fa36be955d28789f16c7ae0d133b70f9978d7a9",
+      "originalBytes": 1147354,
+      "displayBytes": 159584,
+      "originalSize": [
+        1772,
+        1772
+      ],
+      "displaySize": [
+        1772,
+        1772
+      ]
+    },
+    {
+      "original": "assets/music-artwork/rezero/rem/1.png",
+      "display": "assets/music-artwork/display/music-artwork/rezero/rem/1.webp",
+      "originalSha256": "5673cb8ec114f7cd982caa0ce967b318532041a1a18cb9c8963da4bd599c56c1",
+      "originalBytes": 1511494,
+      "displayBytes": 158888,
+      "originalSize": [
+        1303,
+        1207
+      ],
+      "displaySize": [
+        1303,
+        1207
+      ]
+    },
+    {
+      "original": "assets/music-artwork/rezero/rem/2.png",
+      "display": "assets/music-artwork/display/music-artwork/rezero/rem/2.webp",
+      "originalSha256": "0812a87b413f77fa6d07f7c499aa9d8fd72947e0054c984bcbaa4e67a6413ffc",
+      "originalBytes": 1465732,
+      "displayBytes": 149054,
+      "originalSize": [
+        1254,
+        1254
+      ],
+      "displaySize": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "original": "assets/music-artwork/rezero/rem/3.png",
+      "display": "assets/music-artwork/display/music-artwork/rezero/rem/3.webp",
+      "originalSha256": "ca9e1136799230d6827685ea12b1016c19b65220e2d724d5e2d944e5572154b6",
+      "originalBytes": 1524286,
+      "displayBytes": 158336,
+      "originalSize": [
+        1304,
+        1206
+      ],
+      "displaySize": [
+        1304,
+        1206
+      ]
+    },
+    {
+      "original": "assets/music-artwork/rezero/rem/4.jpg",
+      "display": "assets/music-artwork/display/music-artwork/rezero/rem/4.webp",
+      "originalSha256": "c46860608f206637a69d767bb35b2c7e77dab00b59148648d992ce24aa0a43c5",
+      "originalBytes": 1464820,
+      "displayBytes": 427398,
+      "originalSize": [
+        3784,
+        3784
+      ],
+      "displaySize": [
+        2560,
+        2560
+      ]
+    },
+    {
+      "original": "assets/music-artwork/rezero/rem/5.png",
+      "display": "assets/music-artwork/display/music-artwork/rezero/rem/5.webp",
+      "originalSha256": "b3abf49d72a52e455e6f2dab5bc5ef1f9991598345d4bfc53577c81d153132c7",
+      "originalBytes": 1599729,
+      "displayBytes": 128562,
+      "originalSize": [
+        1254,
+        1254
+      ],
+      "displaySize": [
+        1254,
+        1254
+      ]
+    }
+  ]
+}

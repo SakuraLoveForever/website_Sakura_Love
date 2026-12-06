@@ -113,7 +113,7 @@ for (const [title, duration, wrongDuration, artist] of [['Wishing', 311.249688, 
 }
 
 
-test('真实本地缓存断开全部外网及API仍区分同步、普通、纯音乐和缺失', async ({ page, baseURL }) => {
+test('真实本地缓存断开全部外网及API仍区分逐字、逐行、纯音乐和缺失', async ({ page, baseURL }) => {
   const origin = new URL(baseURL).origin;
   const cachedRequests = [];
   let apiRequests = 0;
@@ -133,10 +133,10 @@ test('真实本地缓存断开全部外网及API仍区分同步、普通、纯�
   await expect(page.locator('#music-lyrics')).toBeHidden();
   await openPlaylist(page);
   await page.getByRole('button', { name: /Stay Alive/ }).click();
-  await expect(page.locator('#lyrics-status')).toHaveText('普通歌词 · 无时间轴');
-  const plain = JSON.parse(fs.readFileSync('assets/lyrics/audio-emilia-1.json', 'utf8'));
-  await expect(page.locator('#music-lyrics')).toHaveText(plain.lyric.trim());
-  await expect(page.locator('#music-lyrics button')).toHaveCount(0);
+  await expect(page.locator('#lyrics-status')).toHaveText('逐字歌词 · 点击跳转');
+  const words = JSON.parse(fs.readFileSync('assets/lyrics/audio-emilia-1.json', 'utf8'));
+  await expect(page.locator('.music-lyric-word')).toHaveCount(words.wordLines.reduce((count, line) => count + line.words.length, 0));
+  await expect(page.locator('#music-lyrics button')).toHaveCount(words.wordLines.length);
   await openPlaylist(page);
   await page.getByRole('button', { name: /STYX HELIX/ }).click();
   await expect(page.locator('#lyrics-status')).toHaveText(/逐(?:行|字)歌词 · 点击跳转/);
@@ -203,7 +203,7 @@ test('网易云歌词先核实来源元数据，时长错配时不取歌词也�
 });
 
 
-test('真实同步词滚动到后段后切普通歌词，从首段显示且清除同步居中留白', async ({ page, baseURL }) => {
+test('真实同步词滚动到后段后切普通歌词夹具，从首段显示且清除同步居中留白', async ({ page, baseURL }) => {
   await page.addInitScript(() => {
     localStorage.setItem('live2dEnabled', 'false');
     localStorage.setItem('sakura-editorial-music-role', 'rem');
@@ -213,6 +213,11 @@ test('真实同步词滚动到后段后切普通歌词，从首段显示且清�
     const url = new URL(route.request().url());
     return url.origin === origin && !url.pathname.startsWith('/api/') ? route.continue() : route.abort();
   });
+  // Stay Alive now has genuine YRC; retain its earlier plain-text path as an explicit fixture.
+  const plain = JSON.parse(fs.readFileSync('assets/lyrics/audio-emilia-1.json', 'utf8'));
+  delete plain.wordLines;
+  plain.synced = false;
+  await page.route('**/assets/lyrics/audio-emilia-1.json', route => route.fulfill({ json: plain }));
   await page.goto('/');
   await openPlaylist(page);
   await page.getByRole('button', { name: /STYX HELIX/ }).click();

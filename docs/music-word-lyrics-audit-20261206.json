@@ -1,0 +1,818 @@
+{
+  "checkedAt": "2026-12-06",
+  "method": "Public NetEase song detail + original lyric and lyric/v1 endpoints. Match title/artist and existing audio duration within 2s. No synthesized word times. Stay Alive additionally discovered through public search; original cached identity retained. Rework: current playable track URLs are the scope owner, not cache entries. Requeried all three current uncached audio files using original-artist search + detail + both YRC endpoints; all duration-mismatched source timelines were rejected.",
+  "counts": {
+    "cachedRecords": {
+      "before": 37,
+      "after": 37,
+      "wordBefore": 14,
+      "wordAfter": 21
+    },
+    "currentPlayableUniqueAudio": {
+      "total": 30,
+      "instrumental": 5,
+      "wordBefore": 13,
+      "wordAfter": 14,
+      "nonInstrumentalTotal": 25
+    }
+  },
+  "entries": [
+    {
+      "id": "audio-02-1",
+      "title": "Beautiful World",
+      "audio": "assets/music/02/1.mp3",
+      "expectedDuration": 261.215,
+      "sourceId": 547976226,
+      "sourceDuration": 258.586,
+      "delta": 2.6289999999999623,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B547976226%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=547976226&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=547976226&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider version duration differs by 2.629000 s."
+    },
+    {
+      "id": "audio-chitanda-1",
+      "title": "優しさの理由",
+      "audio": "assets/music/chitanda/1.mp3",
+      "expectedDuration": 91.011,
+      "sourceId": 28050619,
+      "sourceDuration": 90.984,
+      "delta": 0.027000000000001023,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B28050619%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=28050619&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=28050619&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "audio-elaina-1",
+      "title": "リテラチュア（《魔女之旅》OP）",
+      "audio": "assets/music/elaina/1.mp3",
+      "expectedDuration": 238.054,
+      "sourceId": 1938041211,
+      "sourceDuration": 238,
+      "delta": 0.054000000000002046,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B1938041211%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=1938041211&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=1938041211&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "audio-eriyi-1",
+      "title": "最后的旅行 - 记《龙族》绘梨衣（日语版）",
+      "audio": "assets/music/eriyi/1.mp3",
+      "expectedDuration": 287.138,
+      "sourceId": 423703393,
+      "sourceDuration": 286.839,
+      "delta": 0.29899999999997817,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B423703393%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=423703393&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=423703393&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "audio-eriyi-2",
+      "title": "IVORY TOWER (龙族动画OP)",
+      "audio": "assets/music/eriyi/2.mp3",
+      "expectedDuration": 177.864,
+      "sourceId": 2617935584,
+      "sourceDuration": 177.802,
+      "delta": 0.06200000000001182,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B2617935584%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=2617935584&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=2617935584&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "audio-esdeath-1",
+      "title": "Skyreach",
+      "audio": "assets/music/esdeath/1.mp3",
+      "expectedDuration": 270.002,
+      "sourceId": 28936241,
+      "sourceDuration": 269.931,
+      "delta": 0.07100000000002638,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B28936241%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=28936241&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=28936241&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 30,
+      "outcome": "Added genuine YRC: 30 rows."
+    },
+    {
+      "id": "audio-esdeath-2",
+      "title": "月灯り",
+      "audio": "assets/music/esdeath/2.mp3",
+      "expectedDuration": 261.329,
+      "sourceId": 29744626,
+      "sourceDuration": 261.27,
+      "delta": 0.05900000000002592,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B29744626%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=29744626&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=29744626&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 25,
+      "outcome": "Added genuine YRC: 25 rows."
+    },
+    {
+      "id": "audio-esdeath-3",
+      "title": "こんな世界、知りたくなかった",
+      "audio": "assets/music/esdeath/3.mp3",
+      "expectedDuration": 257.985,
+      "sourceId": 28854949,
+      "sourceDuration": 257.927,
+      "delta": 0.057999999999992724,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B28854949%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=28854949&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=28854949&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 50,
+      "outcome": "Added genuine YRC: 50 rows."
+    },
+    {
+      "id": "audio-iroha-1",
+      "title": "星降る海",
+      "audio": "assets/music/iroha/1.mp3",
+      "expectedDuration": 253.512,
+      "sourceId": 3340112782,
+      "sourceDuration": 253.441,
+      "delta": 0.07099999999999795,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B3340112782%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=3340112782&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=3340112782&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "audio-kaguya-1",
+      "title": "星降る海",
+      "audio": "assets/music/kaguya/1.mp3",
+      "expectedDuration": 253.512,
+      "sourceId": 3340112782,
+      "sourceDuration": 253.441,
+      "delta": 0.07099999999999795,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B3340112782%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=3340112782&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=3340112782&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "audio-mine-1",
+      "title": "Skyreach",
+      "audio": "assets/music/mine/1.mp3",
+      "expectedDuration": 270.002,
+      "sourceId": 28936241,
+      "sourceDuration": 269.931,
+      "delta": 0.07100000000002638,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B28936241%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=28936241&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=28936241&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 30,
+      "outcome": "Added genuine YRC: 30 rows."
+    },
+    {
+      "id": "audio-mine-2",
+      "title": "月灯り",
+      "audio": "assets/music/mine/2.mp3",
+      "expectedDuration": 261.329,
+      "sourceId": 29744626,
+      "sourceDuration": 261.27,
+      "delta": 0.05900000000002592,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B29744626%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=29744626&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=29744626&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 25,
+      "outcome": "Added genuine YRC: 25 rows."
+    },
+    {
+      "id": "audio-mine-3",
+      "title": "こんな世界、知りたくなかった",
+      "audio": "assets/music/mine/3.mp3",
+      "expectedDuration": 257.985,
+      "sourceId": 28854949,
+      "sourceDuration": 257.927,
+      "delta": 0.057999999999992724,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B28854949%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=28854949&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=28854949&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 50,
+      "outcome": "Added genuine YRC: 50 rows."
+    },
+    {
+      "id": "audio-violet-2",
+      "title": "Sincerely",
+      "audio": "assets/music/violet/2.mp3",
+      "expectedDuration": 275.252,
+      "sourceId": 2668592477,
+      "sourceDuration": 275.2,
+      "delta": 0.05200000000002092,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B2668592477%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=2668592477&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=2668592477&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "audio-yachiyo-1",
+      "title": "星降る海",
+      "audio": "assets/music/yachiyo/1.mp3",
+      "expectedDuration": 253.512,
+      "sourceId": 3340112782,
+      "sourceDuration": 253.441,
+      "delta": 0.07099999999999795,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B3340112782%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=3340112782&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=3340112782&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "netease-1475841362",
+      "title": "Memento",
+      "audio": null,
+      "expectedDuration": 304.483,
+      "sourceId": 1475841362,
+      "sourceDuration": 304.483,
+      "delta": 0,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B1475841362%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=1475841362&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=1475841362&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified record: provider has no YRC."
+    },
+    {
+      "id": "audio-emilia-1",
+      "title": "Stay Alive",
+      "audio": "assets/music/emilia/1.mp3",
+      "expectedDuration": 267.238458,
+      "sourceId": 426502173,
+      "sourceDuration": 267.066,
+      "delta": 0.172458000000006,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B426502173%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=426502173&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 19,
+      "outcome": "Added genuine YRC: 19 rows."
+    },
+    {
+      "id": "audio-emilia-2",
+      "title": "STYX HELIX",
+      "audio": "assets/music/emilia/2.mp3",
+      "expectedDuration": 289.622494,
+      "sourceDuration": null,
+      "delta": null,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B0%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=null&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=null&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "outcome": "Kept previous verified line lyrics: searched same-title/artist candidates 474739193 (289.573s), 1428688949 (288.224s), 413961906 (291.160s); all had no YRC."
+    },
+    {
+      "id": "audio-02-3",
+      "title": "トリカゴ (鸟笼)",
+      "audio": "assets/music/02/3.mp3",
+      "expectedDuration": 106.998,
+      "sourceId": "536622447",
+      "sourceDuration": 72.127,
+      "delta": 34.87100000000001,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B536622447%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=547971231&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=547971231&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric?id=536622447&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=536622447&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "cached": false,
+      "searchUrls": [
+        "https://music.163.com/api/search/get/web?s=%E3%83%88%E3%83%AA%E3%82%AB%E3%82%B4+XX%3Ame&type=1&offset=0&total=true&limit=50"
+      ],
+      "candidates": [
+        {
+          "sourceId": "547971231",
+          "title": "トリカゴ",
+          "artist": "XX:me",
+          "duration": 219.924,
+          "delta": 112.926,
+          "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B547971231%5D",
+          "lyricQueries": [
+            {
+              "url": "https://music.163.com/api/song/lyric?id=547971231&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 30
+            },
+            {
+              "url": "https://music.163.com/api/song/lyric/v1?id=547971231&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 30
+            }
+          ],
+          "sameAudioVersion": false
+        },
+        {
+          "sourceId": "536622447",
+          "title": "トリカゴ (TV size)",
+          "artist": "XX:me",
+          "duration": 72.127,
+          "delta": 34.87100000000001,
+          "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B536622447%5D",
+          "lyricQueries": [
+            {
+              "url": "https://music.163.com/api/song/lyric?id=536622447&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 12
+            },
+            {
+              "url": "https://music.163.com/api/song/lyric/v1?id=536622447&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 10
+            }
+          ],
+          "sameAudioVersion": false
+        }
+      ],
+      "outcome": "No cache created: no original-artist source version within the existing 2-second duration threshold. 547971231: 219.924s, delta 112.926000s, YRC rows 30/30; 536622447: 72.127s, delta 34.871000s, YRC rows 12/10. No time stretching, offset guessing, or unrelated cover substitution."
+    },
+    {
+      "id": "audio-akame-4",
+      "title": "ライアーマスク",
+      "audio": "assets/music/akame/4.mp3",
+      "expectedDuration": 293.695,
+      "sourceId": "29758107",
+      "sourceDuration": 291.271,
+      "delta": 2.423999999999978,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B29758107%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=29758107&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=29758107&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "cached": false,
+      "searchUrls": [
+        "https://music.163.com/api/search/get/web?s=%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%BC%E3%83%9E%E3%82%B9%E3%82%AF+%E7%9C%9F%E5%B1%B1%E3%82%8A%E3%81%8B&type=1&offset=0&total=true&limit=50",
+        "https://music.163.com/api/search/get/web?s=%E3%83%A9%E3%82%A4%E3%82%A2%E3%83%BC%E3%83%9E%E3%82%B9%E3%82%AF&type=1&offset=0&total=true&limit=50",
+        "https://music.163.com/api/search/get/web?s=Liar+Mask+%E7%9C%9F%E5%B1%B1%E3%82%8A%E3%81%8B&type=1&offset=0&total=true&limit=50"
+      ],
+      "candidates": [
+        {
+          "sourceId": "29758107",
+          "title": "Liar Mask",
+          "artist": "真山りか",
+          "duration": 291.271,
+          "delta": 2.423999999999978,
+          "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B29758107%5D",
+          "lyricQueries": [
+            {
+              "url": "https://music.163.com/api/song/lyric?id=29758107&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 0
+            },
+            {
+              "url": "https://music.163.com/api/song/lyric/v1?id=29758107&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 0
+            }
+          ],
+          "sameAudioVersion": false
+        }
+      ],
+      "outcome": "No cache created: no original-artist source version within the existing 2-second duration threshold. 29758107: 291.271s, delta 2.424000s, YRC rows 0/0. No time stretching, offset guessing, or unrelated cover substitution."
+    },
+    {
+      "id": "audio-rem-4",
+      "title": "Wishing",
+      "audio": "assets/music/rem/4.mp3",
+      "expectedDuration": 311.249688,
+      "sourceId": "1832365845",
+      "sourceDuration": 358.9,
+      "delta": 47.650311999999985,
+      "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B1832365845%5D",
+      "lyricUrls": [
+        "https://music.163.com/api/song/lyric?id=426501183&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=426501183&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric?id=1832365845&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=1832365845&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric?id=2718641359&lv=-1&tv=-1&yv=-1",
+        "https://music.163.com/api/song/lyric/v1?id=2718641359&lv=-1&tv=-1&yv=-1"
+      ],
+      "wordRows": 0,
+      "cached": false,
+      "searchUrls": [
+        "https://music.163.com/api/search/get/web?s=Wishing+%E6%B0%B4%E7%80%AC%E3%81%84%E3%81%AE%E3%82%8A&type=1&offset=0&total=true&limit=50"
+      ],
+      "candidates": [
+        {
+          "sourceId": "426501183",
+          "title": "Wishing",
+          "artist": "水瀬いのり",
+          "duration": 360.133,
+          "delta": 48.88331199999999,
+          "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B426501183%5D",
+          "lyricQueries": [
+            {
+              "url": "https://music.163.com/api/song/lyric?id=426501183&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 29
+            },
+            {
+              "url": "https://music.163.com/api/song/lyric/v1?id=426501183&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 26
+            }
+          ],
+          "sameAudioVersion": false
+        },
+        {
+          "sourceId": "1832365845",
+          "title": "Wishing",
+          "artist": "水瀬いのり",
+          "duration": 358.9,
+          "delta": 47.650311999999985,
+          "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B1832365845%5D",
+          "lyricQueries": [
+            {
+              "url": "https://music.163.com/api/song/lyric?id=1832365845&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 31
+            },
+            {
+              "url": "https://music.163.com/api/song/lyric/v1?id=1832365845&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 28
+            }
+          ],
+          "sameAudioVersion": false
+        },
+        {
+          "sourceId": "2718641359",
+          "title": "Wishing",
+          "artist": "水瀬いのり",
+          "duration": 359.432,
+          "delta": 48.182312000000024,
+          "metadataUrl": "https://music.163.com/api/song/detail/?ids=%5B2718641359%5D",
+          "lyricQueries": [
+            {
+              "url": "https://music.163.com/api/song/lyric?id=2718641359&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 0
+            },
+            {
+              "url": "https://music.163.com/api/song/lyric/v1?id=2718641359&lv=-1&tv=-1&yv=-1",
+              "status": 200,
+              "wordRows": 0
+            }
+          ],
+          "sameAudioVersion": false
+        }
+      ],
+      "outcome": "No cache created: no original-artist source version within the existing 2-second duration threshold. 426501183: 360.133s, delta 48.883312s, YRC rows 29/26; 1832365845: 358.9s, delta 47.650312s, YRC rows 31/28; 2718641359: 359.432s, delta 48.182312s, YRC rows 0/0. No time stretching, offset guessing, or unrelated cover substitution."
+    }
+  ],
+  "currentAudioCoverage": [
+    {
+      "title": "Beautiful World",
+      "audio": "assets/music/02/1.mp3",
+      "duration": 261.215,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-02-1",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "トリカゴ (鸟笼)",
+      "audio": "assets/music/02/2.mp3",
+      "duration": 221.535,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "トリカゴ (鸟笼)",
+      "audio": "assets/music/02/3.mp3",
+      "duration": 106.998,
+      "cached": false,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-02-3",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "KISS OF DEATH (Produced by HYDE)",
+      "audio": "assets/music/02/4.mp3",
+      "duration": 250.41,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "Skyreach",
+      "audio": "assets/music/akame/1.mp3",
+      "duration": 270.002,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "月灯り",
+      "audio": "assets/music/akame/2.mp3",
+      "duration": 261.329,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "こんな世界、知りたくなかった",
+      "audio": "assets/music/akame/3.mp3",
+      "duration": 257.985,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "ライアーマスク",
+      "audio": "assets/music/akame/4.mp3",
+      "duration": 293.695,
+      "cached": false,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-akame-4",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "優しさの理由",
+      "audio": "assets/music/chitanda/1.mp3",
+      "duration": 91.011,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-chitanda-1",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "まどろみの約束",
+      "audio": "assets/music/chitanda/2.mp3",
+      "duration": 267.912,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "DEAREST DROP",
+      "audio": "assets/music/chtholly/1.mp3",
+      "duration": 304.091,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "リテラチュア（《魔女之旅》OP）",
+      "audio": "assets/music/elaina/1.mp3",
+      "duration": 238.054,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-elaina-1",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "最后的旅行 - 记《龙族》绘梨衣（日语版）",
+      "audio": "assets/music/eriyi/1.mp3",
+      "duration": 287.138,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-eriyi-1",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "IVORY TOWER (龙族动画OP)",
+      "audio": "assets/music/eriyi/2.mp3",
+      "duration": 177.864,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-eriyi-2",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "星降る海",
+      "audio": "assets/music/iroha/1.mp3",
+      "duration": 253.512,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-iroha-1",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "X.U.",
+      "audio": "assets/music/krul/1.mp3",
+      "duration": 283.92,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "比翼の羽根",
+      "audio": "assets/music/sora/1.mp3",
+      "duration": 284.082,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "ヨスガノソラ メインテーマ -記憶-",
+      "audio": "assets/music/sora/2.mp3",
+      "duration": 180.312,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": true,
+      "auditId": null,
+      "evidence": "Existing instrumental cache retained"
+    },
+    {
+      "title": "ヨスガノソラ メインテーマ -遠い空へ-",
+      "audio": "assets/music/sora/3.mp3",
+      "duration": 211.2,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": true,
+      "auditId": null,
+      "evidence": "Existing instrumental cache retained"
+    },
+    {
+      "title": "Departures ~あなたにおくるアイの歌~",
+      "audio": "assets/music/toki/1.mp3",
+      "duration": 253.623,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "Euterpe",
+      "audio": "assets/music/toki/2.mp3",
+      "duration": 228.963,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "エウテルペ",
+      "audio": "assets/music/toki/3.mp3",
+      "duration": 228.911,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "βios",
+      "audio": "assets/music/toki/4.mp3",
+      "duration": 273.868,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": null,
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "Sincerely（钢琴版）",
+      "audio": "assets/music/violet/1.mp3",
+      "duration": 293.376,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": true,
+      "auditId": null,
+      "evidence": "Existing instrumental cache retained"
+    },
+    {
+      "title": "Sincerely",
+      "audio": "assets/music/violet/2.mp3",
+      "duration": 275.252,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-violet-2",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "《紫罗兰永恒花园》ED 交响版 纯音乐",
+      "audio": "assets/music/violet/3.mp3",
+      "duration": 209.136,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": true,
+      "auditId": null,
+      "evidence": "Existing instrumental cache retained"
+    },
+    {
+      "title": "莱顿，无战事（双笛琴重奏Edit.）",
+      "audio": "assets/music/violet/4.mp3",
+      "duration": 163.004,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": true,
+      "auditId": null,
+      "evidence": "Existing instrumental cache retained"
+    },
+    {
+      "title": "Wishing",
+      "audio": "assets/music/rem/4.mp3",
+      "duration": 311.249688,
+      "cached": false,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-rem-4",
+      "evidence": "Live source queries recorded in entries"
+    },
+    {
+      "title": "Stay Alive",
+      "audio": "assets/music/emilia/1.mp3",
+      "duration": 267.238458,
+      "cached": true,
+      "wordSynced": true,
+      "instrumental": false,
+      "auditId": "audio-emilia-1",
+      "evidence": "Existing verified word cache retained"
+    },
+    {
+      "title": "STYX HELIX",
+      "audio": "assets/music/emilia/2.mp3",
+      "duration": 289.622494,
+      "cached": true,
+      "wordSynced": false,
+      "instrumental": false,
+      "auditId": "audio-emilia-2",
+      "evidence": "Live source queries recorded in entries"
+    }
+  ],
+  "scope": {
+    "cachedInitiallyUntimedNonInstrumental": 18,
+    "currentUncachedAlsoQueried": 3,
+    "totalQueriedRecords": 21,
+    "currentPlayableUniqueAudio": 30,
+    "currentUntimedNonInstrumental": 11,
+    "currentUntimedCached": 8,
+    "currentUncached": 3
+  }
+}

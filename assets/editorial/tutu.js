@@ -50,8 +50,8 @@ function setupTutu(button) {
   const media = matchMedia('(prefers-reduced-motion: reduce)');
   const files = [
     'live2d-widget-v3-main/Core/live2dcubismcore.min.js',
-    'https://cdn.jsdelivr.net/npm/pixi.js@6.5.10/dist/browser/pixi.min.js',
-    'https://cdn.jsdelivr.net/npm/pixi-live2d-display@0.4.0/dist/cubism4.min.js',
+    'assets/vendor/live2d/pixi-6.5.10.min.js',
+    'assets/vendor/live2d/cubism4-0.4.0.min.js',
   ];
   const modelPath = 'assets/live2d/tutu/' + encodeURIComponent('草莓兔兔  试用.model3.json');
   const messages = ['嗨～快来逗我玩吧！', '今天也要元气满满。', '别戳啦，我在认真看家。', '欢迎来到 Sakura_Love 的小窝。'];
@@ -81,7 +81,7 @@ function setupTutu(button) {
       };
       script.onerror = () => {
         script.remove();
-        reject(new Error('Unable to load Live2D script'));
+        reject(new Error('Unable to load Live2D script: ' + src));
       };
       document.head.append(script);
     });
@@ -199,7 +199,8 @@ function setupTutu(button) {
       return;
     }
     status.textContent = '正在载入草莓兔兔…';
-    loading ??= mount().catch(() => {
+    loading ??= mount().catch(error => {
+      console.error('[tutu] Load failed (' + modelPath + ')', error);
       status.textContent = '载入失败，收起后可重试';
     }).finally(() => { loading = null; });
   }

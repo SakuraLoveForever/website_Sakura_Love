@@ -306,7 +306,7 @@ window.sakuraEditorialData = {
       "group": "elaina",
       "neteaseId": "1938041211",
       "duration": 238.054,
-      "onlineDuration": 238.0
+      "onlineDuration": 238
     },
     {
       "title": "最后的旅行 - 记《龙族》绘梨衣（日语版）",
@@ -378,7 +378,7 @@ window.sakuraEditorialData = {
       "group": "toki",
       "neteaseId": "31649312",
       "duration": 253.623,
-      "onlineDuration": 253.0
+      "onlineDuration": 253
     },
     {
       "title": "Euterpe",
@@ -494,6 +494,10 @@ window.sakuraEditorialData = {
       "images": [
         "assets/backgrounds/02/1.jpg",
         "assets/backgrounds/02/2.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/02/1.webp",
+        "assets/music-artwork/display/backgrounds/02/2.webp"
       ]
     },
     {
@@ -502,6 +506,9 @@ window.sakuraEditorialData = {
       "thumbnail": "assets/thumbnails/akame.jpg",
       "images": [
         "assets/backgrounds/akame/1.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/akame/1.webp"
       ]
     },
     {
@@ -512,6 +519,11 @@ window.sakuraEditorialData = {
         "assets/backgrounds/chitanda/1.jpg",
         "assets/backgrounds/chitanda/2.jpg",
         "assets/backgrounds/chitanda/3.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/chitanda/1.webp",
+        "assets/music-artwork/display/backgrounds/chitanda/2.webp",
+        "assets/music-artwork/display/backgrounds/chitanda/3.webp"
       ]
     },
     {
@@ -520,6 +532,9 @@ window.sakuraEditorialData = {
       "thumbnail": "assets/thumbnails/chtholly.jpg",
       "images": [
         "assets/backgrounds/chtholly/1.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/chtholly/1.webp"
       ]
     },
     {
@@ -531,6 +546,12 @@ window.sakuraEditorialData = {
         "assets/backgrounds/elaina/2.jpg",
         "assets/backgrounds/elaina/3.jpg",
         "assets/backgrounds/elaina/4.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/elaina/1.webp",
+        "assets/music-artwork/display/backgrounds/elaina/2.webp",
+        "assets/music-artwork/display/backgrounds/elaina/3.webp",
+        "assets/music-artwork/display/backgrounds/elaina/4.webp"
       ]
     },
     {
@@ -539,6 +560,9 @@ window.sakuraEditorialData = {
       "thumbnail": "assets/thumbnails/eriyi.jpg",
       "images": [
         "assets/backgrounds/eriyi/1.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/eriyi/1.webp"
       ]
     },
     {
@@ -551,6 +575,12 @@ window.sakuraEditorialData = {
         "assets/backgrounds/esdeath/2.jpg",
         "assets/backgrounds/esdeath/3.jpg",
         "assets/backgrounds/esdeath/4.jpg"
+      ],
+      "displayImages": [
+        "assets/backgrounds/esdeath/1.jpg",
+        "assets/music-artwork/display/backgrounds/esdeath/2.webp",
+        "assets/music-artwork/display/backgrounds/esdeath/3.webp",
+        "assets/music-artwork/display/backgrounds/esdeath/4.webp"
       ]
     },
     {
@@ -560,6 +590,10 @@ window.sakuraEditorialData = {
       "images": [
         "assets/backgrounds/iroha/1.jpg",
         "assets/backgrounds/iroha/2.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/iroha/1.webp",
+        "assets/music-artwork/display/backgrounds/iroha/2.webp"
       ]
     },
     {
@@ -569,6 +603,9 @@ window.sakuraEditorialData = {
       "thumbnail": "assets/thumbnails/kaguya.jpg",
       "images": [
         "assets/backgrounds/kaguya/1.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/kaguya/1.webp"
       ]
     },
     {
@@ -580,6 +617,12 @@ window.sakuraEditorialData = {
         "assets/backgrounds/krul/2.jpg",
         "assets/backgrounds/krul/3.jpg",
         "assets/backgrounds/krul/4.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/krul/1.webp",
+        "assets/music-artwork/display/backgrounds/krul/2.webp",
+        "assets/music-artwork/display/backgrounds/krul/3.webp",
+        "assets/music-artwork/display/backgrounds/krul/4.webp"
       ]
     },
     {
@@ -591,6 +634,11 @@ window.sakuraEditorialData = {
         "assets/backgrounds/mine/1.jpg",
         "assets/backgrounds/mine/2.jpg",
         "assets/backgrounds/mine/3.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/mine/1.webp",
+        "assets/music-artwork/display/backgrounds/mine/2.webp",
+        "assets/music-artwork/display/backgrounds/mine/3.webp"
       ]
     },
     {
@@ -603,6 +651,12 @@ window.sakuraEditorialData = {
         "assets/backgrounds/shinoa/2.jpg",
         "assets/backgrounds/shinoa/3.jpg",
         "assets/backgrounds/shinoa/4.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/shinoa/1.webp",
+        "assets/music-artwork/display/backgrounds/shinoa/2.webp",
+        "assets/music-artwork/display/backgrounds/shinoa/3.webp",
+        "assets/music-artwork/display/backgrounds/shinoa/4.webp"
       ]
     },
     {
@@ -611,6 +665,9 @@ window.sakuraEditorialData = {
       "thumbnail": "assets/thumbnails/sora.jpg",
       "images": [
         "assets/backgrounds/sora/1.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/sora/1.webp"
       ]
     },
     {
@@ -624,6 +681,14 @@ window.sakuraEditorialData = {
         "assets/backgrounds/toki/4.jpg",
         "assets/backgrounds/toki/5.jpg",
         "assets/backgrounds/toki/6.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/toki/1.webp",
+        "assets/music-artwork/display/backgrounds/toki/2.webp",
+        "assets/music-artwork/display/backgrounds/toki/3.webp",
+        "assets/music-artwork/display/backgrounds/toki/4.webp",
+        "assets/music-artwork/display/backgrounds/toki/5.webp",
+        "assets/music-artwork/display/backgrounds/toki/6.webp"
       ]
     },
     {
@@ -636,6 +701,13 @@ window.sakuraEditorialData = {
         "assets/backgrounds/violet/5.jpg",
         "assets/backgrounds/violet/6.jpg",
         "assets/backgrounds/violet/7.jpg"
+      ],
+      "displayImages": [
+        "assets/backgrounds/violet/2.jpg",
+        "assets/backgrounds/violet/3.jpg",
+        "assets/music-artwork/display/backgrounds/violet/5.webp",
+        "assets/backgrounds/violet/6.jpg",
+        "assets/music-artwork/display/backgrounds/violet/7.webp"
       ]
     },
     {
@@ -648,6 +720,12 @@ window.sakuraEditorialData = {
         "assets/backgrounds/yachiyo/2.jpg",
         "assets/backgrounds/yachiyo/3.jpg",
         "assets/backgrounds/yachiyo/4.jpg"
+      ],
+      "displayImages": [
+        "assets/music-artwork/display/backgrounds/yachiyo/1.webp",
+        "assets/music-artwork/display/backgrounds/yachiyo/2.webp",
+        "assets/music-artwork/display/backgrounds/yachiyo/3.webp",
+        "assets/music-artwork/display/backgrounds/yachiyo/4.webp"
       ]
     },
     {
@@ -658,7 +736,11 @@ window.sakuraEditorialData = {
         "assets/music-artwork/rezero/emilia/1.png",
         "assets/music-artwork/rezero/emilia/2.png"
       ],
-      "playlistGroup": "rezero"
+      "playlistGroup": "rezero",
+      "displayImages": [
+        "assets/music-artwork/display/music-artwork/rezero/emilia/1.webp",
+        "assets/music-artwork/display/music-artwork/rezero/emilia/2.webp"
+      ]
     },
     {
       "id": "rem",
@@ -671,7 +753,14 @@ window.sakuraEditorialData = {
         "assets/music-artwork/rezero/rem/4.jpg",
         "assets/music-artwork/rezero/rem/5.png"
       ],
-      "playlistGroup": "rezero"
+      "playlistGroup": "rezero",
+      "displayImages": [
+        "assets/music-artwork/display/music-artwork/rezero/rem/1.webp",
+        "assets/music-artwork/display/music-artwork/rezero/rem/2.webp",
+        "assets/music-artwork/display/music-artwork/rezero/rem/3.webp",
+        "assets/music-artwork/display/music-artwork/rezero/rem/4.webp",
+        "assets/music-artwork/display/music-artwork/rezero/rem/5.webp"
+      ]
     }
   ],
   "musicSeries": [
@@ -767,6 +856,7 @@ window.sakuraEditorialData = {
     }
   ]
 };
+
 window.sakuraEditorialQuotes = {
   "杂": [
     "最怕你一生庸碌无为，却总是安慰自己平凡可贵",

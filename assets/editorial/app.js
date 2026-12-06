@@ -51,6 +51,13 @@ function followLegacyAnchor() {
 addEventListener("hashchange", followLegacyAnchor);
 followLegacyAnchor();
 
+for (const control of document.querySelectorAll("[data-page-jump]")) {
+  control.addEventListener("click", () => window.scrollTo({
+    top: control.dataset.pageJump === "top" ? 0 : document.documentElement.scrollHeight,
+    behavior: reduced() ? "instant" : "smooth",
+  }));
+}
+
 function make(tag, text, className) {
   const node = document.createElement(tag);
   if (tag === "button") node.type = "button";
@@ -260,6 +267,7 @@ const musicGroupButtons = new Map();
 let tracks = [];
 let artworkGroup;
 let artworkIndex = 0;
+const warmArtworkImages = new Map();
 let trackIndex = 0;
 let trackVersion = 0;
 let streamRequest;
@@ -521,10 +529,31 @@ async function recoverAudio() {
     request.pending = false;
   }
 }
-function showArtwork(index) {
-  const sources = artworkGroup?.images?.length
-    ? artworkGroup.images
+function artworkSources() {
+  return artworkGroup?.displayImages?.length
+    ? artworkGroup.displayImages
     : artworkGroup?.thumbnail ? [artworkGroup.thumbnail] : [];
+}
+function warmArtworkNeighbors() {
+  const sources = artworkSources();
+  const neighbors = new Set(sources.length > 1
+    ? [sources[(artworkIndex + 1) % sources.length], sources[(artworkIndex + sources.length - 1) % sources.length]]
+    : []);
+  for (const source of warmArtworkImages.keys()) {
+    if (!neighbors.has(source)) warmArtworkImages.delete(source);
+  }
+  for (const source of neighbors) {
+    if (warmArtworkImages.has(source)) continue;
+    const image = new Image();
+    image.src = source;
+    warmArtworkImages.set(source, image);
+    // This only warms decoding; failed neighbors never replace the selected image.
+    image.decode().catch(() => { warmArtworkImages.delete(source); });
+  }
+}
+artworkImage.addEventListener("load", warmArtworkNeighbors);
+function showArtwork(index) {
+  const sources = artworkSources();
   artwork.hidden = !sources.length;
   if (!sources.length) return;
 
@@ -536,6 +565,8 @@ function showArtwork(index) {
   byId("music-artwork-label").textContent = artworkGroup.name + " · 角色画册";
   byId("music-artwork-position").textContent = (artworkIndex + 1) + " / " + sources.length;
   artworkPrevious.disabled = artworkNext.disabled = sources.length < 2;
+  // Let the selected image finish first so adjacent downloads cannot delay it.
+  if (artworkImage.complete && artworkImage.naturalWidth) warmArtworkNeighbors();
 }
 function entriesForSeries(series) {
   const playlists = new Set(series.groups.map(id => {
@@ -607,7 +638,7 @@ function selectMusicSeries(series, role = series.groups[0], initialize = false) 
       const image = document.createElement("img");
       image.alt = "";
       image.decoding = "async";
-      image.src = group.images?.[0] || group.thumbnail;
+      image.src = group.thumbnail;
       control.append(image, make("span", group.name));
       control.addEventListener("click", () => showMusicGroup(id));
       musicGroupButtons.set(id, control);
@@ -654,7 +685,7 @@ function setTrack(index, autoplay = false) {
   byId("track-artist").textContent = track.artist || "";
   const sourceRole = track.url.split("/").at(-2);
   const sourceGroup = musicGroups.get(sourceRole) || artworkGroup;
-  byId("transport-image").src = sourceGroup.images?.[0] || sourceGroup.thumbnail;
+  byId("transport-image").src = sourceGroup.displayImages?.[0] || sourceGroup.thumbnail;
   audio.sakuraTrack = track;
   audio.sakuraOnline = false;
   audio.removeAttribute("crossorigin");
