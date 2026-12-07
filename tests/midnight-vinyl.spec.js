@@ -230,4 +230,58 @@ test.describe("Midnight Vinyl Gallery 全站验收", () => {
       }
     }
   });
+
+  test("默认开启播放时每 3 秒自动渐变切换角色图片并双向同步开关", async ({ page }) => {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await page.goto("/", { waitUntil: "networkidle" });
+
+    const studioToggle = page.locator("#music-artwork-autorotate");
+    const heroToggle = page.locator("#hero-artwork-autorotate");
+    await expect(studioToggle).toBeVisible();
+    await expect(heroToggle).toBeVisible();
+    await expect(studioToggle).toBeChecked();
+    await expect(heroToggle).toBeChecked();
+
+    await page.locator(".music-series-button", { hasText: "Re:从零开始的异世界生活" }).click();
+    await page.locator("#music-groups .music-group-card", { hasText: "爱蜜莉雅" }).click();
+    await expect(page.locator("#music-artwork-position")).toHaveText("1 / 3");
+
+    // 暂停状态下等待超过 3s 不会自动切图
+    await page.waitForTimeout(3300);
+    await expect(page.locator("#music-artwork-position")).toHaveText("1 / 3");
+
+    // 手动切图触发渐变过渡层并在完成后清理
+    await page.locator("#music-artwork-next").click();
+    await expect(page.locator("#music-artwork-position")).toHaveText("2 / 3");
+    await expect(page.locator("#music-artwork")).toHaveAttribute("data-transitioning", "true");
+    await expect(page.locator("#music-artwork .artwork-crossfade-layer")).toHaveCount(0, { timeout: 2000 });
+    await expect(page.locator("#hero-sleeve .artwork-crossfade-layer")).toHaveCount(0, { timeout: 2000 });
+
+    // 开始播放音乐后 1.5s 内尚未切换，~3s 后自动渐变切换到下一张并同步 Hero 封面
+    const beforeHeroSrc = await page.locator("#hero-cover-img").getAttribute("src");
+    await page.locator("#track-play").click();
+    await expect(page.locator("#hero-vinyl-card")).toHaveAttribute("data-playing", "true");
+
+    await page.waitForTimeout(1500);
+    await expect(page.locator("#music-artwork-position")).toHaveText("2 / 3");
+
+    await expect(page.locator("#music-artwork-position")).toHaveText("3 / 3", { timeout: 2600 });
+    const afterHeroSrc = await page.locator("#hero-cover-img").getAttribute("src");
+    expect(afterHeroSrc).not.toBe(beforeHeroSrc);
+    await expect(page.locator("#music-artwork .artwork-crossfade-layer")).toHaveCount(0, { timeout: 2000 });
+
+    // 取消勾选听音室开关后，Hero 开关同步取消且播放中不再自动切图
+    await studioToggle.uncheck();
+    await expect(heroToggle).not.toBeChecked();
+    await page.waitForTimeout(3400);
+    await expect(page.locator("#music-artwork-position")).toHaveText("3 / 3");
+
+    // 重新勾选 Hero 开关同步恢复，但暂停音乐后不再自动切图
+    await heroToggle.check();
+    await expect(studioToggle).toBeChecked();
+    await page.locator("#track-play").click();
+    await expect(page.locator("#hero-vinyl-card")).toHaveAttribute("data-playing", "false");
+    await page.waitForTimeout(3400);
+    await expect(page.locator("#music-artwork-position")).toHaveText("3 / 3");
+  });
 });

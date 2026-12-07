@@ -189,6 +189,8 @@ addEventListener("hashchange", followLegacyAnchor);
 followLegacyAnchor();
 
 // ==================== PhotoSwipe 5 高清看图灯箱 ====================
+let lightboxOpen = false;
+
 function measureImage(src) {
   return new Promise(resolve => {
     const img = new Image();
@@ -223,11 +225,13 @@ async function openLightbox(items, startIndex = 0) {
     wheelToZoom: true,
   });
 
-  if (restoreDialog) {
-    pswp.on("destroy", () => {
-      if (!projectDialog.open) projectDialog.showModal();
-    });
-  }
+  lightboxOpen = true;
+  syncArtworkAutorotate();
+  pswp.on("destroy", () => {
+    lightboxOpen = false;
+    syncArtworkAutorotate();
+    if (restoreDialog && !projectDialog.open) projectDialog.showModal();
+  });
   pswp.init();
 }
 
@@ -461,6 +465,9 @@ const seriesList = byId("music-series");
 const groupList = byId("music-groups");
 const artwork = byId("music-artwork");
 const artworkImage = byId("music-artwork-image");
+const heroSleeve = byId("hero-sleeve");
+const heroCoverImage = byId("hero-cover-img");
+const artworkAutorotateInputs = [...document.querySelectorAll("[data-artwork-autorotate]")];
 const artworkPrevious = byId("music-artwork-prev");
 const artworkNext = byId("music-artwork-next");
 const seek = byId("track-progress");
@@ -516,6 +523,14 @@ let tracks = [];
 let artworkGroup = null;
 let artworkIndex = 0;
 const warmArtworkImages = new Map();
+const crossfadeStates = new WeakMap();
+const artworkAutorotateStorageKey = "sakura-artwork-autorotate";
+const ARTWORK_AUTOROTATE_MS = 3000;
+let artworkAutorotateTimer = 0;
+let artworkAutorotateEnabled = true;
+try {
+  if (localStorage.getItem(artworkAutorotateStorageKey) === "false") artworkAutorotateEnabled = false;
+} catch {}
 let trackIndex = 0;
 let trackVersion = 0;
 let streamRequest = null;
@@ -682,6 +697,7 @@ function redrawSpectrum() {
 function updateSpectrumTheme() {
   refreshSpectrumInk();
   redrawSpectrum();
+  syncArtworkAutorotate();
 }
 
 new ResizeObserver(() => {
@@ -699,11 +715,15 @@ new ResizeObserver(() => {
 new IntersectionObserver(entries => {
   spectrumVisible = entries.at(-1).isIntersecting;
   redrawSpectrum();
+  syncArtworkAutorotate();
 }).observe(spectrum);
 
 addEventListener("sakura:motion-change", updateSpectrumTheme);
 addEventListener("sakura:theme-change", updateSpectrumTheme);
-document.addEventListener("visibilitychange", redrawSpectrum);
+document.addEventListener("visibilitychange", () => {
+  redrawSpectrum();
+  syncArtworkAutorotate();
+});
 
 function createMotionSpectrum(source) {
   if (!spectrumCtx || typeof window.AudioMotionAnalyzer !== "function") return;
@@ -848,21 +868,147 @@ function warmArtworkNeighbors() {
 }
 artworkImage.addEventListener("load", warmArtworkNeighbors);
 
-function showArtwork(index) {
+function syncArtworkAutorotateInputs() {
+  for (const input of artworkAutorotateInputs) {
+    input.checked = artworkAutorotateEnabled;
+  }
+}
+
+function canAutorotateArtwork() {
+  return (
+    artworkAutorotateEnabled &&
+    !audio.paused &&
+    !audio.ended &&
+    !document.hidden &&
+    !lightboxOpen &&
+    artworkSources().length >= 2
+  );
+}
+
+function syncArtworkAutorotate() {
+  clearTimeout(artworkAutorotateTimer);
+  artworkAutorotateTimer = 0;
+  if (!canAutorotateArtwork()) return;
+  artworkAutorotateTimer = setTimeout(() => {
+    artworkAutorotateTimer = 0;
+    if (!canAutorotateArtwork()) return;
+    showArtwork(artworkIndex + 1, { animate: true });
+  }, ARTWORK_AUTOROTATE_MS);
+}
+
+function setArtworkAutorotate(enabled, { announceChange = false } = {}) {
+  artworkAutorotateEnabled = Boolean(enabled);
+  syncArtworkAutorotateInputs();
+  try {
+    localStorage.setItem(artworkAutorotateStorageKey, String(artworkAutorotateEnabled));
+  } catch {}
+  syncArtworkAutorotate();
+  if (announceChange) {
+    announce(artworkAutorotateEnabled ? "已开启：播放时每 3 秒自动渐变切换角色图片" : "已关闭自动切换角色图片");
+  }
+}
+
+syncArtworkAutorotateInputs();
+for (const input of artworkAutorotateInputs) {
+  input.addEventListener("change", () => setArtworkAutorotate(input.checked, { announceChange: true }));
+}
+
+async function crossfadeStageImage(container, img, nextSrc, altText, { animate = true, backdropVar } = {}) {
+  if (!container || !img || !nextSrc) return;
+  let state = crossfadeStates.get(container);
+  if (!state) {
+    state = { token: 0, activeAnimations: [] };
+    crossfadeStates.set(container, state);
+  }
+  const token = ++state.token;
+  for (const anim of state.activeAnimations) anim.cancel();
+  state.activeAnimations = [];
+  for (const layer of container.querySelectorAll(".artwork-crossfade-layer")) layer.remove();
+
+  const previousSrc = img.dataset.currentSrc || "";
+  img.dataset.currentSrc = nextSrc;
+  img.alt = altText;
+  if (backdropVar) {
+    const fullUrl = new URL(nextSrc, document.baseURI).href;
+    container.style.setProperty(backdropVar, `url(${JSON.stringify(fullUrl)})`);
+  }
+
+  if (!animate || reduced() || !previousSrc || previousSrc === nextSrc || typeof img.animate !== "function") {
+    img.style.opacity = "";
+    img.src = nextSrc;
+    delete container.dataset.transitioning;
+    return;
+  }
+
+  const ghost = document.createElement("img");
+  ghost.className = "artwork-crossfade-layer";
+  ghost.alt = "";
+  ghost.setAttribute("aria-hidden", "true");
+  ghost.decoding = "async";
+  ghost.src = previousSrc;
+  container.insertBefore(ghost, img);
+
+  img.style.opacity = "0";
+  img.src = nextSrc;
+
+  if (!(img.complete && img.naturalWidth)) {
+    await img.decode().catch(() => {});
+  }
+  if (state.token !== token) return;
+  if (reduced()) {
+    ghost.remove();
+    img.style.opacity = "";
+    delete container.dataset.transitioning;
+    return;
+  }
+
+  container.dataset.transitioning = "true";
+  const timing = { duration: 680, easing: "cubic-bezier(0.4, 0, 0.2, 1)", fill: "forwards" };
+  const outAnim = ghost.animate(
+    [{ opacity: 1, transform: "scale(1)" }, { opacity: 0, transform: "scale(1.018)" }],
+    timing
+  );
+  const inAnim = img.animate(
+    [{ opacity: 0, transform: "scale(1.012)" }, { opacity: 1, transform: "scale(1)" }],
+    timing
+  );
+  state.activeAnimations = [outAnim, inAnim];
+
+  try {
+    await inAnim.finished;
+  } catch {
+    return;
+  }
+  if (state.token !== token) return;
+  img.style.opacity = "";
+  outAnim.cancel();
+  inAnim.cancel();
+  ghost.remove();
+  delete container.dataset.transitioning;
+  state.activeAnimations = [];
+}
+
+function showArtwork(index, { animate = true } = {}) {
   const sources = artworkSources();
   artwork.hidden = !sources.length;
-  if (!sources.length) return;
+  if (!sources.length) {
+    syncArtworkAutorotate();
+    return;
+  }
 
   artworkIndex = (index + sources.length) % sources.length;
   const source = sources[artworkIndex];
-  artworkImage.src = source;
-  artworkImage.alt = `${artworkGroup.name} · 图片 ${artworkIndex + 1}`;
-  const fullUrl = new URL(source, document.baseURI).href;
-  artwork.style.setProperty("--music-artwork-url", `url(${JSON.stringify(fullUrl)})`);
+  const altText = `${artworkGroup.name} · 图片 ${artworkIndex + 1}`;
+  crossfadeStageImage(artwork, artworkImage, source, altText, {
+    animate,
+    backdropVar: "--music-artwork-url",
+  });
 
   // 同步更新首屏黑胶封面与全站氛围主色
-  byId("hero-cover-img").src = source;
-  byId("hero-sleeve").style.setProperty("--hero-cover-url", `url(${JSON.stringify(fullUrl)})`);
+  crossfadeStageImage(heroSleeve, heroCoverImage, source, `${artworkGroup.name} · 当前角色画册`, {
+    animate,
+    backdropVar: "--hero-cover-url",
+  });
   window.sakuraAmbient?.updateFromArtwork(source);
 
   byId("music-artwork-label").textContent = `${artworkGroup.name} · 角色画册`;
@@ -872,6 +1018,7 @@ function showArtwork(index) {
   byId("music-artwork-position").hidden = single;
 
   if (artworkImage.complete && artworkImage.naturalWidth) warmArtworkNeighbors();
+  syncArtworkAutorotate();
 }
 
 function zoomCurrentArtwork() {
@@ -948,11 +1095,11 @@ function renderPlaylist() {
       : "画册浏览与播放独立 · 点击歌曲开始播放。";
 }
 
-function showMusicGroup(id) {
+function showMusicGroup(id, { animate = true } = {}) {
   const group = musicGroups.get(id);
   if (!group || artworkGroup === group) return;
   artworkGroup = group;
-  showArtwork(0);
+  showArtwork(0, { animate });
   byId("music-breadcrumb").textContent = `ANIME AUDIO / ${selectedSeries.name} / ${group.name}`;
   byId("hero-series-pill").textContent = `${selectedSeries.name} · ${group.name}`;
   for (const [key, control] of musicGroupButtons) {
@@ -989,7 +1136,7 @@ function selectMusicSeries(series, role = series.groups[0], initialize = false) 
     }
   }
 
-  showMusicGroup(role);
+  showMusicGroup(role, { animate: !initialize });
   if (initialize || !seriesEntries.some(({ index }) => index === trackIndex)) {
     const first = seriesEntries.find(({ track }) => track.url);
     if (first) setTrack(first.index, !initialize && !audio.paused);
@@ -1097,6 +1244,7 @@ function updatePlayback() {
     navigator.mediaSession.playbackState = playing ? "playing" : "paused";
   }
   redrawSpectrum();
+  syncArtworkAutorotate();
 }
 
 for (const event of ["loadedmetadata", "timeupdate", "durationchange", "emptied"]) {
@@ -1175,8 +1323,8 @@ volumeInput.addEventListener("input", () => {
   byId("track-volume-label").textContent = volumeInput.value + "%";
 });
 
-artworkPrevious.addEventListener("click", () => showArtwork(artworkIndex - 1));
-artworkNext.addEventListener("click", () => showArtwork(artworkIndex + 1));
+artworkPrevious.addEventListener("click", () => showArtwork(artworkIndex - 1, { animate: true }));
+artworkNext.addEventListener("click", () => showArtwork(artworkIndex + 1, { animate: true }));
 
 musicSearch.addEventListener("input", renderSeries);
 musicSearchClear.addEventListener("click", () => {
@@ -1426,10 +1574,10 @@ document.addEventListener("keydown", event => {
     event.preventDefault();
     togglePlay();
   } else if (event.key === "ArrowLeft" && !active?.matches("input[type='range']")) {
-    if (active?.closest(".studio-stage")) showArtwork(artworkIndex - 1);
+    if (active?.closest(".studio-stage")) showArtwork(artworkIndex - 1, { animate: true });
     else if (Number.isFinite(audio.duration)) audio.currentTime = Math.max(0, audio.currentTime - 5);
   } else if (event.key === "ArrowRight" && !active?.matches("input[type='range']")) {
-    if (active?.closest(".studio-stage")) showArtwork(artworkIndex + 1);
+    if (active?.closest(".studio-stage")) showArtwork(artworkIndex + 1, { animate: true });
     else if (Number.isFinite(audio.duration)) audio.currentTime = Math.min(audio.duration, audio.currentTime + 5);
   }
 });

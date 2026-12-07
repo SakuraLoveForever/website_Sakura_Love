@@ -115,7 +115,13 @@
       <aside id="hero-vinyl-card" class="hero-vinyl-card" data-playing="false" aria-label="即时黑胶唱片台">
         <div class="vinyl-card-top">
           <span id="hero-series-pill" class="vinyl-series-pill">正在载入音轨</span>
-          <a class="mono-label" href="#music">听音室 ↗</a>
+          <div class="vinyl-card-actions">
+            <label class="artwork-autorotate-toggle artwork-autorotate-toggle--compact" title="播放音乐时每 3 秒自动渐变切换角色图片">
+              <input id="hero-artwork-autorotate" type="checkbox" data-artwork-autorotate checked>
+              <span>自动切图</span>
+            </label>
+            <a class="mono-label" href="#music">听音室 ↗</a>
+          </div>
         </div>
         <div class="vinyl-stage">
           <div id="hero-sleeve" class="vinyl-sleeve-wrap">
@@ -279,6 +285,10 @@
               <div class="music-artwork-overlay">
                 <span id="music-artwork-label" class="music-artwork-label"></span>
                 <div class="music-artwork-nav" role="group" aria-label="画册浏览控制">
+                  <label class="artwork-autorotate-toggle" title="播放音乐时每 3 秒自动渐变切换当前角色图片">
+                    <input id="music-artwork-autorotate" type="checkbox" data-artwork-autorotate checked>
+                    <span>自动切图</span>
+                  </label>
                   <button id="music-artwork-zoom" class="icon-btn" type="button" aria-label="高清放大画册" title="高清放大">
                     <i data-lucide="zoom-in" aria-hidden="true"></i>
                   </button>

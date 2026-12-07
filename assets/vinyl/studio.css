@@ -312,7 +312,9 @@
     transition: background-image var(--dur-theme) ease;
   }
 
-  .music-artwork > img {
+  .music-artwork > #music-artwork-image {
+    position: relative;
+    z-index: 2;
     width: 100%;
     height: 100%;
     min-width: 0;
@@ -321,9 +323,20 @@
     cursor: zoom-in;
   }
 
+  .music-artwork > .artwork-crossfade-layer {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+  }
+
   .music-artwork-heading {
     position: absolute;
     inset: 0 0 auto 0;
+    z-index: 3;
     padding: 20px 24px 44px;
     background: linear-gradient(180deg, rgb(10 10 14 / .82), rgb(10 10 14 / .36) 66%, transparent);
     pointer-events: none;
@@ -345,6 +358,7 @@
   .music-artwork-overlay {
     position: absolute;
     inset: auto 0 0 0;
+    z-index: 3;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -355,6 +369,10 @@
   }
 
   .music-artwork-label {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
     font-size: 13px;
     font-weight: 600;
     color: #fff;
@@ -365,7 +383,59 @@
     display: flex;
     align-items: center;
     gap: 8px;
+    flex: none;
     pointer-events: auto;
+  }
+
+  .artwork-autorotate-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 34px;
+    padding: 0 11px;
+    border: 1px solid rgb(255 255 255 / .22);
+    border-radius: var(--radius-pill);
+    background: rgb(14 14 20 / .78);
+    backdrop-filter: blur(10px);
+    color: #f4f2ee;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    cursor: pointer;
+    user-select: none;
+    transition: border-color var(--dur-fast), background var(--dur-fast), color var(--dur-fast);
+  }
+
+  .artwork-autorotate-toggle:hover {
+    border-color: rgb(255 255 255 / .38);
+  }
+
+  .artwork-autorotate-toggle:has(input:checked) {
+    border-color: rgb(var(--accent-rgb) / .48);
+    background: rgb(var(--accent-rgb) / .16);
+  }
+
+  .artwork-autorotate-toggle input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    margin: 0;
+    accent-color: var(--accent);
+    cursor: pointer;
+  }
+
+  .artwork-autorotate-toggle--compact {
+    height: 26px;
+    padding: 0 9px;
+    font-size: 11px;
+    background: rgb(255 255 255 / .04);
+    border-color: var(--line);
+    color: var(--muted);
+  }
+
+  .artwork-autorotate-toggle--compact:has(input:checked) {
+    color: var(--ink);
+    border-color: rgb(var(--accent-rgb) / .4);
+    background: rgb(var(--accent-rgb) / .12);
   }
 
   .music-artwork-nav .icon-btn,
@@ -382,6 +452,17 @@
     text-align: center;
     font: 12px/1 var(--font-mono);
     color: #f4f2ee;
+  }
+
+  @media (max-width: 1120px) {
+    .music-artwork-overlay {
+      padding: 28px 14px 12px;
+      gap: 8px;
+    }
+
+    .music-artwork-nav {
+      gap: 6px;
+    }
   }
 
   /* 右栏：逐字歌词 + 实时频谱 */
