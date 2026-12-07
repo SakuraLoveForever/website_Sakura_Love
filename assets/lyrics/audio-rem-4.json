@@ -1,0 +1,22 @@
+{
+  "id": "audio-rem-4",
+  "group": "rezero",
+  "title": "Wishing",
+  "artist": "レム (CV: 水瀬いのり)",
+  "audio": "assets/music/rem/4.mp3",
+  "neteaseId": null,
+  "duration": 311.249688,
+  "lyric": "朝になったら 二人 目を合わせて\nたわいないこと 少し話したいな\n晴れた午後は そっと手をつないで\n穏やかな街を 少し歩いてみたり\n\nそんな想像さえ 愛おしくて\nいつまでも同じ時間を\n一緒に過ごしていたくて\n\nだって 朝も夜も\n伝えたいこと たくさんあって\n今日も明日も\n好きだなんて 言えたら\n\n夜になったら 星の見える場所で\n眠りにつくまで ずっと寄り添っていたいな\n\n触れられる距離が 愛おしくて\nその声を その体温を\nもっと感じていたくて\n\nだって 何度も何度も\n名前を呼んでも まだ足りなくて\n今日も明日も\nそう二人で いれたら\n\n切ないときは 綺麗な花を飾りましょう\n悲しいときは 楽しい話をしましょう\n\n髪に 頬に ただ触ってくれるだけで uh\n暗い心も 瞬間 明るくなるんだって\n朝も夜も\n叶えたいこと こんなにあって\n今日も明日も\n幸せだと 言えたら いいのに",
+  "synced": false,
+  "instrumental": false,
+  "source": "lrclib-plain",
+  "sourceUrl": "https://lrclib.net/api/get/9510562",
+  "match": {
+    "title": "Wishing",
+    "artist": "水瀬いのり",
+    "album": "Stay Alive",
+    "duration": 311.249688,
+    "delta": 0
+  },
+  "fetchedAt": "2026-12-08"
+}

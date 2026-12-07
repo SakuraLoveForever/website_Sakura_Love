@@ -5,35 +5,51 @@ window.sakuraEditorialData = {
       "name": "MacroFlowStudio",
       "category": "tools",
       "tag": "自动化工具",
-      "description": "键鼠宏录制与工作流编排，支持图像定位和离线 OCR。",
+      "description": "键鼠宏录制、工作流编排与生死狙击后台骚操作科技，支持后台状态读取、自动寻路、图像定位与离线 OCR。",
       "url": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases",
       "covers": [
         {
-          "url": "assets/projects/editorial/macroflow-scripts.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/scripts.png"
+          "url": "assets/projects/editorial/macroflow-workflows.png",
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/main/screenshots/workflows.png",
+          "label": "工作流编排"
         },
         {
-          "url": "assets/projects/editorial/macroflow-workflows.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/workflows.png"
+          "url": "assets/projects/editorial/macroflow-background.png",
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/main/docs/flows/background-capabilities.png",
+          "label": "生死狙击后台能力与自动寻路"
+        },
+        {
+          "url": "assets/projects/editorial/macroflow-scripts.png",
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/main/screenshots/scripts.png",
+          "label": "脚本编辑"
+        },
+        {
+          "url": "assets/projects/editorial/macroflow-modular.png",
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/main/docs/flows/modular-scripting.png",
+          "label": "模块化脚本与识图 OCR"
         },
         {
           "url": "assets/projects/editorial/macroflow-modules.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/modules.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/main/screenshots/modules.png",
+          "label": "模块管理"
         },
         {
           "url": "assets/projects/editorial/macroflow-plugins.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/plugins.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/main/screenshots/plugins.png",
+          "label": "插件扩展"
         },
         {
           "url": "assets/projects/editorial/macroflow-logs.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/logs.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/main/screenshots/logs.png",
+          "label": "运行日志"
         },
         {
           "url": "assets/projects/editorial/macroflow-settings.png",
-          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/b6c794c1f57b6b7e3a25a4299de67324460873b6/screenshots/settings.png"
+          "source": "https://github.com/SakuraLoveForever/MacroFlowStudio-Releases/blob/main/screenshots/settings.png",
+          "label": "系统设置"
         }
       ],
-      "cover": "assets/projects/editorial/macroflow-scripts.png"
+      "cover": "assets/projects/editorial/macroflow-workflows.png"
     },
     {
       "id": "02",
@@ -42,13 +58,7 @@ window.sakuraEditorialData = {
       "tag": "Web 站点",
       "description": "记录阅读与长夜随记，支持目录导航和夜间模式。",
       "url": "https://sakuraloveforever.github.io/Life-Insights/",
-      "covers": [
-        {
-          "url": "assets/projects/editorial/life-insights.webp",
-          "source": "https://sakuraloveforever.github.io/Life-Insights/",
-          "label": "网站实拍截图"
-        }
-      ]
+      "covers": []
     },
     {
       "id": "03",
@@ -60,11 +70,13 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/soul-quotes.png",
-          "source": "https://github.com/SakuraLoveForever/soul_quotes_archive/blob/1d5655cc057312151ea7ea200d8e020a5c85802e/assets/preview.png"
+          "source": "https://github.com/SakuraLoveForever/soul_quotes_archive/blob/main/assets/preview.png",
+          "label": "蕾姆深蓝主题主页"
         },
         {
           "url": "assets/projects/editorial/soul-quotes-detail.png",
-          "source": "https://github.com/SakuraLoveForever/soul_quotes_archive/blob/1d5655cc057312151ea7ea200d8e020a5c85802e/assets/preview-detail.png"
+          "source": "https://github.com/SakuraLoveForever/soul_quotes_archive/blob/main/assets/preview-detail.png",
+          "label": "语录详情页"
         }
       ]
     },
@@ -77,8 +89,24 @@ window.sakuraEditorialData = {
       "url": "https://github.com/SakuraLoveForever/kindle_notes_exporter",
       "covers": [
         {
-          "url": "assets/projects/editorial/kindle-notes.png",
-          "source": "https://github.com/SakuraLoveForever/kindle_notes_exporter/blob/3768064b0811462ea3fbce1c6eb0e0804f153728/docs/images/kindle-preview.png"
+          "url": "assets/projects/editorial/kindle-workspace-demo.png",
+          "source": "https://github.com/SakuraLoveForever/kindle_notes_exporter/blob/main/docs/images/workspace-demo.png",
+          "label": "拾页示例笔记库"
+        },
+        {
+          "url": "assets/projects/editorial/kindle-workspace-dark.png",
+          "source": "https://github.com/SakuraLoveForever/kindle_notes_exporter/blob/main/docs/images/workspace-dark.png",
+          "label": "暗色工作台"
+        },
+        {
+          "url": "assets/projects/editorial/kindle-workspace-library.png",
+          "source": "https://github.com/SakuraLoveForever/kindle_notes_exporter/blob/main/docs/images/workspace-library.png",
+          "label": "书库浏览"
+        },
+        {
+          "url": "assets/projects/editorial/kindle-workspace-reader.png",
+          "source": "https://github.com/SakuraLoveForever/kindle_notes_exporter/blob/main/docs/images/workspace-reader.png",
+          "label": "笔记阅读器"
         }
       ]
     },
@@ -92,15 +120,23 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/pc-guardian-startup.png",
-          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/73d2db711e01636989df061363ed20102fe0204d/docs/images/startup-page.png"
+          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/main/docs/images/startup-page.png",
+          "label": "启动项管理页"
         },
         {
           "url": "assets/projects/editorial/pc-guardian-power.png",
-          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/73d2db711e01636989df061363ed20102fe0204d/docs/images/power-page.png"
+          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/main/docs/images/power-page.png",
+          "label": "定时电源计划页"
         },
         {
           "url": "assets/projects/editorial/pc-guardian-settings.png",
-          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/73d2db711e01636989df061363ed20102fe0204d/docs/images/settings-page.png"
+          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/main/docs/images/settings-page.png",
+          "label": "设置页"
+        },
+        {
+          "url": "assets/projects/editorial/pc-guardian-rem.png",
+          "source": "https://github.com/SakuraLoveForever/PC_System_Auto_Scripts/blob/main/docs/images/rem-art-preview.png",
+          "label": "蕾姆主题预览"
         }
       ]
     },
@@ -113,12 +149,14 @@ window.sakuraEditorialData = {
       "url": "https://github.com/SakuraLoveForever/FileGo",
       "covers": [
         {
-          "url": "assets/projects/editorial/filego.png",
-          "source": "https://github.com/SakuraLoveForever/FileGo/blob/2237a2390e3ec55713addb07b517b903bbe39b37/screenshots/main-window.png"
+          "url": "assets/projects/editorial/filego-main-dark.png",
+          "source": "https://github.com/SakuraLoveForever/FileGo/blob/main/screenshots/main-window-dark.png",
+          "label": "深色主窗口"
         },
         {
-          "url": "assets/projects/editorial/filego-task-dialog.png",
-          "source": "https://github.com/SakuraLoveForever/FileGo/blob/2237a2390e3ec55713addb07b517b903bbe39b37/screenshots/task-dialog.png"
+          "url": "assets/projects/editorial/filego-task-dark.png",
+          "source": "https://github.com/SakuraLoveForever/FileGo/blob/main/screenshots/task-dialog-dark.png",
+          "label": "深色任务编辑窗口"
         }
       ]
     },
@@ -132,7 +170,8 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/appcounter.png",
-          "source": "https://github.com/SakuraLoveForever/AppCounter/blob/92733421dae3a2fe89dad604140659b64a31d6f0/screenshots/app-screenshot.png"
+          "source": "https://github.com/SakuraLoveForever/AppCounter/blob/master/screenshots/app-screenshot.png",
+          "label": "主界面截图"
         }
       ]
     },
@@ -146,7 +185,8 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/youtube-unlike.png",
-          "source": "https://github.com/SakuraLoveForever/youtube_unlike_delete_script/blob/f6ff27cf933eccdc3c1aedad1368ae6c4f952638/docs/images/youtube-unlike-preview.png"
+          "source": "https://github.com/SakuraLoveForever/youtube_unlike_delete_script/blob/main/docs/images/youtube-unlike-preview.png",
+          "label": "慢速与快速清理控制台"
         }
       ]
     },
@@ -160,23 +200,28 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/autoclean.png",
-          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-preview.png"
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/master/docs/images/autoclean-preview.png",
+          "label": "磁盘清理页"
         },
         {
           "url": "assets/projects/editorial/autoclean-logs.png",
-          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-logs.png"
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/master/docs/images/autoclean-logs.png",
+          "label": "运行日志页"
         },
         {
           "url": "assets/projects/editorial/autoclean-app-cache.png",
-          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-app-cache.png"
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/master/docs/images/autoclean-app-cache.png",
+          "label": "应用缓存页"
         },
         {
           "url": "assets/projects/editorial/autoclean-rammap.png",
-          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-rammap.png"
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/master/docs/images/autoclean-rammap.png",
+          "label": "RAMMap 内存清理页"
         },
         {
           "url": "assets/projects/editorial/autoclean-settings.png",
-          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/1859c12730c963993fad9bb2bcfe9bf885235d81/docs/images/autoclean-settings.png"
+          "source": "https://github.com/SakuraLoveForever/auto_clean/blob/master/docs/images/autoclean-settings.png",
+          "label": "设置页"
         }
       ]
     },
@@ -190,11 +235,13 @@ window.sakuraEditorialData = {
       "covers": [
         {
           "url": "assets/projects/editorial/anime.png",
-          "source": "https://github.com/SakuraLoveForever/Anime/blob/e821195bdf7c748a900a13d86645fd5918338a49/pic/1.png"
+          "source": "https://github.com/SakuraLoveForever/Anime/blob/main/pic/1.png",
+          "label": "主界面预览"
         },
         {
           "url": "assets/projects/editorial/anime-readme.png",
-          "source": "https://github.com/user-attachments/assets/ee20b1fb-3088-4193-ad52-da9d974d7311"
+          "source": "https://github.com/SakuraLoveForever/Anime#readme",
+          "label": "README 实拍预览"
         }
       ]
     }
@@ -235,6 +282,24 @@ window.sakuraEditorialData = {
       "neteaseId": "543988784",
       "duration": 250.41,
       "onlineDuration": 249.753
+    },
+    {
+      "title": "真夏のセツナ",
+      "artist": "XX:me",
+      "url": "assets/music/02/5.mp3",
+      "group": "02",
+      "neteaseId": "547973234",
+      "duration": 223.242,
+      "onlineDuration": 223.242
+    },
+    {
+      "title": "ひとり",
+      "artist": "戸松遥",
+      "url": "assets/music/02/6.mp3",
+      "group": "02",
+      "neteaseId": "862098473",
+      "duration": 241.813,
+      "onlineDuration": 241.813
     },
     {
       "title": "Skyreach",
@@ -291,6 +356,24 @@ window.sakuraEditorialData = {
       "onlineDuration": 267.84
     },
     {
+      "title": "未完成ストライド",
+      "artist": "こだまさおり",
+      "url": "assets/music/chitanda/3.mp3",
+      "group": "chitanda",
+      "neteaseId": "608129",
+      "duration": 266.161,
+      "onlineDuration": 266.16
+    },
+    {
+      "title": "君にまつわるミステリー",
+      "artist": "佐藤聡美, 茅野愛衣",
+      "url": "assets/music/chitanda/4.mp3",
+      "group": "chitanda",
+      "neteaseId": "28457250",
+      "duration": 256.733,
+      "onlineDuration": 256.733
+    },
+    {
       "title": "DEAREST DROP",
       "artist": "田所あずさ",
       "url": "assets/music/chtholly/1.mp3",
@@ -300,6 +383,15 @@ window.sakuraEditorialData = {
       "onlineDuration": 304.026
     },
     {
+      "title": "フロム",
+      "artist": "TRUE",
+      "url": "assets/music/chtholly/2.mp3",
+      "group": "chtholly",
+      "neteaseId": "2668592476",
+      "duration": 253.967,
+      "onlineDuration": 253.966
+    },
+    {
       "title": "リテラチュア（《魔女之旅》OP）",
       "artist": "凉悦Suzuya",
       "url": "assets/music/elaina/1.mp3",
@@ -307,6 +399,15 @@ window.sakuraEditorialData = {
       "neteaseId": "1938041211",
       "duration": 238.054,
       "onlineDuration": 238
+    },
+    {
+      "title": "灰色のサーガ",
+      "artist": "ChouCho",
+      "url": "assets/music/elaina/2.mp3",
+      "group": "elaina",
+      "neteaseId": "3448123970",
+      "duration": 210.867,
+      "onlineDuration": 210.866
     },
     {
       "title": "最后的旅行 - 记《龙族》绘梨衣（日语版）",
@@ -327,6 +428,15 @@ window.sakuraEditorialData = {
       "onlineDuration": 177.802
     },
     {
+      "title": "永昼",
+      "artist": "马里奥（Mario）",
+      "url": "assets/music/eriyi/3.mp3",
+      "group": "eriyi",
+      "neteaseId": "1294899568",
+      "duration": 226.44,
+      "onlineDuration": 226.44
+    },
+    {
       "title": "星降る海",
       "artist": "Aqu3ra, 早見沙織",
       "url": "assets/music/iroha/1.mp3",
@@ -336,6 +446,24 @@ window.sakuraEditorialData = {
       "onlineDuration": 253.441
     },
     {
+      "title": "ray (超かぐや姫！ Version)",
+      "artist": "かぐや(cv.夏吉ゆうこ), 月見ヤチヨ(cv.早見沙織)",
+      "url": "assets/music/iroha/2.mp3",
+      "group": "iroha",
+      "neteaseId": "3340114786",
+      "duration": 301.617,
+      "onlineDuration": 301.62
+    },
+    {
+      "title": "ワールドイズマイン (かぐや&月見ヤチヨ ver.) [CPK! Remix]",
+      "artist": "ryo (supercell), 夏吉ゆうこ, 早見沙織",
+      "url": "assets/music/iroha/3.mp3",
+      "group": "iroha",
+      "neteaseId": "3340105621",
+      "duration": 226,
+      "onlineDuration": 226
+    },
+    {
       "title": "X.U.",
       "artist": "SawanoHiroyuki[nZk], R!N, Gemie",
       "url": "assets/music/krul/1.mp3",
@@ -343,6 +471,24 @@ window.sakuraEditorialData = {
       "neteaseId": "32102071",
       "duration": 283.92,
       "onlineDuration": 283.858
+    },
+    {
+      "title": "108",
+      "artist": "mpi, 小林未郁",
+      "url": "assets/music/krul/2.mp3",
+      "group": "krul",
+      "neteaseId": "33252555",
+      "duration": 257.813,
+      "onlineDuration": 257.81
+    },
+    {
+      "title": "scaPEGoat (TV size)",
+      "artist": "SawanoHiroyuki[nZk]:Yosh",
+      "url": "assets/music/krul/3.mp3",
+      "group": "krul",
+      "neteaseId": "33252558",
+      "duration": 92.893,
+      "onlineDuration": 92.89
     },
     {
       "title": "比翼の羽根",
@@ -370,6 +516,15 @@ window.sakuraEditorialData = {
       "neteaseId": "477913",
       "duration": 211.2,
       "onlineDuration": 211.133
+    },
+    {
+      "title": "ツナグキズナ",
+      "artist": "Team.ねこかん[猫], 天乙准花",
+      "url": "assets/music/sora/4.mp3",
+      "group": "sora",
+      "neteaseId": "854398",
+      "duration": 275.92,
+      "onlineDuration": 275.92
     },
     {
       "title": "Departures ~あなたにおくるアイの歌~",
@@ -408,6 +563,33 @@ window.sakuraEditorialData = {
       "onlineDuration": 273.809
     },
     {
+      "title": "My Dearest",
+      "artist": "supercell",
+      "url": "assets/music/toki/5.mp3",
+      "group": "toki",
+      "neteaseId": "31649311",
+      "duration": 93.68,
+      "onlineDuration": 93.68
+    },
+    {
+      "title": "The Everlasting Guilty Crown",
+      "artist": "EGOIST",
+      "url": "assets/music/toki/6.mp3",
+      "group": "toki",
+      "neteaseId": "31649313",
+      "duration": 93.087,
+      "onlineDuration": 93
+    },
+    {
+      "title": "告白",
+      "artist": "supercell",
+      "url": "assets/music/toki/7.mp3",
+      "group": "toki",
+      "neteaseId": "31649314",
+      "duration": 90.292,
+      "onlineDuration": 90
+    },
+    {
       "title": "Sincerely（钢琴版）",
       "artist": "Noriチャ",
       "url": "assets/music/violet/1.mp3",
@@ -444,6 +626,24 @@ window.sakuraEditorialData = {
       "onlineDuration": 162.933
     },
     {
+      "title": "WILL",
+      "artist": "TRUE",
+      "url": "assets/music/violet/5.mp3",
+      "group": "violet",
+      "neteaseId": "2668592478",
+      "duration": 330.467,
+      "onlineDuration": 330.466
+    },
+    {
+      "title": "エイミー",
+      "artist": "茅原実里",
+      "url": "assets/music/violet/6.mp3",
+      "group": "violet",
+      "neteaseId": "1483234270",
+      "duration": 294.293,
+      "onlineDuration": 294.293
+    },
+    {
       "title": "Wishing",
       "artist": "レム (CV: 水瀬いのり)",
       "url": "assets/music/rem/4.mp3",
@@ -455,13 +655,11 @@ window.sakuraEditorialData = {
     {
       "title": "Memento",
       "artist": "nonoc",
+      "url": "assets/music/rem/6.mp3",
       "group": "rezero",
-      "neteaseId": "1475841362",
-      "duration": null,
-      "onlineDuration": 304.483,
-      "source": "https://nonoc.bitfan.id/contents/187872",
-      "officialVideo": "https://www.youtube.com/watch?v=jfvB3DPJ4FU",
-      "unavailableReason": "缺少本地完整音源；官方网易云接口当前未提供公开播放地址。"
+      "neteaseId": "1964102917",
+      "duration": 304.813,
+      "onlineDuration": 304.81
     },
     {
       "title": "Stay Alive",
@@ -480,6 +678,33 @@ window.sakuraEditorialData = {
       "neteaseId": null,
       "duration": 289.622494,
       "onlineDuration": null
+    },
+    {
+      "title": "STRAIGHT BET",
+      "artist": "MYTH & ROID",
+      "url": "assets/music/rem/1.mp3",
+      "group": "rezero",
+      "neteaseId": null,
+      "duration": 251.449,
+      "onlineDuration": null
+    },
+    {
+      "title": "Long shot",
+      "artist": "前島麻由",
+      "url": "assets/music/rem/7.mp3",
+      "group": "rezero",
+      "neteaseId": "1964102918",
+      "duration": 255.132,
+      "onlineDuration": 255.132
+    },
+    {
+      "title": "Realize (TV Size)",
+      "artist": "鈴木このみ",
+      "url": "assets/music/rem/8.mp3",
+      "group": "rezero",
+      "neteaseId": "1463652411",
+      "duration": 90.186,
+      "onlineDuration": 90.226
     }
   ],
   "contact": {
@@ -518,12 +743,14 @@ window.sakuraEditorialData = {
       "images": [
         "assets/backgrounds/chitanda/1.jpg",
         "assets/backgrounds/chitanda/2.jpg",
-        "assets/backgrounds/chitanda/3.jpg"
+        "assets/backgrounds/chitanda/3.jpg",
+        "assets/backgrounds/chitanda/4.jpg"
       ],
       "displayImages": [
         "assets/music-artwork/display/backgrounds/chitanda/1.webp",
         "assets/music-artwork/display/backgrounds/chitanda/2.webp",
-        "assets/music-artwork/display/backgrounds/chitanda/3.webp"
+        "assets/music-artwork/display/backgrounds/chitanda/3.webp",
+        "assets/music-artwork/display/backgrounds/chitanda/4.webp"
       ]
     },
     {
@@ -531,10 +758,16 @@ window.sakuraEditorialData = {
       "name": "珂朵莉",
       "thumbnail": "assets/thumbnails/chtholly.jpg",
       "images": [
-        "assets/backgrounds/chtholly/1.jpg"
+        "assets/backgrounds/chtholly/1.jpg",
+        "assets/backgrounds/chtholly/2.png",
+        "assets/backgrounds/chtholly/3.jpg",
+        "assets/backgrounds/chtholly/4.jpg"
       ],
       "displayImages": [
-        "assets/music-artwork/display/backgrounds/chtholly/1.webp"
+        "assets/music-artwork/display/backgrounds/chtholly/1.webp",
+        "assets/music-artwork/display/backgrounds/chtholly/2.webp",
+        "assets/music-artwork/display/backgrounds/chtholly/3.webp",
+        "assets/music-artwork/display/backgrounds/chtholly/4.webp"
       ]
     },
     {
@@ -589,11 +822,13 @@ window.sakuraEditorialData = {
       "thumbnail": "assets/thumbnails/iroha.jpg",
       "images": [
         "assets/backgrounds/iroha/1.jpg",
-        "assets/backgrounds/iroha/2.jpg"
+        "assets/backgrounds/iroha/2.jpg",
+        "assets/backgrounds/iroha/3.jpg"
       ],
       "displayImages": [
         "assets/music-artwork/display/backgrounds/iroha/1.webp",
-        "assets/music-artwork/display/backgrounds/iroha/2.webp"
+        "assets/music-artwork/display/backgrounds/iroha/2.webp",
+        "assets/backgrounds/iroha/3.jpg"
       ]
     },
     {
@@ -664,10 +899,12 @@ window.sakuraEditorialData = {
       "name": "春日野穹",
       "thumbnail": "assets/thumbnails/sora.jpg",
       "images": [
-        "assets/backgrounds/sora/1.jpg"
+        "assets/backgrounds/sora/1.jpg",
+        "assets/backgrounds/sora/2.jpg"
       ],
       "displayImages": [
-        "assets/music-artwork/display/backgrounds/sora/1.webp"
+        "assets/music-artwork/display/backgrounds/sora/1.webp",
+        "assets/music-artwork/display/backgrounds/sora/2.webp"
       ]
     },
     {
@@ -734,12 +971,14 @@ window.sakuraEditorialData = {
       "thumbnail": "assets/thumbnails/emilia.jpg",
       "images": [
         "assets/music-artwork/rezero/emilia/1.png",
-        "assets/music-artwork/rezero/emilia/2.png"
+        "assets/music-artwork/rezero/emilia/2.png",
+        "assets/music-artwork/rezero/emilia/3.jpg"
       ],
       "playlistGroup": "rezero",
       "displayImages": [
         "assets/music-artwork/display/music-artwork/rezero/emilia/1.webp",
-        "assets/music-artwork/display/music-artwork/rezero/emilia/2.webp"
+        "assets/music-artwork/display/music-artwork/rezero/emilia/2.webp",
+        "assets/music-artwork/rezero/emilia/3.jpg"
       ]
     },
     {

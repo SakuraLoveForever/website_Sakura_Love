@@ -1,0 +1,22 @@
+{
+  "id": "audio-rem-1",
+  "group": "rezero",
+  "title": "STRAIGHT BET",
+  "artist": "MYTH & ROID",
+  "audio": "assets/music/rem/1.mp3",
+  "neteaseId": null,
+  "duration": 251.449,
+  "lyric": "[00:13.07] \"For my love, I'll bet\"\n[00:16.12] 命こそを銃弾に 賭ける straight bet\n[00:36.13] \"Now have a seat\"\n[00:38.25] 彼は言った 蔑む視線で\n[00:42.35] 違法なオッズ 破滅には嘲笑を\n[00:47.74] ラストコールが煽る\n[00:52.72] This 1 chip の勝負を\n[01:00.09] \"For my love, I'll bet\"\n[01:03.87] 願望ありきの打算じゃ 勝ちは有り得ない\n[01:12.33] \"Now take this, my life\"\n[01:15.25] 命こそを弾丸に\n[01:18.36] さあルーレット廻れ 私を嗤うがいい\n[01:24.63] \"No more bets\"\n[01:26.72] 遊ぶボールは誰かの様\n[01:30.26] 運命なんて 偶然の虚飾\n[01:35.73] 喰い合いを急ぐ 死んだ眼の獣よ\n[01:47.92] \"Never be afraid\"\n[01:51.97] 感情何度込めても パーセントは上がらない\n[02:00.36] \"Believe in my choice\"\n[02:03.12] 純粋で美麗な勝負を\n[02:06.61] さあルーレット止まれ 非情に選ぶがいい\n[02:34.54] ジャッジはただ敢え無く\n[02:39.48] 敗者は消え 勝者には ah\n[02:46.13] 次が待っている\n[02:51.25] そしてルーレット廻る 勝利さえ許さず\n[02:58.70] \"For my love, I'll bet\"\n[03:01.16] 一度捨てた命に 足掻いてはいけない\n[03:09.65] \"Now take this, my life\"\n[03:12.40] 潔く美しく\n[03:15.52] さあルーレット廻れ 私を嗤うがいい\n[03:21.31] 佇む一枚のチップ\n[03:32.48] 譲ることなく一つを守る\n[03:38.34] 歪に狂う歯車の その中心で\n[03:46.39] \"I'll bet\"",
+  "synced": true,
+  "instrumental": false,
+  "source": "lrclib",
+  "sourceUrl": "https://lrclib.net/api/get/1038720",
+  "match": {
+    "title": "Straight Bet",
+    "artist": "MYTH & ROID",
+    "album": "TVアニメ「Re:ゼロから始める異世界生活」エンディングテーマ「STYX HELIX」",
+    "duration": 251,
+    "delta": 0.4490000000000123
+  },
+  "fetchedAt": "2026-12-07"
+}

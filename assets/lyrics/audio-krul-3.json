@@ -1,0 +1,22 @@
+{
+  "id": "audio-krul-3",
+  "group": "krul",
+  "title": "scaPEGoat (TV size)",
+  "artist": "SawanoHiroyuki[nZk]:Yosh",
+  "audio": "assets/music/krul/3.mp3",
+  "neteaseId": "33252558",
+  "duration": 92.893,
+  "lyric": "[00:10.43]馴染めた白 鳥かご隅 鼓動獲たツボミも\n[00:22.66]置き去り声 眩めた 記憶の影\n[00:33.15]I need your blood\n[00:36.25]You read love 唱える\n[00:39.30]足掻くRED LIGHT\n[00:46.16]嗅ぎ分けた音|音と こじ開けたReasonが\n[00:52.00]ただ平行に並ぶ\n[00:56.89]Come on break it down for me\n[01:00.66]A river will flow\n[01:03.18]KEYがない「欲しい」でも 利害鳴る鈴\n[01:09.17]懺悔さえ乾いた 4拍子が 奏でた意図を辿る\n[01:19.12]木漏れ日の 赤が 騒ぐ",
+  "synced": true,
+  "instrumental": false,
+  "source": "lrclib",
+  "sourceUrl": "https://lrclib.net/api/get/3655032",
+  "match": {
+    "title": "scaPEGoat (TV size)",
+    "artist": "SawanoHiroyuki[nZk]:Yosh",
+    "album": "X.U. | scaPEGoat",
+    "duration": 93,
+    "delta": 0.10699999999999932
+  },
+  "fetchedAt": "2026-12-07"
+}

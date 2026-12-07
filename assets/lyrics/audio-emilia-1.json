@@ -7,7 +7,7 @@
   "neteaseId": null,
   "duration": 267.238458,
   "lyric": "mikansei no PAZURU\ndoushite darou?  nanika ga tarinai\n\n\tAn incomplete puzzle\nWhy, I wonder? There's something missing\n\nikichigai no unmei\nhanarete yuku koto mo  shiri nagara\nmata aruku\n\n\tA fate of just barely missing one another\nWhile knowing that I'm getting further away,\nI begin walking again\n\nI Stay Alive\nima wa hitori  yami o samayou dake\nsouteigai no setsunasa ga  mune no naka  kienu mama de\n\n\tI stay alive\nFor now, I'm alone and merely wander through the darkness\nWith the unexpected sadness in my chest unfading\n\nfuantei na SHIISOO\nhanare sugite  katahou mienai\n\n\tAn unstable see-saw\nIt's gotten too far away- I can't see the other end of it\n\nmejirushi sae nai kara\nfutto me o tojite wa\nmata inoru\n\n\tBecause there isn't even a single waypoint,\nI suddenly close my eyes\nand pray again\n\nOh, Stay Alive\nima wa donna koto o omotteru no deshou?\nnaite inai kedo  hitori wa yappari  sabishikutte sa\nzutto inotta\n\n\tOh, stay alive\nWhat could you be thinking about now?\nI'm not crying, but as expected, being alone is so lonely so\nI've prayed all this time\n\nmikansei no PAZURU\numaku ikanakute\noto mo nai sunda kaze ni\nkokoro yurasu\n\n\tAn incomplete puzzle...\nIt's not going well...\nThis clear wind that passed without a single sound\nSets my heart swaying\n\nI Stay Alive\nima wa doko de nani o shiteru no?\nsouteigai no setsunasa ga  mune no naka  kienu mama de\n\n\tI stay alive\nWhere are you now and what are you currently doing?\nWith the unexpected sadness in my chest unfading\n\nStay Alive\n\n\tStay alive",
-  "synced": true,
+  "synced": false,
   "instrumental": false,
   "source": "lrclib",
   "sourceUrl": "https://lrclib.net/api/get/16859487",
@@ -18,7 +18,6 @@
     "duration": 267,
     "delta": 0.23845799999998007
   },
-  "fetchedAt": "2026-12-05",
   "wordLines": [
     {
       "startTime": 0,
@@ -1312,7 +1311,6 @@
   ],
   "wordSource": "netease-yrc",
   "wordSourceUrl": "https://music.163.com/api/song/lyric?id=426502173&lv=-1&tv=-1&yv=-1",
-  "wordSourceSha256": "78d2459d3756b9d787dad64ad98680a9340a63b2b5e66cf86d1e5f24b559d001",
   "wordMatch": {
     "neteaseId": "426502173",
     "title": "Stay Alive",
@@ -1321,5 +1319,5 @@
     "delta": 0.172458000000006
   },
   "wordFetchedAt": "2026-12-06",
-  "translation": "[00:15.430]还未完成的拼图 不知为何仍缺失一角\n[00:29.150]早已知晓我们因命运之路不同而终将分离\n[00:42.990]即使如此 我依旧会踏出脚步\n[00:48.230]I Stay Alive 如今却徘徊在无尽的黑暗之中\n[01:02.290]Stay... 悲伤于心中竟然也依旧挥之不去\n[01:30.860]只因距离不安定的思想甚远 其一面之形却已然模糊不清\n[01:44.590]没有任何目标地闭上双眼\n[01:58.470]再一次 轻轻地祈祷\n[02:03.610]Oh Stay Alive 如今 你正在思考着什么呢吧?\n[02:17.720]忍住了在眼眶中打转转的泪水 但是一个人的话果然很孤独呢\n[02:37.870]一直祈祷着 Stay Alive…\n[02:48.790]还未完成的拼图 缺失的部分还未拼起来\n[03:27.520]心在毫无声音的清风之中 慢慢摇曳\n[03:39.630]I Stay Alive 在此处又在做着什么呢?\n[03:53.630]Stay... 悲伤于心中仍旧挥之不去"
+  "fetchedAt": "2026-12-07"
 }

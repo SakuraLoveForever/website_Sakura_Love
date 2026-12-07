@@ -9,7 +9,7 @@ function setupTutu(button) {
     '.tutu-dock{position:fixed;z-index:80;left:12px;bottom:12px;right:auto;width:calc(min(280px,48vw)*var(--tutu-scale,1));height:calc(min(560px,82vh)*var(--tutu-scale,1));pointer-events:none;user-select:none;color:#eeeef3}',
     '.tutu-dock[hidden],.tutu-dock [hidden]{display:none}.tutu-dock canvas{display:block;width:100%!important;height:100%!important;pointer-events:none}',
     // Past the hero the mascot floats over dense text, so she recedes until the pointer reaches her.
-    '.tutu-dock{transition:opacity .28s ease}.tutu-dock[data-dim="true"]{opacity:.32}.tutu-dock[data-dim="true"]:focus-within{opacity:1}',
+    '.tutu-dock{transition:opacity .28s ease}.tutu-dock[data-dim="true"]{opacity:.2}.tutu-dock[data-dim="true"]:focus-within{opacity:1}',
     '.tutu-chrome{position:absolute;display:grid;place-items:center;min-width:40px;width:40px;height:40px;padding:0;border:1px solid var(--line,#383842);border-radius:50%;background:#15181eee;color:inherit;opacity:0;pointer-events:none;transition:opacity .18s ease;backdrop-filter:blur(10px)}',
     '.tutu-dock[data-controls] .tutu-chrome,.tutu-chrome:focus-visible{opacity:1;pointer-events:auto}.tutu-chrome:hover,.tutu-chrome[aria-expanded=true]{color:var(--accent,#b7bbff);border-color:currentColor}',
     '.tutu-menu,.tutu-resize{left:var(--tutu-controls-left,-48px);top:var(--tutu-controls-top,45%)}.tutu-menu{font-size:20px}.tutu-resize{top:calc(var(--tutu-controls-top,45%) + 48px);cursor:nwse-resize;touch-action:none}.tutu-resize svg{width:18px;height:18px}',

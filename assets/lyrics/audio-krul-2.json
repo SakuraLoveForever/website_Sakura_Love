@@ -1,0 +1,1414 @@
+{
+  "id": "audio-krul-2",
+  "group": "krul",
+  "title": "108",
+  "artist": "mpi, 小林未郁",
+  "audio": "assets/music/krul/2.mp3",
+  "neteaseId": "33252555",
+  "duration": 257.813,
+  "lyric": "[00:13.72]I must be sacrificed\n[00:16.78]So can I help you all?\n[00:21.08]I'll be a scapegoat if I can\n[00:26.01]My resolution failed\n[00:30.64]And all who died\n[00:33.37]Light of day still hurts me\n[00:36.85]You so need to know\n[00:39.90]You don't need to go\n[00:42.61]You're waiting right here\n[00:49.14]A way for me to make it back\n[00:52.24]Some way I won't need to attack\n[00:55.34]Everything has gone so wrong\n[01:00.30]Are you still my family?\n[01:04.06]A river will flow\n[01:06.45]You are not my enemy\n[01:10.10]I'll let you prove me wrong\n[01:12.55]You can trust me when I say\n[01:16.04]It won't be long\n[01:18.72]We're gonna see the end of night\n[01:22.62]Don't forsake me now\n[01:24.49]We haven't got the time\n[01:31.07]Come on break it down for me!\n[01:34.64]A river will flow\n[01:37.14]You are not my enemy\n[01:40.77]I'll let you prove me wrong\n[01:43.28]You can trust me when I say\n[01:46.80]It won't be long\n[01:49.43]We're gonna see the end of night\n[01:53.27]Don't forsake me now\n[01:55.28]We haven't got the time\n[02:03.38]\n[03:10.11]I'll be there hold on\n[03:15.18]They'll change you somehow\n[03:18.82]So where are you now?\n[03:25.20]I'll reach you by dawn\n[03:29.69]Before you can be turned\n[03:33.34]Illusions are torn\n[03:41.07]The fallen angles you run with don't know\n[03:47.41]It is the pain that makes us all human after all\n[03:56.05]Warm old sepia photographs show\n[04:01.91]Our fragile precious world\n[04:05.50]Must protect it,respond to the call\n",
+  "translation": "[00:13.820]我必须做出牺牲\n[00:16.820]所以 这样就能帮到你们所有人吗？\n[00:21.140]如若可以 我愿成为替罪羊\n[00:26.030]我的决策失败\n[00:30.770]所有人都死去了\n[00:33.380]那天的光景仍深深刺痛着我\n[00:36.890]你必须要知道\n[00:39.950]你不需要离开\n[00:42.650]你就在那等待\n[00:49.190]保留一条能让我归来的路\n[00:52.220]一条我不需要抗争和伤害的道路\n[00:55.370]而一切却错得无法挽回\n[01:00.350]你还是我的家人吗？\n[01:04.070]河流将开始涌动\n[01:06.500]你不是我的敌人\n[01:10.190]我会让你证明我是错的\n[01:12.680]当我说 这不会太久时\n[01:16.160]你便可相信我\n[01:18.770]我们终将迎来暗夜终结\n[01:22.640]别在现在背弃我\n[01:24.590]我们所剩的时间已经不多了\n[01:31.040]来吧 为我破坏这一切！\n[01:34.850]河流将开始涌动\n[01:37.220]你不是我的敌人\n[01:40.970]我会让你证明我是错的\n[01:43.430]当我说 这不会太久时\n[01:46.880]你便可相信我\n[01:49.580]我们终将迎来暗夜终结\n[01:53.390]别在现在背弃我\n[01:55.370]我们所剩的时间已经不多了\n[03:04.190]我会到达的 坚持住\n[03:15.260]他们会在不知不觉中将你转变\n[03:18.830]所以现在的你身处何方？\n[03:25.250]我会在黎明时分抵达你身旁\n[03:29.810]在你被转变之前\n[03:33.500]幻象已开始撕裂\n[03:41.120]堕落的天使啊 你无知地游走着\n[03:47.570]正是这份痛苦 让我们拥有人性\n[03:56.180]温暖而泛黄的旧照片展示着\n[04:02.120]我们脆弱又珍贵的世界\n[04:05.690]必须得保护它 以回应那号召",
+  "synced": true,
+  "wordLines": [
+    {
+      "startTime": 13820,
+      "endTime": 16700,
+      "words": [
+        {
+          "text": "I ",
+          "startTime": 13820,
+          "endTime": 14180
+        },
+        {
+          "text": "must ",
+          "startTime": 14180,
+          "endTime": 14690
+        },
+        {
+          "text": "be ",
+          "startTime": 14690,
+          "endTime": 15260
+        },
+        {
+          "text": "sacrificed",
+          "startTime": 15260,
+          "endTime": 16700
+        }
+      ]
+    },
+    {
+      "startTime": 16820,
+      "endTime": 21140,
+      "words": [
+        {
+          "text": "So ",
+          "startTime": 16820,
+          "endTime": 17240
+        },
+        {
+          "text": "can ",
+          "startTime": 17240,
+          "endTime": 18170
+        },
+        {
+          "text": "I ",
+          "startTime": 18170,
+          "endTime": 18470
+        },
+        {
+          "text": "help ",
+          "startTime": 18470,
+          "endTime": 19070
+        },
+        {
+          "text": "you ",
+          "startTime": 19070,
+          "endTime": 19340
+        },
+        {
+          "text": "all",
+          "startTime": 19340,
+          "endTime": 20690
+        },
+        {
+          "text": "?",
+          "startTime": 20690,
+          "endTime": 21140
+        }
+      ]
+    },
+    {
+      "startTime": 21140,
+      "endTime": 25460,
+      "words": [
+        {
+          "text": "I'll ",
+          "startTime": 21140,
+          "endTime": 21500
+        },
+        {
+          "text": "be ",
+          "startTime": 21500,
+          "endTime": 22400
+        },
+        {
+          "text": "a ",
+          "startTime": 22400,
+          "endTime": 22550
+        },
+        {
+          "text": "scapegoat ",
+          "startTime": 22550,
+          "endTime": 23810
+        },
+        {
+          "text": "if ",
+          "startTime": 23810,
+          "endTime": 24290
+        },
+        {
+          "text": "I ",
+          "startTime": 24290,
+          "endTime": 24590
+        },
+        {
+          "text": "can",
+          "startTime": 24590,
+          "endTime": 25460
+        }
+      ]
+    },
+    {
+      "startTime": 26030,
+      "endTime": 30680,
+      "words": [
+        {
+          "text": "My ",
+          "startTime": 26030,
+          "endTime": 26510
+        },
+        {
+          "text": "resolution ",
+          "startTime": 26510,
+          "endTime": 28790
+        },
+        {
+          "text": "failed",
+          "startTime": 28790,
+          "endTime": 30680
+        }
+      ]
+    },
+    {
+      "startTime": 30770,
+      "endTime": 32930,
+      "words": [
+        {
+          "text": "And ",
+          "startTime": 30770,
+          "endTime": 31040
+        },
+        {
+          "text": "all ",
+          "startTime": 31040,
+          "endTime": 31400
+        },
+        {
+          "text": "who ",
+          "startTime": 31400,
+          "endTime": 31550
+        },
+        {
+          "text": "died",
+          "startTime": 31550,
+          "endTime": 32930
+        }
+      ]
+    },
+    {
+      "startTime": 33380,
+      "endTime": 36860,
+      "words": [
+        {
+          "text": "Light ",
+          "startTime": 33380,
+          "endTime": 33950
+        },
+        {
+          "text": "of ",
+          "startTime": 33950,
+          "endTime": 34040
+        },
+        {
+          "text": "day ",
+          "startTime": 34040,
+          "endTime": 34430
+        },
+        {
+          "text": "still ",
+          "startTime": 34430,
+          "endTime": 34820
+        },
+        {
+          "text": "hurts ",
+          "startTime": 34820,
+          "endTime": 35420
+        },
+        {
+          "text": "me",
+          "startTime": 35420,
+          "endTime": 36860
+        }
+      ]
+    },
+    {
+      "startTime": 36890,
+      "endTime": 39650,
+      "words": [
+        {
+          "text": "You ",
+          "startTime": 36890,
+          "endTime": 37130
+        },
+        {
+          "text": "so ",
+          "startTime": 37130,
+          "endTime": 37670
+        },
+        {
+          "text": "need ",
+          "startTime": 37670,
+          "endTime": 38450
+        },
+        {
+          "text": "to ",
+          "startTime": 38450,
+          "endTime": 38630
+        },
+        {
+          "text": "know",
+          "startTime": 38630,
+          "endTime": 39650
+        }
+      ]
+    },
+    {
+      "startTime": 39950,
+      "endTime": 42410,
+      "words": [
+        {
+          "text": "You ",
+          "startTime": 39950,
+          "endTime": 40280
+        },
+        {
+          "text": "don't ",
+          "startTime": 40280,
+          "endTime": 40730
+        },
+        {
+          "text": "need ",
+          "startTime": 40730,
+          "endTime": 41570
+        },
+        {
+          "text": "to ",
+          "startTime": 41570,
+          "endTime": 41720
+        },
+        {
+          "text": "go",
+          "startTime": 41720,
+          "endTime": 42410
+        }
+      ]
+    },
+    {
+      "startTime": 42650,
+      "endTime": 47210,
+      "words": [
+        {
+          "text": "You're ",
+          "startTime": 42650,
+          "endTime": 42980
+        },
+        {
+          "text": "waiting ",
+          "startTime": 42980,
+          "endTime": 44150
+        },
+        {
+          "text": "right ",
+          "startTime": 44150,
+          "endTime": 44600
+        },
+        {
+          "text": "here",
+          "startTime": 44600,
+          "endTime": 47210
+        }
+      ]
+    },
+    {
+      "startTime": 49190,
+      "endTime": 52070,
+      "words": [
+        {
+          "text": "A ",
+          "startTime": 49190,
+          "endTime": 49490
+        },
+        {
+          "text": "way ",
+          "startTime": 49490,
+          "endTime": 49940
+        },
+        {
+          "text": "for ",
+          "startTime": 49940,
+          "endTime": 50150
+        },
+        {
+          "text": "me ",
+          "startTime": 50150,
+          "endTime": 50570
+        },
+        {
+          "text": "to ",
+          "startTime": 50570,
+          "endTime": 50750
+        },
+        {
+          "text": "make ",
+          "startTime": 50750,
+          "endTime": 51110
+        },
+        {
+          "text": "it ",
+          "startTime": 51110,
+          "endTime": 51470
+        },
+        {
+          "text": "back",
+          "startTime": 51470,
+          "endTime": 52070
+        }
+      ]
+    },
+    {
+      "startTime": 52220,
+      "endTime": 55160,
+      "words": [
+        {
+          "text": "Some ",
+          "startTime": 52220,
+          "endTime": 52610
+        },
+        {
+          "text": "way ",
+          "startTime": 52610,
+          "endTime": 53120
+        },
+        {
+          "text": "I ",
+          "startTime": 53120,
+          "endTime": 53240
+        },
+        {
+          "text": "won't ",
+          "startTime": 53240,
+          "endTime": 53690
+        },
+        {
+          "text": "need ",
+          "startTime": 53690,
+          "endTime": 53900
+        },
+        {
+          "text": "to ",
+          "startTime": 53900,
+          "endTime": 54140
+        },
+        {
+          "text": "attack",
+          "startTime": 54140,
+          "endTime": 55160
+        }
+      ]
+    },
+    {
+      "startTime": 55370,
+      "endTime": 58310,
+      "words": [
+        {
+          "text": "Everything ",
+          "startTime": 55370,
+          "endTime": 56120
+        },
+        {
+          "text": "has ",
+          "startTime": 56120,
+          "endTime": 56540
+        },
+        {
+          "text": "gone ",
+          "startTime": 56540,
+          "endTime": 56870
+        },
+        {
+          "text": "so ",
+          "startTime": 56870,
+          "endTime": 57140
+        },
+        {
+          "text": "wrong",
+          "startTime": 57140,
+          "endTime": 58310
+        }
+      ]
+    },
+    {
+      "startTime": 60350,
+      "endTime": 64070,
+      "words": [
+        {
+          "text": "Are ",
+          "startTime": 60350,
+          "endTime": 60770
+        },
+        {
+          "text": "you ",
+          "startTime": 60770,
+          "endTime": 61040
+        },
+        {
+          "text": "still ",
+          "startTime": 61040,
+          "endTime": 61490
+        },
+        {
+          "text": "my ",
+          "startTime": 61490,
+          "endTime": 61850
+        },
+        {
+          "text": "family",
+          "startTime": 61850,
+          "endTime": 63680
+        },
+        {
+          "text": "?",
+          "startTime": 63680,
+          "endTime": 64070
+        }
+      ]
+    },
+    {
+      "startTime": 64070,
+      "endTime": 66470,
+      "words": [
+        {
+          "text": "A ",
+          "startTime": 64070,
+          "endTime": 64220
+        },
+        {
+          "text": "river ",
+          "startTime": 64220,
+          "endTime": 64610
+        },
+        {
+          "text": "will ",
+          "startTime": 64610,
+          "endTime": 65360
+        },
+        {
+          "text": "flow",
+          "startTime": 65360,
+          "endTime": 66470
+        }
+      ]
+    },
+    {
+      "startTime": 66500,
+      "endTime": 70010,
+      "words": [
+        {
+          "text": "You ",
+          "startTime": 66500,
+          "endTime": 67010
+        },
+        {
+          "text": "are ",
+          "startTime": 67010,
+          "endTime": 67280
+        },
+        {
+          "text": "not ",
+          "startTime": 67280,
+          "endTime": 67700
+        },
+        {
+          "text": "my ",
+          "startTime": 67700,
+          "endTime": 68090
+        },
+        {
+          "text": "enemy",
+          "startTime": 68090,
+          "endTime": 70010
+        }
+      ]
+    },
+    {
+      "startTime": 70190,
+      "endTime": 72620,
+      "words": [
+        {
+          "text": "I'll ",
+          "startTime": 70190,
+          "endTime": 70370
+        },
+        {
+          "text": "let ",
+          "startTime": 70370,
+          "endTime": 70640
+        },
+        {
+          "text": "you ",
+          "startTime": 70640,
+          "endTime": 70760
+        },
+        {
+          "text": "prove ",
+          "startTime": 70760,
+          "endTime": 71390
+        },
+        {
+          "text": "me ",
+          "startTime": 71390,
+          "endTime": 71540
+        },
+        {
+          "text": "wrong",
+          "startTime": 71540,
+          "endTime": 72620
+        }
+      ]
+    },
+    {
+      "startTime": 72680,
+      "endTime": 75740,
+      "words": [
+        {
+          "text": "You ",
+          "startTime": 72680,
+          "endTime": 73010
+        },
+        {
+          "text": "can ",
+          "startTime": 73010,
+          "endTime": 73400
+        },
+        {
+          "text": "trust ",
+          "startTime": 73400,
+          "endTime": 73970
+        },
+        {
+          "text": "me ",
+          "startTime": 73970,
+          "endTime": 74330
+        },
+        {
+          "text": "when ",
+          "startTime": 74330,
+          "endTime": 74510
+        },
+        {
+          "text": "I ",
+          "startTime": 74510,
+          "endTime": 74570
+        },
+        {
+          "text": "say",
+          "startTime": 74570,
+          "endTime": 75740
+        }
+      ]
+    },
+    {
+      "startTime": 76160,
+      "endTime": 78710,
+      "words": [
+        {
+          "text": "It ",
+          "startTime": 76160,
+          "endTime": 76520
+        },
+        {
+          "text": "won't ",
+          "startTime": 76520,
+          "endTime": 76940
+        },
+        {
+          "text": "be ",
+          "startTime": 76940,
+          "endTime": 77060
+        },
+        {
+          "text": "long",
+          "startTime": 77060,
+          "endTime": 78710
+        }
+      ]
+    },
+    {
+      "startTime": 78770,
+      "endTime": 82610,
+      "words": [
+        {
+          "text": "We're ",
+          "startTime": 78770,
+          "endTime": 79250
+        },
+        {
+          "text": "gonna ",
+          "startTime": 79250,
+          "endTime": 79520
+        },
+        {
+          "text": "see ",
+          "startTime": 79520,
+          "endTime": 80030
+        },
+        {
+          "text": "the ",
+          "startTime": 80030,
+          "endTime": 80300
+        },
+        {
+          "text": "end ",
+          "startTime": 80300,
+          "endTime": 80870
+        },
+        {
+          "text": "of ",
+          "startTime": 80870,
+          "endTime": 80930
+        },
+        {
+          "text": "night",
+          "startTime": 80930,
+          "endTime": 82610
+        }
+      ]
+    },
+    {
+      "startTime": 82640,
+      "endTime": 84530,
+      "words": [
+        {
+          "text": "Don't ",
+          "startTime": 82640,
+          "endTime": 83030
+        },
+        {
+          "text": "forsake ",
+          "startTime": 83030,
+          "endTime": 83840
+        },
+        {
+          "text": "me ",
+          "startTime": 83840,
+          "endTime": 84080
+        },
+        {
+          "text": "now",
+          "startTime": 84080,
+          "endTime": 84530
+        }
+      ]
+    },
+    {
+      "startTime": 84590,
+      "endTime": 90650,
+      "words": [
+        {
+          "text": "We ",
+          "startTime": 84590,
+          "endTime": 85040
+        },
+        {
+          "text": "haven't ",
+          "startTime": 85040,
+          "endTime": 85730
+        },
+        {
+          "text": "got ",
+          "startTime": 85730,
+          "endTime": 86210
+        },
+        {
+          "text": "the ",
+          "startTime": 86210,
+          "endTime": 86300
+        },
+        {
+          "text": "time",
+          "startTime": 86300,
+          "endTime": 90650
+        }
+      ]
+    },
+    {
+      "startTime": 91040,
+      "endTime": 94850,
+      "words": [
+        {
+          "text": "Come ",
+          "startTime": 91040,
+          "endTime": 91610
+        },
+        {
+          "text": "on ",
+          "startTime": 91610,
+          "endTime": 91880
+        },
+        {
+          "text": "break ",
+          "startTime": 91880,
+          "endTime": 92420
+        },
+        {
+          "text": "it ",
+          "startTime": 92420,
+          "endTime": 92690
+        },
+        {
+          "text": "down ",
+          "startTime": 92690,
+          "endTime": 93110
+        },
+        {
+          "text": "for ",
+          "startTime": 93110,
+          "endTime": 93230
+        },
+        {
+          "text": "me",
+          "startTime": 93230,
+          "endTime": 94760
+        },
+        {
+          "text": "!",
+          "startTime": 94760,
+          "endTime": 94850
+        }
+      ]
+    },
+    {
+      "startTime": 94850,
+      "endTime": 97190,
+      "words": [
+        {
+          "text": "A ",
+          "startTime": 94850,
+          "endTime": 95000
+        },
+        {
+          "text": "river ",
+          "startTime": 95000,
+          "endTime": 95360
+        },
+        {
+          "text": "will ",
+          "startTime": 95360,
+          "endTime": 96140
+        },
+        {
+          "text": "flow",
+          "startTime": 96140,
+          "endTime": 97190
+        }
+      ]
+    },
+    {
+      "startTime": 97220,
+      "endTime": 100790,
+      "words": [
+        {
+          "text": "You ",
+          "startTime": 97220,
+          "endTime": 97820
+        },
+        {
+          "text": "are ",
+          "startTime": 97820,
+          "endTime": 98030
+        },
+        {
+          "text": "not ",
+          "startTime": 98030,
+          "endTime": 98450
+        },
+        {
+          "text": "my ",
+          "startTime": 98450,
+          "endTime": 98870
+        },
+        {
+          "text": "enemy",
+          "startTime": 98870,
+          "endTime": 100790
+        }
+      ]
+    },
+    {
+      "startTime": 100970,
+      "endTime": 103400,
+      "words": [
+        {
+          "text": "I'll ",
+          "startTime": 100970,
+          "endTime": 101150
+        },
+        {
+          "text": "let ",
+          "startTime": 101150,
+          "endTime": 101390
+        },
+        {
+          "text": "you ",
+          "startTime": 101390,
+          "endTime": 101540
+        },
+        {
+          "text": "prove ",
+          "startTime": 101540,
+          "endTime": 102140
+        },
+        {
+          "text": "me ",
+          "startTime": 102140,
+          "endTime": 102290
+        },
+        {
+          "text": "wrong",
+          "startTime": 102290,
+          "endTime": 103400
+        }
+      ]
+    },
+    {
+      "startTime": 103430,
+      "endTime": 106760,
+      "words": [
+        {
+          "text": "You ",
+          "startTime": 103430,
+          "endTime": 103790
+        },
+        {
+          "text": "can ",
+          "startTime": 103790,
+          "endTime": 104180
+        },
+        {
+          "text": "trust ",
+          "startTime": 104180,
+          "endTime": 104660
+        },
+        {
+          "text": "me ",
+          "startTime": 104660,
+          "endTime": 104750
+        },
+        {
+          "text": "when ",
+          "startTime": 104750,
+          "endTime": 105260
+        },
+        {
+          "text": "I ",
+          "startTime": 105260,
+          "endTime": 105320
+        },
+        {
+          "text": "say",
+          "startTime": 105320,
+          "endTime": 106760
+        }
+      ]
+    },
+    {
+      "startTime": 106880,
+      "endTime": 109550,
+      "words": [
+        {
+          "text": "It ",
+          "startTime": 106880,
+          "endTime": 107240
+        },
+        {
+          "text": "won't ",
+          "startTime": 107240,
+          "endTime": 107720
+        },
+        {
+          "text": "be ",
+          "startTime": 107720,
+          "endTime": 107870
+        },
+        {
+          "text": "long",
+          "startTime": 107870,
+          "endTime": 109550
+        }
+      ]
+    },
+    {
+      "startTime": 109580,
+      "endTime": 113360,
+      "words": [
+        {
+          "text": "We're ",
+          "startTime": 109580,
+          "endTime": 110000
+        },
+        {
+          "text": "gonna ",
+          "startTime": 110000,
+          "endTime": 110360
+        },
+        {
+          "text": "see ",
+          "startTime": 110360,
+          "endTime": 110810
+        },
+        {
+          "text": "the ",
+          "startTime": 110810,
+          "endTime": 111110
+        },
+        {
+          "text": "end ",
+          "startTime": 111110,
+          "endTime": 111590
+        },
+        {
+          "text": "of ",
+          "startTime": 111590,
+          "endTime": 111680
+        },
+        {
+          "text": "night",
+          "startTime": 111680,
+          "endTime": 113360
+        }
+      ]
+    },
+    {
+      "startTime": 113390,
+      "endTime": 115340,
+      "words": [
+        {
+          "text": "Don't ",
+          "startTime": 113390,
+          "endTime": 113810
+        },
+        {
+          "text": "forsake ",
+          "startTime": 113810,
+          "endTime": 114620
+        },
+        {
+          "text": "me ",
+          "startTime": 114620,
+          "endTime": 114860
+        },
+        {
+          "text": "now",
+          "startTime": 114860,
+          "endTime": 115340
+        }
+      ]
+    },
+    {
+      "startTime": 115370,
+      "endTime": 123260,
+      "words": [
+        {
+          "text": "We ",
+          "startTime": 115370,
+          "endTime": 115790
+        },
+        {
+          "text": "haven't ",
+          "startTime": 115790,
+          "endTime": 116510
+        },
+        {
+          "text": "got ",
+          "startTime": 116510,
+          "endTime": 116990
+        },
+        {
+          "text": "the ",
+          "startTime": 116990,
+          "endTime": 117050
+        },
+        {
+          "text": "time",
+          "startTime": 117050,
+          "endTime": 123260
+        }
+      ]
+    },
+    {
+      "startTime": 184190,
+      "endTime": 195140,
+      "words": [
+        {
+          "text": "I'll ",
+          "startTime": 184190,
+          "endTime": 191180
+        },
+        {
+          "text": "be ",
+          "startTime": 191180,
+          "endTime": 192080
+        },
+        {
+          "text": "there ",
+          "startTime": 192080,
+          "endTime": 193490
+        },
+        {
+          "text": "hold ",
+          "startTime": 193490,
+          "endTime": 194030
+        },
+        {
+          "text": "on",
+          "startTime": 194030,
+          "endTime": 195140
+        }
+      ]
+    },
+    {
+      "startTime": 195260,
+      "endTime": 198710,
+      "words": [
+        {
+          "text": "They'll ",
+          "startTime": 195260,
+          "endTime": 195650
+        },
+        {
+          "text": "change ",
+          "startTime": 195650,
+          "endTime": 196700
+        },
+        {
+          "text": "you ",
+          "startTime": 196700,
+          "endTime": 196970
+        },
+        {
+          "text": "somehow",
+          "startTime": 196970,
+          "endTime": 198710
+        }
+      ]
+    },
+    {
+      "startTime": 198830,
+      "endTime": 205250,
+      "words": [
+        {
+          "text": "So ",
+          "startTime": 198830,
+          "endTime": 199310
+        },
+        {
+          "text": "where ",
+          "startTime": 199310,
+          "endTime": 200300
+        },
+        {
+          "text": "are ",
+          "startTime": 200300,
+          "endTime": 200720
+        },
+        {
+          "text": "you ",
+          "startTime": 200720,
+          "endTime": 201140
+        },
+        {
+          "text": "now",
+          "startTime": 201140,
+          "endTime": 204800
+        },
+        {
+          "text": "?",
+          "startTime": 204800,
+          "endTime": 205250
+        }
+      ]
+    },
+    {
+      "startTime": 205250,
+      "endTime": 209780,
+      "words": [
+        {
+          "text": "I'll ",
+          "startTime": 205250,
+          "endTime": 205790
+        },
+        {
+          "text": "reach ",
+          "startTime": 205790,
+          "endTime": 206720
+        },
+        {
+          "text": "you ",
+          "startTime": 206720,
+          "endTime": 208010
+        },
+        {
+          "text": "by ",
+          "startTime": 208010,
+          "endTime": 208430
+        },
+        {
+          "text": "dawn",
+          "startTime": 208430,
+          "endTime": 209780
+        }
+      ]
+    },
+    {
+      "startTime": 209810,
+      "endTime": 213380,
+      "words": [
+        {
+          "text": "Before ",
+          "startTime": 209810,
+          "endTime": 211190
+        },
+        {
+          "text": "you ",
+          "startTime": 211190,
+          "endTime": 211640
+        },
+        {
+          "text": "can ",
+          "startTime": 211640,
+          "endTime": 212120
+        },
+        {
+          "text": "be ",
+          "startTime": 212120,
+          "endTime": 212540
+        },
+        {
+          "text": "turned",
+          "startTime": 212540,
+          "endTime": 213380
+        }
+      ]
+    },
+    {
+      "startTime": 213500,
+      "endTime": 215930,
+      "words": [
+        {
+          "text": "Illusions ",
+          "startTime": 213500,
+          "endTime": 215390
+        },
+        {
+          "text": "are ",
+          "startTime": 215390,
+          "endTime": 215720
+        },
+        {
+          "text": "torn",
+          "startTime": 215720,
+          "endTime": 215930
+        }
+      ]
+    },
+    {
+      "startTime": 221120,
+      "endTime": 227390,
+      "words": [
+        {
+          "text": "The ",
+          "startTime": 221120,
+          "endTime": 221510
+        },
+        {
+          "text": "fallen ",
+          "startTime": 221510,
+          "endTime": 223100
+        },
+        {
+          "text": "angles ",
+          "startTime": 223100,
+          "endTime": 224450
+        },
+        {
+          "text": "you ",
+          "startTime": 224450,
+          "endTime": 224780
+        },
+        {
+          "text": "run ",
+          "startTime": 224780,
+          "endTime": 225710
+        },
+        {
+          "text": "with ",
+          "startTime": 225710,
+          "endTime": 226190
+        },
+        {
+          "text": "don't ",
+          "startTime": 226190,
+          "endTime": 226580
+        },
+        {
+          "text": "know",
+          "startTime": 226580,
+          "endTime": 227390
+        }
+      ]
+    },
+    {
+      "startTime": 227570,
+      "endTime": 236060,
+      "words": [
+        {
+          "text": "It ",
+          "startTime": 227570,
+          "endTime": 228110
+        },
+        {
+          "text": "is ",
+          "startTime": 228110,
+          "endTime": 228530
+        },
+        {
+          "text": "the ",
+          "startTime": 228530,
+          "endTime": 228890
+        },
+        {
+          "text": "pain ",
+          "startTime": 228890,
+          "endTime": 229880
+        },
+        {
+          "text": "that ",
+          "startTime": 229880,
+          "endTime": 230180
+        },
+        {
+          "text": "makes ",
+          "startTime": 230180,
+          "endTime": 231260
+        },
+        {
+          "text": "us ",
+          "startTime": 231260,
+          "endTime": 231740
+        },
+        {
+          "text": "all ",
+          "startTime": 231740,
+          "endTime": 232010
+        },
+        {
+          "text": "human ",
+          "startTime": 232010,
+          "endTime": 234680
+        },
+        {
+          "text": "after ",
+          "startTime": 234680,
+          "endTime": 235370
+        },
+        {
+          "text": "all",
+          "startTime": 235370,
+          "endTime": 236060
+        }
+      ]
+    },
+    {
+      "startTime": 236180,
+      "endTime": 241850,
+      "words": [
+        {
+          "text": "Warm ",
+          "startTime": 236180,
+          "endTime": 237170
+        },
+        {
+          "text": "old ",
+          "startTime": 237170,
+          "endTime": 237440
+        },
+        {
+          "text": "sepia ",
+          "startTime": 237440,
+          "endTime": 239270
+        },
+        {
+          "text": "photographs ",
+          "startTime": 239270,
+          "endTime": 241130
+        },
+        {
+          "text": "show",
+          "startTime": 241130,
+          "endTime": 241850
+        }
+      ]
+    },
+    {
+      "startTime": 242120,
+      "endTime": 245540,
+      "words": [
+        {
+          "text": "Our ",
+          "startTime": 242120,
+          "endTime": 242480
+        },
+        {
+          "text": "fragile ",
+          "startTime": 242480,
+          "endTime": 243440
+        },
+        {
+          "text": "precious ",
+          "startTime": 243440,
+          "endTime": 244790
+        },
+        {
+          "text": "world",
+          "startTime": 244790,
+          "endTime": 245540
+        }
+      ]
+    },
+    {
+      "startTime": 245690,
+      "endTime": 252050,
+      "words": [
+        {
+          "text": "Must ",
+          "startTime": 245690,
+          "endTime": 246170
+        },
+        {
+          "text": "protect ",
+          "startTime": 246170,
+          "endTime": 247640
+        },
+        {
+          "text": "it",
+          "startTime": 247640,
+          "endTime": 248000
+        },
+        {
+          "text": ",",
+          "startTime": 248000,
+          "endTime": 248000
+        },
+        {
+          "text": "respond ",
+          "startTime": 248000,
+          "endTime": 249350
+        },
+        {
+          "text": "to ",
+          "startTime": 249350,
+          "endTime": 249830
+        },
+        {
+          "text": "the ",
+          "startTime": 249830,
+          "endTime": 250130
+        },
+        {
+          "text": "call",
+          "startTime": 250130,
+          "endTime": 252050
+        }
+      ]
+    }
+  ],
+  "wordSource": "netease-yrc",
+  "wordSourceUrl": "https://music.163.com/api/song/lyric?id=33252555&lv=-1&tv=-1&yv=-1",
+  "wordMatch": {
+    "neteaseId": "33252555",
+    "duration": 257.813,
+    "delta": 0
+  },
+  "wordFetchedAt": "2026-12-07",
+  "instrumental": false,
+  "source": "netease",
+  "sourceUrl": "https://music.163.com/song?id=33252555",
+  "match": {
+    "title": "108",
+    "artist": "mpi, 小林未郁",
+    "album": "終わりのセラフ オリジナルサウンドトラック",
+    "duration": 257.813,
+    "delta": 0
+  },
+  "fetchedAt": "2026-12-07"
+}

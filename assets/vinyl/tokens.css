@@ -1,0 +1,203 @@
+@layer reset, tokens, base, layout, components, studio, overlays, motion;
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-latin.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+
+@layer reset {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body, h1, h2, h3, h4, p, figure, blockquote, dl, dd, ul, ol {
+    margin: 0;
+  }
+
+  ul, ol {
+    padding: 0;
+    list-style: none;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  button, input, select, textarea {
+    color: inherit;
+    font: inherit;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    opacity: .48;
+    cursor: default;
+  }
+
+  img, svg, canvas {
+    display: block;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@layer tokens {
+  :root {
+    color-scheme: dark;
+
+    /* 电影暗房基底色板 */
+    --bg: #0a0a0d;
+    --bg-elevated: #111117;
+    --surface: #15151d;
+    --surface-2: #1c1c26;
+    --surface-glass: rgb(16 16 23 / .8);
+    --paper: var(--surface);
+
+    --ink: #f4f2ee;
+    --muted: #a29eae;
+    --subtle: #747180;
+    --line: rgb(255 255 255 / .09);
+    --line-soft: rgb(255 255 255 / .055);
+    --line-strong: rgb(255 255 255 / .18);
+
+    /* 动态氛围主色（默认绯樱暗房，封面取色后实时更新） */
+    --accent: #f0a1bc;
+    --accent-rgb: 240, 161, 188;
+    --accent-deep: #2a141f;
+    --accent-deep-rgb: 42, 20, 31;
+    --accent-ink: #0d0b10;
+
+    /* 字体体系 */
+    --font-display: "DM Sans", "PingFang SC", "Microsoft YaHei UI", "Noto Sans CJK SC", sans-serif;
+    --font-mono: "Cascadia Mono", "JetBrains Mono", Consolas, "Microsoft YaHei UI", monospace;
+
+    /* 布局与圆角尺度 */
+    --container-max: 1360px;
+    --studio-max: 1640px;
+    --gutter: clamp(24px, 3.4vw, 56px);
+    --section-gap: clamp(68px, 7vw, 112px);
+    --radius-sm: 6px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+    --radius-xl: 24px;
+    --radius-pill: 9999px;
+
+    /* 动效曲线 */
+    --ease-out: cubic-bezier(.16, 1, .3, 1);
+    --dur-fast: 180ms;
+    --dur-med: 340ms;
+    --dur-theme: 520ms;
+  }
+
+  /* 手动固定色板覆盖（当用户选择非自动取色模式时） */
+  :root[data-palette-mode="sakura"] {
+    --accent: #f0a1bc;
+    --accent-rgb: 240, 161, 188;
+    --accent-deep: #2a141f;
+    --accent-deep-rgb: 42, 20, 31;
+  }
+
+  :root[data-palette-mode="glacier"] {
+    --accent: #8dd3f5;
+    --accent-rgb: 141, 211, 245;
+    --accent-deep: #102433;
+    --accent-deep-rgb: 16, 36, 51;
+  }
+
+  :root[data-palette-mode="amber"] {
+    --accent: #e9c487;
+    --accent-rgb: 233, 196, 135;
+    --accent-deep: #2a2013;
+    --accent-deep-rgb: 42, 32, 19;
+  }
+}
+
+@layer base {
+  body {
+    min-width: 960px;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.68 var(--font-display);
+    overflow-x: clip;
+  }
+
+  /* 仅禁止拖拽与按钮上的误选中，保留正文、经历、歌词的自由选中复制 */
+  button,
+  [role="button"],
+  input[type="range"],
+  .vinyl-disc-stage,
+  #tutu-dock {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+
+  ::selection {
+    background: rgb(var(--accent-rgb) / .34);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  section[id] {
+    scroll-margin-top: 88px;
+  }
+
+  .container {
+    width: min(var(--container-max), calc(100% - 2 * var(--gutter)));
+    margin-inline: auto;
+  }
+
+  .mono-label {
+    font: 12px/1.4 var(--font-mono);
+    letter-spacing: .06em;
+    color: var(--muted);
+  }
+
+  .visually-hidden,
+  .skip-link:not(:focus) {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .skip-link {
+    position: fixed;
+    top: 12px;
+    left: 12px;
+    z-index: 200;
+    padding: 8px 16px;
+    border: 1px solid var(--accent);
+    border-radius: var(--radius-sm);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 13px;
+  }
+
+  svg.lucide {
+    width: 16px;
+    height: 16px;
+    stroke-width: 1.75;
+    flex: none;
+  }
+}

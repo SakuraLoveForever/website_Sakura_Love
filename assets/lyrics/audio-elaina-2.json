@@ -1,0 +1,22 @@
+{
+  "id": "audio-elaina-2",
+  "group": "elaina",
+  "title": "灰色のサーガ",
+  "artist": "ChouCho",
+  "audio": "assets/music/elaina/2.mp3",
+  "neteaseId": "3448123970",
+  "duration": 210.867,
+  "lyric": "月明かり照らす 小道を通り抜け\n優しさの裏に 隠れた甘い毒に\n惑わされないよう\n\n守りたいもの 守る強さ\nいつか必ず手に入れると信じて\n\n新しい明日へ 行くよ\n喜びも絶望も超えて 急ぐその先へ\nただ「知りたい」から\n出会い 学び 選ぶ道で 綴る\n私だけの物語 誰も見たことのない\nその1ページを\n\n芳しく香る花弁 避けるように\n目の前に映る 綺麗な言葉たちに\n惑わされないよう 真実を見極めるため\n\n追い風も向かい風も味方にして進もう\n予測不能な未来切り拓き\n\n叶えたい望みを 叶えられる強さ\nいつか必ず手に入れると信じて\n\n新しい明日へ 行くよ\n悲しみも幸せも超えて 祈るその先へ\nまだ「知りたい」から\n出会い 別れ 繰り返して 刻む\n私だけの物語 誰も見たことのない\n結末となる その1ページを",
+  "synced": false,
+  "instrumental": false,
+  "source": "lrclib",
+  "sourceUrl": "https://lrclib.net/api/get/18032053",
+  "match": {
+    "title": "灰色のサーガ",
+    "artist": "ChouCho",
+    "album": "ChouCho the BEST",
+    "duration": 211,
+    "delta": 0.13300000000000978
+  },
+  "fetchedAt": "2026-12-07"
+}

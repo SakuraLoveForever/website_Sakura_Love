@@ -1,12 +1,11 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "tracks": [
     {
       "role": "02",
       "trackNumber": 1,
       "title": "Beautiful World",
       "artist": "XX:me",
-      "album": "ダーリン・イン・ザ・フランキス エンディング集 vol.1",
       "duration": 261.215,
       "neteaseId": "547976226",
       "onlineDuration": 258.586
@@ -16,7 +15,6 @@
       "trackNumber": 2,
       "title": "トリカゴ (鸟笼)",
       "artist": "XX:me",
-      "album": "ダーリン・イン・ザ・フランキス エンディング集 vol.1",
       "duration": 221.535,
       "neteaseId": "547971231",
       "onlineDuration": 219.924
@@ -26,7 +24,6 @@
       "trackNumber": 3,
       "title": "トリカゴ (鸟笼)",
       "artist": "戸松遥、市之濑加那、山下七海、早見沙織、石上静香",
-      "album": null,
       "duration": 106.998,
       "neteaseId": null,
       "onlineDuration": null
@@ -36,17 +33,33 @@
       "trackNumber": 4,
       "title": "KISS OF DEATH (Produced by HYDE)",
       "artist": "中島美嘉",
-      "album": "KISS OF DEATH（Produced by HYDE）",
       "duration": 250.41,
       "neteaseId": "543988784",
       "onlineDuration": 249.753
+    },
+    {
+      "role": "02",
+      "trackNumber": 5,
+      "title": "真夏のセツナ",
+      "artist": "XX:me",
+      "duration": 223.242,
+      "neteaseId": "547973234",
+      "onlineDuration": 223.242
+    },
+    {
+      "role": "02",
+      "trackNumber": 6,
+      "title": "ひとり",
+      "artist": "戸松遥",
+      "duration": 241.813,
+      "neteaseId": "862098473",
+      "onlineDuration": 241.813
     },
     {
       "role": "akame",
       "trackNumber": 1,
       "title": "Skyreach",
       "artist": "雨宮天",
-      "album": "Skyreach",
       "duration": 270.002,
       "neteaseId": "28936241",
       "onlineDuration": 269.931
@@ -56,7 +69,6 @@
       "trackNumber": 2,
       "title": "月灯り",
       "artist": "雨宮天",
-      "album": "月灯り",
       "duration": 261.329,
       "neteaseId": "29744626",
       "onlineDuration": 261.27
@@ -66,7 +78,6 @@
       "trackNumber": 3,
       "title": "こんな世界、知りたくなかった",
       "artist": "沢井美空",
-      "album": "こんな世界、知りたくなかった。",
       "duration": 257.985,
       "neteaseId": "28854949",
       "onlineDuration": 257.927
@@ -76,7 +87,6 @@
       "trackNumber": 4,
       "title": "ライアーマスク",
       "artist": "真山りか",
-      "album": "Liar Mask",
       "duration": 293.695,
       "neteaseId": "29758107",
       "onlineDuration": 291.271
@@ -86,7 +96,6 @@
       "trackNumber": 1,
       "title": "優しさの理由",
       "artist": "ChouCho",
-      "album": "J-アニソン神曲祭り -パラダイス- [DJ和 in No.1胸熱MIX]",
       "duration": 91.011,
       "neteaseId": "28050619",
       "onlineDuration": 90.984
@@ -96,37 +105,69 @@
       "trackNumber": 2,
       "title": "まどろみの約束",
       "artist": "佐藤聡美, 茅野愛衣",
-      "album": "まどろみの約束",
       "duration": 267.912,
       "neteaseId": "27552690",
       "onlineDuration": 267.84
+    },
+    {
+      "role": "chitanda",
+      "trackNumber": 3,
+      "title": "未完成ストライド",
+      "artist": "こだまさおり",
+      "duration": 266.161,
+      "neteaseId": "608129",
+      "onlineDuration": 266.16
+    },
+    {
+      "role": "chitanda",
+      "trackNumber": 4,
+      "title": "君にまつわるミステリー",
+      "artist": "佐藤聡美, 茅野愛衣",
+      "duration": 256.733,
+      "neteaseId": "28457250",
+      "onlineDuration": 256.733
     },
     {
       "role": "chtholly",
       "trackNumber": 1,
       "title": "DEAREST DROP",
       "artist": "田所あずさ",
-      "album": "AZUSA TADOKORO 10th Anniversary Best Album HARE",
       "duration": 304.091,
       "neteaseId": "2721051837",
       "onlineDuration": 304.026
+    },
+    {
+      "role": "chtholly",
+      "trackNumber": 2,
+      "title": "フロム",
+      "artist": "TRUE",
+      "duration": 253.967,
+      "neteaseId": "2668592476",
+      "onlineDuration": 253.966
     },
     {
       "role": "elaina",
       "trackNumber": 1,
       "title": "リテラチュア（《魔女之旅》OP）",
       "artist": "凉悦Suzuya",
-      "album": "リテラチュア",
       "duration": 238.054,
       "neteaseId": "1938041211",
-      "onlineDuration": 238.0
+      "onlineDuration": 238
+    },
+    {
+      "role": "elaina",
+      "trackNumber": 2,
+      "title": "灰色のサーガ",
+      "artist": "ChouCho",
+      "duration": 210.867,
+      "neteaseId": "3448123970",
+      "onlineDuration": 210.866
     },
     {
       "role": "eriyi",
       "trackNumber": 1,
       "title": "最后的旅行 - 记《龙族》绘梨衣（日语版）",
       "artist": "Rainton桐",
-      "album": "最后的旅行 - 记《龙族》绘梨衣",
       "duration": 287.138,
       "neteaseId": "423703393",
       "onlineDuration": 286.839
@@ -136,137 +177,78 @@
       "trackNumber": 2,
       "title": "IVORY TOWER (龙族动画OP)",
       "artist": "如释鸟Birdiee",
-      "album": "【龙族】IVORY TOWER -Birdiee翻唱",
       "duration": 177.864,
       "neteaseId": "2617935584",
       "onlineDuration": 177.802
     },
     {
-      "role": "esdeath",
-      "trackNumber": 1,
-      "title": "Skyreach",
-      "artist": "雨宮天",
-      "album": "Skyreach",
-      "duration": 270.002,
-      "neteaseId": "28936241",
-      "onlineDuration": 269.931
-    },
-    {
-      "role": "esdeath",
-      "trackNumber": 2,
-      "title": "月灯り",
-      "artist": "雨宮天",
-      "album": "月灯り",
-      "duration": 261.329,
-      "neteaseId": "29744626",
-      "onlineDuration": 261.27
-    },
-    {
-      "role": "esdeath",
+      "role": "eriyi",
       "trackNumber": 3,
-      "title": "こんな世界、知りたくなかった",
-      "artist": "沢井美空",
-      "album": "こんな世界、知りたくなかった。",
-      "duration": 257.985,
-      "neteaseId": "28854949",
-      "onlineDuration": 257.927
-    },
-    {
-      "role": "esdeath",
-      "trackNumber": 4,
-      "title": "ライアーマスク",
-      "artist": "真山りか",
-      "album": "Liar Mask",
-      "duration": 293.695,
-      "neteaseId": "29758107",
-      "onlineDuration": 291.271
+      "title": "永昼",
+      "artist": "马里奥（Mario）",
+      "duration": 226.44,
+      "neteaseId": "1294899568",
+      "onlineDuration": 226.44
     },
     {
       "role": "iroha",
       "trackNumber": 1,
       "title": "星降る海",
       "artist": "Aqu3ra, 早見沙織",
-      "album": "超かぐや姫！",
       "duration": 253.512,
       "neteaseId": "3340112782",
       "onlineDuration": 253.441
     },
     {
-      "role": "kaguya",
-      "trackNumber": 1,
-      "title": "星降る海",
-      "artist": "Aqu3ra, 早見沙織",
-      "album": "超かぐや姫！",
-      "duration": 253.512,
-      "neteaseId": "3340112782",
-      "onlineDuration": 253.441
+      "role": "iroha",
+      "trackNumber": 2,
+      "title": "ray (超かぐや姫！ Version)",
+      "artist": "かぐや(cv.夏吉ゆうこ), 月見ヤチヨ(cv.早見沙織)",
+      "duration": 301.617,
+      "neteaseId": "3340114786",
+      "onlineDuration": 301.62
+    },
+    {
+      "role": "iroha",
+      "trackNumber": 3,
+      "title": "ワールドイズマイン (かぐや&月見ヤチヨ ver.) [CPK! Remix]",
+      "artist": "ryo (supercell), 夏吉ゆうこ, 早見沙織",
+      "duration": 226,
+      "neteaseId": "3340105621",
+      "onlineDuration": 226
     },
     {
       "role": "krul",
       "trackNumber": 1,
       "title": "X.U.",
       "artist": "SawanoHiroyuki[nZk], R!N, Gemie",
-      "album": "X.U. / scaPEGoat",
       "duration": 283.92,
       "neteaseId": "32102071",
       "onlineDuration": 283.858
     },
     {
-      "role": "mine",
-      "trackNumber": 1,
-      "title": "Skyreach",
-      "artist": "雨宮天",
-      "album": "Skyreach",
-      "duration": 270.002,
-      "neteaseId": "28936241",
-      "onlineDuration": 269.931
-    },
-    {
-      "role": "mine",
+      "role": "krul",
       "trackNumber": 2,
-      "title": "月灯り",
-      "artist": "雨宮天",
-      "album": "月灯り",
-      "duration": 261.329,
-      "neteaseId": "29744626",
-      "onlineDuration": 261.27
+      "title": "108",
+      "artist": "mpi, 小林未郁",
+      "duration": 257.813,
+      "neteaseId": "33252555",
+      "onlineDuration": 257.81
     },
     {
-      "role": "mine",
+      "role": "krul",
       "trackNumber": 3,
-      "title": "こんな世界、知りたくなかった",
-      "artist": "沢井美空",
-      "album": "こんな世界、知りたくなかった。",
-      "duration": 257.985,
-      "neteaseId": "28854949",
-      "onlineDuration": 257.927
-    },
-    {
-      "role": "mine",
-      "trackNumber": 4,
-      "title": "ライアーマスク",
-      "artist": "真山りか",
-      "album": "Liar Mask",
-      "duration": 293.695,
-      "neteaseId": "29758107",
-      "onlineDuration": 291.271
-    },
-    {
-      "role": "shinoa",
-      "trackNumber": 1,
-      "title": "X.U.",
-      "artist": "SawanoHiroyuki[nZk], R!N, Gemie",
-      "album": "X.U. / scaPEGoat",
-      "duration": 283.92,
-      "neteaseId": "32102071",
-      "onlineDuration": 283.858
+      "title": "scaPEGoat (TV size)",
+      "artist": "SawanoHiroyuki[nZk]:Yosh",
+      "duration": 92.893,
+      "neteaseId": "33252558",
+      "onlineDuration": 92.89
     },
     {
       "role": "sora",
       "trackNumber": 1,
       "title": "比翼の羽根",
       "artist": "eufonius",
-      "album": "比翼の羽根",
       "duration": 284.082,
       "neteaseId": "718551",
       "onlineDuration": 284.013
@@ -276,7 +258,6 @@
       "trackNumber": 2,
       "title": "ヨスガノソラ メインテーマ -記憶-",
       "artist": "市川淳",
-      "album": "『ヨスガノソラ』オリジナルサウンドトラック-New-",
       "duration": 180.312,
       "neteaseId": "477931",
       "onlineDuration": 180.244
@@ -286,27 +267,33 @@
       "trackNumber": 3,
       "title": "ヨスガノソラ メインテーマ -遠い空へ-",
       "artist": "市川淳",
-      "album": "『ヨスガノソラ』オリジナルサウンドトラック-New-",
       "duration": 211.2,
       "neteaseId": "477913",
       "onlineDuration": 211.133
+    },
+    {
+      "role": "sora",
+      "trackNumber": 4,
+      "title": "ツナグキズナ",
+      "artist": "Team.ねこかん[猫], 天乙准花",
+      "duration": 275.92,
+      "neteaseId": "854398",
+      "onlineDuration": 275.92
     },
     {
       "role": "toki",
       "trackNumber": 1,
       "title": "Departures ~あなたにおくるアイの歌~",
       "artist": "EGOIST",
-      "album": "ノイタミナ FAN BEST",
       "duration": 253.623,
       "neteaseId": "31649312",
-      "onlineDuration": 253.0
+      "onlineDuration": 253
     },
     {
       "role": "toki",
       "trackNumber": 2,
       "title": "Euterpe",
       "artist": "EGOIST",
-      "album": "Departures~あなたにおくるアイの歌~",
       "duration": 228.963,
       "neteaseId": "722932",
       "onlineDuration": 228.902
@@ -316,7 +303,6 @@
       "trackNumber": 3,
       "title": "エウテルペ",
       "artist": "EGOIST",
-      "album": null,
       "duration": 228.911,
       "neteaseId": "722932",
       "onlineDuration": 228.902
@@ -326,17 +312,42 @@
       "trackNumber": 4,
       "title": "βios",
       "artist": "小林未郁",
-      "album": "ギルティクラウン オリジナルサウンドトラック",
       "duration": 273.868,
       "neteaseId": "498096",
       "onlineDuration": 273.809
+    },
+    {
+      "role": "toki",
+      "trackNumber": 5,
+      "title": "My Dearest",
+      "artist": "supercell",
+      "duration": 93.68,
+      "neteaseId": "31649311",
+      "onlineDuration": 93.68
+    },
+    {
+      "role": "toki",
+      "trackNumber": 6,
+      "title": "The Everlasting Guilty Crown",
+      "artist": "EGOIST",
+      "duration": 93.087,
+      "neteaseId": "31649313",
+      "onlineDuration": 93
+    },
+    {
+      "role": "toki",
+      "trackNumber": 7,
+      "title": "告白",
+      "artist": "supercell",
+      "duration": 90.292,
+      "neteaseId": "31649314",
+      "onlineDuration": 90
     },
     {
       "role": "violet",
       "trackNumber": 1,
       "title": "Sincerely（钢琴版）",
       "artist": "Noriチャ",
-      "album": "紫罗兰永恒花园",
       "duration": 293.376,
       "neteaseId": "1957279659",
       "onlineDuration": 293.326
@@ -346,7 +357,6 @@
       "trackNumber": 2,
       "title": "Sincerely",
       "artist": "TRUE",
-      "album": "TRUE the BEST",
       "duration": 275.252,
       "neteaseId": "2668592477",
       "onlineDuration": 275.2
@@ -356,7 +366,6 @@
       "trackNumber": 3,
       "title": "《紫罗兰永恒花园》ED 交响版 纯音乐",
       "artist": "大白梨SoDa",
-      "album": "《紫罗兰永恒花园》ED 交响版 纯音乐",
       "duration": 209.136,
       "neteaseId": "1824725160",
       "onlineDuration": 209.081
@@ -366,106 +375,90 @@
       "trackNumber": 4,
       "title": "莱顿，无战事（双笛琴重奏Edit.）",
       "artist": "神隐归宗",
-      "album": "莱顿，无战事（紫罗兰永恒花园 EDみちしるべ 改编曲）",
       "duration": 163.004,
       "neteaseId": "534512244",
       "onlineDuration": 162.933
     },
     {
-      "role": "yachiyo",
-      "trackNumber": 1,
-      "title": "星降る海",
-      "artist": "Aqu3ra, 早見沙織",
-      "album": "超かぐや姫！",
-      "duration": 253.512,
-      "neteaseId": "3340112782",
-      "onlineDuration": 253.441
+      "role": "violet",
+      "trackNumber": 5,
+      "title": "WILL",
+      "artist": "TRUE",
+      "duration": 330.467,
+      "neteaseId": "2668592478",
+      "onlineDuration": 330.466
     },
     {
-      "role": "emilia",
-      "trackNumber": 1,
-      "title": "Stay Alive",
-      "artist": "EMILIA (CV: 高橋李依)",
-      "album": "Re:ゼロから始める異世界生活",
-      "duration": 267.238458,
-      "neteaseId": null,
-      "onlineDuration": null,
-      "playlistGroup": "rezero"
-    },
-    {
-      "role": "emilia",
-      "trackNumber": 2,
-      "title": "STYX HELIX",
-      "artist": "MYTH & ROID",
-      "album": "Re:ゼロから始める異世界生活",
-      "duration": 289.622494,
-      "neteaseId": null,
-      "onlineDuration": null,
-      "playlistGroup": "rezero"
-    },
-    {
-      "role": "rem",
-      "trackNumber": 1,
-      "title": "STRAIGHT BET",
-      "artist": "MYTH & ROID",
-      "album": "Re:ゼロから始める異世界生活",
-      "duration": 251.5,
-      "neteaseId": null,
-      "onlineDuration": null
-    },
-    {
-      "role": "rem",
-      "trackNumber": 2,
-      "title": "Stay Alive (Stella ver.)",
-      "artist": "高橋李依",
-      "album": "Re:ゼロから始める異世界生活",
-      "duration": 267.3,
-      "neteaseId": null,
-      "onlineDuration": null
-    },
-    {
-      "role": "rem",
-      "trackNumber": 3,
-      "title": "STYX HELIX (Rem ver.)",
-      "artist": "MYTH & ROID",
-      "album": "Re:ゼロから始める異世界生活",
-      "duration": 291.4,
-      "neteaseId": null,
-      "onlineDuration": null
+      "role": "violet",
+      "trackNumber": 6,
+      "title": "エイミー",
+      "artist": "茅原実里",
+      "duration": 294.293,
+      "neteaseId": "1483234270",
+      "onlineDuration": 294.293
     },
     {
       "role": "rem",
       "trackNumber": 4,
       "title": "Wishing",
       "artist": "レム (CV: 水瀬いのり)",
-      "album": "Re:ゼロから始める異世界生活",
       "duration": 311.249688,
-      "neteaseId": null,
-      "onlineDuration": null,
-      "playlistGroup": "rezero"
-    },
-    {
-      "role": "rem",
-      "trackNumber": 5,
-      "title": "Re:ゼロから始める異世界生活 OST",
-      "artist": "末廣健一郎",
-      "album": "Re:ゼロから始める異世界生活",
-      "duration": 259.7,
       "neteaseId": null,
       "onlineDuration": null
     },
     {
-      "role": "rezero",
-      "trackNumber": 2,
+      "role": "rem",
+      "trackNumber": 6,
       "title": "Memento",
       "artist": "nonoc",
-      "album": "TVアニメ「Re:ゼロから始める異世界生活」第2期エンディングテーマ「Memento」 歌：nonoc",
-      "duration": null,
-      "neteaseId": "1475841362",
-      "onlineDuration": 304.483,
-      "source": "https://nonoc.bitfan.id/contents/187872",
-      "officialVideo": "https://www.youtube.com/watch?v=jfvB3DPJ4FU",
-      "unavailableReason": "缺少本地完整音源；官方网易云接口当前未提供公开播放地址。"
+      "duration": 304.813,
+      "neteaseId": "1964102917",
+      "onlineDuration": 304.81
+    },
+    {
+      "role": "emilia",
+      "trackNumber": 1,
+      "title": "Stay Alive",
+      "artist": "EMILIA (CV: 高橋李依)",
+      "duration": 267.238458,
+      "neteaseId": null,
+      "onlineDuration": null
+    },
+    {
+      "role": "emilia",
+      "trackNumber": 2,
+      "title": "STYX HELIX",
+      "artist": "MYTH & ROID",
+      "duration": 289.622494,
+      "neteaseId": null,
+      "onlineDuration": null
+    },
+    {
+      "role": "rem",
+      "trackNumber": 1,
+      "title": "STRAIGHT BET",
+      "artist": "MYTH & ROID",
+      "duration": 251.449,
+      "neteaseId": null,
+      "onlineDuration": null
+    },
+    {
+      "role": "rem",
+      "trackNumber": 7,
+      "title": "Long shot",
+      "artist": "前島麻由",
+      "duration": 255.132,
+      "neteaseId": "1964102918",
+      "onlineDuration": 255.132
+    },
+    {
+      "role": "rem",
+      "trackNumber": 8,
+      "title": "Realize (TV Size)",
+      "artist": "鈴木このみ",
+      "duration": 90.186,
+      "neteaseId": "1463652411",
+      "onlineDuration": 90.226
     }
   ]
 }

@@ -95,6 +95,21 @@
       ]
     },
     {
+      "original": "assets/backgrounds/chitanda/4.jpg",
+      "display": "assets/music-artwork/display/backgrounds/chitanda/4.webp",
+      "originalSha256": "796f6861059e533be7a184ab98998b8f36fde7a0f1ac3bb62fc137d1dfa37a1c",
+      "originalBytes": 619725,
+      "displayBytes": 440420,
+      "originalSize": [
+        4444,
+        2500
+      ],
+      "displaySize": [
+        2560,
+        1440
+      ]
+    },
+    {
       "original": "assets/backgrounds/chtholly/1.jpg",
       "display": "assets/music-artwork/display/backgrounds/chtholly/1.webp",
       "originalSha256": "aff360c35a2b13a3704a801669933f2ada478457c58abd8cb05fba8ebeec4490",
@@ -107,6 +122,51 @@
       "displaySize": [
         600,
         838
+      ]
+    },
+    {
+      "original": "assets/backgrounds/chtholly/2.png",
+      "display": "assets/music-artwork/display/backgrounds/chtholly/2.webp",
+      "originalSha256": "0e2a757cbf08f87f2533f26fa9a00d5c1a9011cdefce14ce5bc730ba7c4951e9",
+      "originalBytes": 2688774,
+      "displayBytes": 293554,
+      "originalSize": [
+        1718,
+        1154
+      ],
+      "displaySize": [
+        1718,
+        1154
+      ]
+    },
+    {
+      "original": "assets/backgrounds/chtholly/3.jpg",
+      "display": "assets/music-artwork/display/backgrounds/chtholly/3.webp",
+      "originalSha256": "b453aa83a38e366b8c67773df5390b1bdfea2522101ac34391bad9e221a2e05c",
+      "originalBytes": 1075330,
+      "displayBytes": 196256,
+      "originalSize": [
+        3694,
+        2078
+      ],
+      "displaySize": [
+        2560,
+        1440
+      ]
+    },
+    {
+      "original": "assets/backgrounds/chtholly/4.jpg",
+      "display": "assets/music-artwork/display/backgrounds/chtholly/4.webp",
+      "originalSha256": "102cf5c490dae080c2e28f23b94eac573de6495b954626a0b649c27c6d49b0db",
+      "originalBytes": 1273724,
+      "displayBytes": 278926,
+      "originalSize": [
+        1539,
+        962
+      ],
+      "displaySize": [
+        1539,
+        962
       ]
     },
     {
@@ -272,6 +332,21 @@
       "displaySize": [
         942,
         942
+      ]
+    },
+    {
+      "original": "assets/backgrounds/iroha/3.jpg",
+      "display": "assets/backgrounds/iroha/3.jpg",
+      "originalSha256": "3925c67c23e34a19f2ea9e29bd2d213f1b9facb50fb74d93559fe04a4738e0d1",
+      "originalBytes": 786599,
+      "displayBytes": 786599,
+      "originalSize": [
+        1715,
+        1382
+      ],
+      "displaySize": [
+        1715,
+        1382
       ]
     },
     {
@@ -467,6 +542,21 @@
       "displaySize": [
         2080,
         2192
+      ]
+    },
+    {
+      "original": "assets/backgrounds/sora/2.jpg",
+      "display": "assets/music-artwork/display/backgrounds/sora/2.webp",
+      "originalSha256": "dd9b9021418f1936a3be72497cb9767283e0aef7ddffb0635c7bea5510aa5aae",
+      "originalBytes": 382417,
+      "displayBytes": 354528,
+      "originalSize": [
+        1920,
+        1200
+      ],
+      "displaySize": [
+        1920,
+        1200
       ]
     },
     {
@@ -722,6 +812,21 @@
       "displaySize": [
         1772,
         1772
+      ]
+    },
+    {
+      "original": "assets/music-artwork/rezero/emilia/3.jpg",
+      "display": "assets/music-artwork/rezero/emilia/3.jpg",
+      "originalSha256": "9e873038647797e537057e8fa89eb673f8cacc50346b211d0b31cb346b2f490f",
+      "originalBytes": 226074,
+      "displayBytes": 226074,
+      "originalSize": [
+        2048,
+        1647
+      ],
+      "displaySize": [
+        2048,
+        1647
       ]
     },
     {

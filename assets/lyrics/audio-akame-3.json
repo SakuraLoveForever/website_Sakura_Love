@@ -3998,7 +3998,7 @@
     "duration": 257.927,
     "delta": 0.057999999999992724
   },
-  "wordFetchedAt": "2026-12-05",
+  "wordFetchedAt": "2026-12-07",
   "instrumental": false,
   "source": "netease",
   "sourceUrl": "https://music.163.com/song?id=28854949",
@@ -4009,5 +4009,5 @@
     "duration": 257.927,
     "delta": 0.057999999999992724
   },
-  "fetchedAt": "2026-12-05"
+  "fetchedAt": "2026-12-07"
 }
