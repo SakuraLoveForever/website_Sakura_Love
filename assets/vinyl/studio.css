@@ -37,7 +37,7 @@
 
   .studio-search:focus-within {
     border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / .16);
+    box-shadow: 0 0 0 3px rgba(var(--accent-rgb), .16);
   }
 
   .studio-search input {
@@ -115,8 +115,8 @@
   .studio-grid {
     display: grid;
     grid-template-columns: clamp(202px, 14.5vw, 250px) minmax(0, 1fr) clamp(300px, 27vw, 450px);
-    height: clamp(560px, calc(100vh - 208px), 820px);
-    min-height: 540px;
+    height: clamp(480px, calc(100vh - 328px), 820px);
+    min-height: 480px;
   }
 
   .studio-shell.is-immersive .studio-grid,
@@ -198,8 +198,8 @@
 
   .music-series-button[aria-pressed="true"] {
     color: var(--accent);
-    border-color: rgb(var(--accent-rgb) / .28);
-    background: rgb(var(--accent-rgb) / .12);
+    border-color: rgba(var(--accent-rgb), .28);
+    background: rgba(var(--accent-rgb), .12);
     font-weight: 600;
   }
 
@@ -277,8 +277,8 @@
   }
 
   .music-group-card[aria-pressed="true"] {
-    border-color: rgb(var(--accent-rgb) / .55);
-    background: rgb(var(--accent-rgb) / .13);
+    border-color: rgba(var(--accent-rgb), .55);
+    background: rgba(var(--accent-rgb), .13);
     color: var(--ink);
   }
 
@@ -411,8 +411,8 @@
   }
 
   .artwork-autorotate-toggle:has(input:checked) {
-    border-color: rgb(var(--accent-rgb) / .48);
-    background: rgb(var(--accent-rgb) / .16);
+    border-color: rgba(var(--accent-rgb), .48);
+    background: rgba(var(--accent-rgb), .16);
   }
 
   .artwork-autorotate-toggle input[type="checkbox"] {
@@ -434,8 +434,8 @@
 
   .artwork-autorotate-toggle--compact:has(input:checked) {
     color: var(--ink);
-    border-color: rgb(var(--accent-rgb) / .4);
-    background: rgb(var(--accent-rgb) / .12);
+    border-color: rgba(var(--accent-rgb), .4);
+    background: rgba(var(--accent-rgb), .12);
   }
 
   .music-artwork-nav .icon-btn,
@@ -535,7 +535,7 @@
 
   .music-lyric-line[aria-current="true"] {
     color: var(--ink);
-    background: rgb(var(--accent-rgb) / .11);
+    background: rgba(var(--accent-rgb), .11);
     box-shadow: inset 2px 0 0 var(--accent);
     font-weight: 560;
   }
@@ -587,7 +587,7 @@
     padding: 0 11px;
     font-size: 12px;
     background: rgb(20 20 28 / .92);
-    border-color: rgb(var(--accent-rgb) / .5);
+    border-color: rgba(var(--accent-rgb), .5);
     color: var(--accent);
     box-shadow: 0 8px 20px rgb(0 0 0 / .45);
   }
@@ -661,7 +661,7 @@
     transform: translateX(-50%);
     z-index: 55;
     width: min(1140px, calc(100vw - 136px));
-    border: 1px solid rgb(var(--accent-rgb) / .3);
+    border: 1px solid rgba(var(--accent-rgb), .3);
     border-radius: var(--radius-xl);
     background: rgb(17 17 24 / .88);
     backdrop-filter: blur(22px) saturate(150%);
@@ -826,8 +826,8 @@
   }
 
   .music-track:has([aria-pressed="true"]) {
-    border-color: rgb(var(--accent-rgb) / .45);
-    background: rgb(var(--accent-rgb) / .12);
+    border-color: rgba(var(--accent-rgb), .45);
+    background: rgba(var(--accent-rgb), .12);
   }
 
   .music-track-play {
@@ -954,7 +954,7 @@
   .page-jump button:hover {
     color: var(--accent);
     border-color: var(--accent);
-    background: rgb(var(--accent-rgb) / .14);
+    background: rgba(var(--accent-rgb), .14);
   }
 
   .feedback {
@@ -963,7 +963,7 @@
     bottom: 16px;
     z-index: 95;
     padding: 9px 14px;
-    border: 1px solid rgb(var(--accent-rgb) / .4);
+    border: 1px solid rgba(var(--accent-rgb), .4);
     border-radius: var(--radius-md);
     background: rgb(20 20 28 / .96);
     color: var(--ink);
@@ -1050,7 +1050,7 @@
 
   .project-dot-btn[aria-pressed="true"] {
     border-color: var(--accent);
-    background: rgb(var(--accent-rgb) / .18);
+    background: rgba(var(--accent-rgb), .18);
     color: var(--accent);
   }
 
@@ -1112,8 +1112,8 @@
 
   .command-item.is-active,
   .command-item:hover {
-    border-color: rgb(var(--accent-rgb) / .28);
-    background: rgb(var(--accent-rgb) / .11);
+    border-color: rgba(var(--accent-rgb), .28);
+    background: rgba(var(--accent-rgb), .11);
     color: var(--ink);
   }
 
@@ -1210,7 +1210,7 @@
     width: max-content;
     max-width: min(390px, calc(100vw - 24px));
     padding: 13px 16px;
-    border: 1px solid rgb(var(--accent-rgb) / .35);
+    border: 1px solid rgba(var(--accent-rgb), .35);
     border-left: 3px solid var(--accent);
     border-radius: 12px;
     background: rgb(18 18 26 / .94);
@@ -1224,7 +1224,7 @@
     display: inline-block;
     padding: 2px 8px;
     border-radius: var(--radius-pill);
-    background: rgb(var(--accent-rgb) / .14);
+    background: rgba(var(--accent-rgb), .14);
     color: var(--accent);
     font: 11px/1.4 var(--font-mono);
   }

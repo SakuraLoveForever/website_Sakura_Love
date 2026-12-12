@@ -4,15 +4,19 @@
   "description": "这是我的个人网站，汇集了我的精华项目，充斥着绚丽的背景和曼妙的BGM，恭迎莅临！！！",
   "main": "script.js",
   "scripts": {
-    "test": "npx playwright test",
-    "test:ui": "npx playwright test --ui",
+    "test": "npm run test:current",
+    "test:ui": "npm run test:browser -- --ui",
+    "test:browser": "playwright test tests/midnight-vinyl.spec.js tests/vinyl-runtime.spec.js tests/vinyl-experience.spec.js tests/music-api.spec.js --workers=1 --timeout=90000",
     "start": "node server.js",
     "prepare:publish": "node tools/prepare-static-publish.js",
-    "pretest": "npm run prepare:publish",
     "pretest:ui": "npm run prepare:publish",
     "test:repo": "node --test tools/repository-hygiene.test.cjs",
     "pretest:current": "npm run prepare:publish",
-    "test:current": "npm run test:repo && playwright test tests/editorial-homepage.spec.js tests/editorial-motion.spec.js tests/editorial-spectrum.spec.js tests/editorial-themes-stage.spec.js tests/contact-removal.spec.js tests/project-images.spec.js tests/tutu-alignment.spec.js tests/music-library.spec.js tests/music-library-data.spec.js tests/music-api.spec.js tests/local-lyrics.spec.js tests/compact-player.spec.js tests/word-lyrics.spec.js",
+    "test:current": "npm run test:repo && npm run test:browser",
+    "pretest:legacy": "npm run prepare:publish",
+    "test:legacy": "playwright test tests/editorial-homepage.spec.js tests/editorial-motion.spec.js tests/editorial-spectrum.spec.js tests/editorial-themes-stage.spec.js tests/contact-removal.spec.js tests/project-images.spec.js tests/tutu-alignment.spec.js tests/music-library.spec.js tests/music-library-data.spec.js tests/music-api.spec.js tests/local-lyrics.spec.js tests/compact-player.spec.js tests/word-lyrics.spec.js",
+    "pretest:all": "npm run prepare:publish",
+    "test:all": "playwright test",
     "refresh:lyrics": "node tools/fetch-lyrics.js"
   },
   "repository": {

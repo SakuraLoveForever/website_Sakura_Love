@@ -365,6 +365,7 @@ static string GetContentType(string filePath) => Path.GetExtension(filePath).ToL
     ".html" => "text/html; charset=utf-8",
     ".css" => "text/css; charset=utf-8",
     ".js" => "application/javascript; charset=utf-8",
+    ".mjs" => "application/javascript; charset=utf-8",
     ".json" => "application/json; charset=utf-8",
     ".png" => "image/png",
     ".jpg" => "image/jpeg",
@@ -375,6 +376,7 @@ static string GetContentType(string filePath) => Path.GetExtension(filePath).ToL
     ".mp3" => "audio/mpeg",
     ".wav" => "audio/wav",
     ".webp" => "image/webp",
+    ".woff2" => "font/woff2",
     ".moc3" => "application/octet-stream",
     ".zip" => "application/zip",
     _ => "application/octet-stream"

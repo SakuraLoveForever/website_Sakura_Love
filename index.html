@@ -83,10 +83,10 @@
           这里收藏我的工程作品、跨界成长轨迹，以及一间随画册封面实时染色的深夜番剧听音室。
         </p>
 
-        <div class="hero-stats" aria-label="站点内容概览">
-          <div class="stat-chip"><strong>10</strong><span>精选作品</span></div>
-          <div class="stat-chip"><strong>07</strong><span>竞赛荣誉</span></div>
-          <div class="stat-chip"><strong>12</strong><span>番剧原声 · 51 曲</span></div>
+        <div class="hero-stats" role="group" aria-label="站点内容概览">
+          <div class="stat-chip"><strong data-site-count="projects">10</strong><span>精选作品</span></div>
+          <div class="stat-chip"><strong data-site-count="awards">07</strong><span>竞赛荣誉</span></div>
+          <div class="stat-chip"><strong data-site-count="series">12</strong><span>番剧原声 · <span data-site-count="tracks">51</span> 曲</span></div>
         </div>
 
         <div class="hero-actions">
@@ -112,7 +112,7 @@
         </div>
       </div>
 
-      <aside id="hero-vinyl-card" class="hero-vinyl-card" data-playing="false" aria-label="即时黑胶唱片台">
+      <div id="hero-vinyl-card" class="hero-vinyl-card" data-playing="false" role="group" aria-label="即时黑胶唱片台">
         <div class="vinyl-card-top">
           <span id="hero-series-pill" class="vinyl-series-pill">正在载入音轨</span>
           <div class="vinyl-card-actions">
@@ -125,7 +125,7 @@
         </div>
         <div class="vinyl-stage">
           <div id="hero-sleeve" class="vinyl-sleeve-wrap">
-            <img id="hero-cover-img" alt="当前曲目所属角色画册" decoding="async">
+            <img id="hero-cover-img" alt="" decoding="async">
           </div>
           <div class="vinyl-disc-stage" aria-hidden="true">
             <div class="vinyl-disc">
@@ -137,16 +137,16 @@
         </div>
         <div class="vinyl-meta">
           <div class="vinyl-track-text">
-            <h3 id="hero-track-title">正在读取曲目</h3>
+            <h2 id="hero-track-title">正在读取曲目</h2>
             <p id="hero-track-artist">Sakura Audio Library</p>
           </div>
           <div class="vinyl-controls">
-            <button id="hero-prev" type="button" class="icon-btn" aria-label="上一首"><i data-lucide="skip-back" aria-hidden="true"></i></button>
-            <button id="hero-play" type="button" class="play-fab" aria-label="播放当前曲目"><i data-lucide="play" aria-hidden="true"></i></button>
-            <button id="hero-next" type="button" class="icon-btn" aria-label="下一首"><i data-lucide="skip-forward" aria-hidden="true"></i></button>
+            <button id="hero-prev" type="button" class="icon-btn" aria-label="上一首" disabled><i data-lucide="skip-back" aria-hidden="true"></i></button>
+            <button id="hero-play" type="button" class="play-fab" aria-label="播放当前曲目" disabled><i data-lucide="play" aria-hidden="true"></i></button>
+            <button id="hero-next" type="button" class="icon-btn" aria-label="下一首" disabled><i data-lucide="skip-forward" aria-hidden="true"></i></button>
           </div>
         </div>
-      </aside>
+      </div>
     </section>
 
     <!-- ==================== 01 作品画廊 ==================== -->
@@ -164,7 +164,7 @@
         <span id="work-count" class="mono-label" aria-live="polite"></span>
       </div>
 
-      <div id="work-grid" class="work-grid" aria-label="作品展示网格"></div>
+      <div id="work-grid" class="work-grid" role="group" aria-label="作品展示网格"></div>
     </section>
 
     <!-- ==================== 02 经历与荣誉 ==================== -->
@@ -240,7 +240,7 @@
           <label class="studio-search">
             <i data-lucide="search" aria-hidden="true"></i>
             <span class="visually-hidden">搜索番剧、角色或歌曲</span>
-            <input id="music-search" type="search" placeholder="搜索番剧、角色或歌曲" autocomplete="off">
+            <input id="music-search" type="search" aria-label="搜索番剧、角色或歌曲" placeholder="搜索番剧、角色或歌曲" autocomplete="off">
             <button id="music-search-clear" class="studio-search-clear" type="button" aria-label="清空搜索" hidden>
               <i data-lucide="x" aria-hidden="true"></i>
             </button>
@@ -262,7 +262,7 @@
         </div>
 
         <div class="studio-grid">
-          <aside class="studio-sidebar" aria-label="番剧与角色目录">
+          <div class="studio-sidebar" role="group" aria-label="番剧与角色目录">
             <div class="studio-sidebar-head">
               <span>番剧收藏</span>
               <span id="music-collection-count">12 部</span>
@@ -273,7 +273,7 @@
               <span class="mono-label">角色画册</span>
               <div id="music-groups" class="music-groups" role="group" aria-label="当前番剧角色"></div>
             </div>
-          </aside>
+          </div>
 
           <div class="studio-stage">
             <div id="music-artwork" class="music-artwork">
@@ -335,9 +335,9 @@
 
           <div class="transport-controls">
             <div class="transport-buttons">
-              <button id="track-prev" class="icon-btn" type="button" aria-label="上一首"><i data-lucide="skip-back" aria-hidden="true"></i></button>
-              <button id="track-play" class="play-fab" type="button" aria-label="播放"><i data-lucide="play" aria-hidden="true"></i></button>
-              <button id="track-next" class="icon-btn" type="button" aria-label="下一首"><i data-lucide="skip-forward" aria-hidden="true"></i></button>
+              <button id="track-prev" class="icon-btn" type="button" aria-label="上一首" disabled><i data-lucide="skip-back" aria-hidden="true"></i></button>
+              <button id="track-play" class="play-fab" type="button" aria-label="播放" disabled><i data-lucide="play" aria-hidden="true"></i></button>
+              <button id="track-next" class="icon-btn" type="button" aria-label="下一首" disabled><i data-lucide="skip-forward" aria-hidden="true"></i></button>
             </div>
 
             <div class="seek-control">
@@ -452,8 +452,9 @@
       </button>
     </div>
     <label class="visually-hidden" for="command-input">搜索作品、番剧、歌曲或指令</label>
-    <input id="command-input" class="command-input" type="search" autocomplete="off" placeholder="输入作品名、番剧、歌曲或快捷指令（如：播放、雷姆、暗房色）">
-    <div id="command-list" class="command-list"></div>
+    <input id="command-input" class="command-input" type="search" autocomplete="off" role="combobox" aria-controls="command-list" aria-autocomplete="list" aria-expanded="false" placeholder="输入作品名、番剧、歌曲或快捷指令（如：播放、雷姆、暗房色）">
+    <p id="command-status" class="visually-hidden" role="status" aria-live="polite"></p>
+    <div id="command-list" class="command-list" role="listbox" aria-label="搜索结果"></div>
     <div class="command-help">
       <span>↑ ↓ 选择 · Enter 执行</span>
       <span>Esc 关闭</span>

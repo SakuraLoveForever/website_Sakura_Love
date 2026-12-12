@@ -21,7 +21,8 @@ test('source generates a complete static publish tree without installed .NET out
   try {
     const output = path.join(temporary, 'site');
     execFileSync(process.execPath, [path.join(root, 'tools/prepare-static-publish.js'), output], { cwd: root });
-    for (const file of ['index.html', '404.html', 'styles.css', 'script.js', 'themes.css', 'particle-network.min.js', 'assets/avatar.png', 'assets/editorial/app.js', 'assets/editorial/site-data.js', 'assets/music/catalog.json', 'live2d-widget-v3-main/Core/live2dcubismcore.min.js']) {
+    const currentRuntime = fs.readdirSync(path.join(root, 'assets/vinyl')).filter(file => /\.(?:js|css)$/.test(file)).map(file => `assets/vinyl/${file}`);
+    for (const file of ['index.html', '404.html', 'styles.css', 'script.js', 'themes.css', 'particle-network.min.js', 'assets/avatar.png', 'assets/editorial/app.js', 'assets/editorial/site-data.js', 'assets/music/catalog.json', 'assets/vendor/fuse/fuse.basic.min.mjs', 'live2d-widget-v3-main/Core/live2dcubismcore.min.js', ...currentRuntime]) {
       assert.deepEqual(fs.readFileSync(path.join(output, file)), fs.readFileSync(path.join(root, file)), file);
     }
     for (const directory of ['assets', 'live2d-widget-v3-main']) {

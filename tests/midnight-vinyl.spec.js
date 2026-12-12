@@ -83,11 +83,10 @@ test.describe("Midnight Vinyl Gallery 全站验收", () => {
     await expect(page.locator("#project-dialog-count")).toHaveText("2 / 8");
     await page.locator("#project-dialog-zoom").click();
     await expect(page.locator(".pswp")).toBeVisible();
-    await expect(async () => {
-      await page.keyboard.press("Escape");
-      await expect(page.locator(".pswp")).toHaveCount(0, { timeout: 600 });
-    }).toPass({ timeout: 5000 });
+    await page.keyboard.press("Escape");
+    await expect(page.locator(".pswp")).toHaveCount(0);
     await expect(page.locator("#project-dialog")).toBeVisible();
+    await expect(page.locator("#project-dialog-zoom")).toBeFocused();
     await page.locator("#project-dialog [data-close]").click();
     await expect(page.locator("#project-dialog")).toBeHidden();
   });
