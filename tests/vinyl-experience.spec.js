@@ -12,6 +12,16 @@ async function openSite(page) {
   await expect(page.locator('#hero-track-title')).not.toHaveText('正在读取曲目');
 }
 
+test('skip link puts keyboard focus in main and continues to the first main action', async ({ page }) => {
+  await openSite(page);
+  await page.keyboard.press('Tab');
+  await expect(page.getByRole('link', { name: '跳到主内容' })).toBeFocused();
+  await page.keyboard.press('Enter');
+  await expect(page.getByRole('main')).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(page.getByRole('link', { name: '浏览作品画廊' })).toBeFocused();
+});
+
 test('four desktop sizes retain the current layout and expose initial studio transport controls', async ({ page }) => {
   const errors = [];
   page.on('pageerror', error => errors.push(error.message));
